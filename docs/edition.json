@@ -1,42 +1,42 @@
 {
- "date": "2026-11-28",
- "published_at": "2026-11-28T05:49-06:00",
- "url": "https://receiptswire.com/e/2026-11-28/",
+ "date": "2026-11-29",
+ "published_at": "2026-11-29T05:50-06:00",
+ "url": "https://receiptswire.com/e/2026-11-29/",
  "stories": [
   {
    "id": "holiday-ai-traffic",
    "topic": "Agents",
-   "date": "Nov 26–27",
-   "tier": "ok",
-   "evidence": "Company data, via press",
-   "headline": "Thanksgiving online sales hit a record $7.1 billion as AI-referred visits rose 162%, Adobe says",
-   "dek": "The first holiday actuals show AI assistants sending more shoppers than Adobe forecast, and those visits buying more often.",
+   "date": "Nov 27",
+   "tier": "warn",
+   "evidence": "Adobe data, via press",
+   "headline": "Black Friday online sales hit a record $13.1 billion, up 11.1%, as AI-referred visits doubled",
+   "dek": "Final Adobe figures show AI assistants sending twice as many shoppers as last year, and those visits buying more often.",
    "facts": [
     {
-     "stat": "$7.1B",
-     "text": "US online spending on Thanksgiving Day, up 10.4% from a year earlier and above Adobe's $6.9B forecast",
+     "stat": "$13.1B",
+     "text": "US online spending on Black Friday, up 11.1% from $11.8B a year earlier and above Adobe's $12.9B forecast",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "162%",
-     "text": "the rise in AI-referred visits to US retail sites on Thanksgiving, against the 159% Adobe had projected",
+     "stat": "100%",
+     "text": "the rise in visits to US retail sites that came from AI chat services or AI browsers, against Black Friday 2025",
      "s": [
       2
      ]
     },
     {
-     "stat": "74%",
-     "text": "how much better AI-referred visits converted into purchases than other traffic, per Adobe's data as reported",
+     "stat": "68%",
+     "text": "how much better AI-referred visitors converted than shoppers from other channels, up from a 38% gap last year",
      "s": [
       2
      ]
     },
     {
-     "stat": "$9.7B",
-     "text": "Black Friday online spending through the afternoon, up 12.8%. Adobe now expects $13.0B to $13.4B for the day",
+     "stat": "$7.1B",
+     "text": "US online spending on Thanksgiving Day the day before, up 10.4% from a year earlier",
      "s": [
       3
      ]
@@ -44,39 +44,33 @@
    ],
    "open": {
     "label": "Visits, not agent purchases",
-    "text": "Adobe counts visits referred by AI tools, not purchases agents complete. The Black Friday total is not final, and these figures come via press write-ups of Adobe's data rather than an Adobe release we could read.",
+    "text": "Adobe counts visits referred by AI tools, not purchases agents complete, and does not say what share of all visits came from AI. These figures come via press write-ups of Adobe's data, not an Adobe release we could read.",
     "s": [
      2,
-     3
+     1
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "US online spending, Cyber Week 2026, $ billions",
+    "title": "US online spending, $ billions",
     "data": [
      [
-      "Thanksgiving (actual)",
+      "Black Friday 2025",
+      11.8,
+      "$11.8B",
+      "ctx"
+     ],
+     [
+      "Thanksgiving 2026",
       7.1,
       "$7.1B",
       "main"
      ],
      [
-      "Black Friday (forecast)",
-      13.0,
-      "$13.0-13.4B",
-      "guide"
-     ],
-     [
-      "Saturday (forecast)",
-      6.1,
-      "$6.1B",
-      "guide"
-     ],
-     [
-      "Sunday (forecast)",
-      6.4,
-      "$6.4B",
-      "guide"
+      "Black Friday 2026",
+      13.1,
+      "$13.1B",
+      "main"
      ],
      [
       "Cyber Monday (forecast)",
@@ -85,35 +79,101 @@
       "guide"
      ]
     ],
-    "note": "Adobe Analytics. Hatched bars are Adobe forecasts; Black Friday drawn at the low end of its range."
+    "note": "Adobe Analytics. Hatched bar is Adobe's forecast for Nov 30."
    },
    "sources": [
+    {
+     "name": "MarketReview",
+     "kind": "Press",
+     "desc": "Black Friday total, Adobe forecasts",
+     "url": "https://www.marketreview.com/news/black-friday-online-spending-2026/"
+    },
+    {
+     "name": "Daily AI Brief",
+     "kind": "Press",
+     "desc": "Adobe AI traffic and conversion, Nov 28",
+     "url": "https://dailyaibrief.com/news/ai-shopping-traffic-converted-better-black-friday-2026-i4FNC4il"
+    },
     {
      "name": "Seeking Alpha",
      "kind": "Press",
      "desc": "Thanksgiving actual, Nov 27",
      "url": "https://seekingalpha.com/news/4677049-black-friday-came-early-for-retailers-as-thanksgiving-delivered-record-71b-in-sales"
-    },
-    {
-     "name": "Pomegra",
-     "kind": "Press",
-     "desc": "Adobe Thanksgiving data, AI traffic",
-     "url": "https://pomegra.io/news/adobe-thanksgiving-online-sales-hit-record-71b-in-2026"
-    },
-    {
-     "name": "Rallies",
-     "kind": "Press",
-     "desc": "Black Friday to date, forecasts",
-     "url": "https://rallies.ai/news/adobe-says-expected-consumer-spending-of-130-billion-134-billion-could-set-black-friday-online-record-476fe45e5aa95561"
-    },
-    {
-     "name": "Adobe",
-     "kind": "Company",
-     "desc": "2026 holiday shopping report",
-     "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/holiday-ai-traffic/"
+   "url": "https://receiptswire.com/e/2026-11-29/holiday-ai-traffic/"
+  },
+  {
+   "id": "truelayer-agent-pay",
+   "topic": "Agents",
+   "date": "Nov 27",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "Papa Johns' AI agent makes the UK's first agentic Pay by Bank payment, under bank-set limits",
+   "dek": "Agents can now pay UK merchants straight from a bank account, with the bank, not the agent, enforcing the spending cap.",
+   "facts": [
+    {
+     "stat": "1st",
+     "text": "time an AI agent completed a Pay by Bank payment to a named UK retailer, and the first agent use of Lloyds' and NatWest's recurring payment APIs",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Limit",
+     "text": "set once by the customer with their bank, per merchant or per period; the bank declines any payment above it",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$150B+",
+     "text": "TrueLayer's yearly payment volume across almost 30 million users",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "21 of 199",
+     "text": "applicants picked for the FCA's Supercharged Sandbox, whose agentic payments cohort runs to Dec 31",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "A sandbox test",
+    "text": "The payment ran inside the regulator's sandbox. Neither company gave an amount, a volume or a date for a public launch.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Customer's bank",
+    "nodes": [
+     "Limit set once",
+     "Agent asks to pay",
+     "Bank checks limit"
+    ],
+    "target": "Merchant",
+    "target_sub": "Papa Johns"
+   },
+   "sources": [
+    {
+     "name": "TrueLayer",
+     "kind": "Company",
+     "desc": "Papa Johns announcement, Nov 27",
+     "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/"
+    },
+    {
+     "name": "TrueLayer",
+     "kind": "Company",
+     "desc": "FCA sandbox selection, Jul 22",
+     "url": "https://truelayer.com/newsroom/announcements/truelayer-selected-for-fcas-supercharged-sandbox-to-test-agentic-payments/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-11-29/truelayer-agent-pay/"
   },
   {
    "id": "blackwell-shanghai",
@@ -216,7 +276,7 @@
      "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/blackwell-shanghai/"
+   "url": "https://receiptswire.com/e/2026-11-29/blackwell-shanghai/"
   },
   {
    "id": "nvidia-sea-halt",
@@ -305,7 +365,7 @@
      "url": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/nvidia-sea-halt/"
+   "url": "https://receiptswire.com/e/2026-11-29/nvidia-sea-halt/"
   },
   {
    "id": "asia-dc-loans",
@@ -396,7 +456,74 @@
      "url": "https://www.swissinfo.ch/eng/billions-in-data-center-deals-grind-to-halt-after-chip-curbs/92440076"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/asia-dc-loans/"
+   "url": "https://receiptswire.com/e/2026-11-29/asia-dc-loans/"
+  },
+  {
+   "id": "openai-apple-countersuit",
+   "topic": "Models",
+   "date": "Nov 27",
+   "tier": "warn",
+   "evidence": "Press on court filing",
+   "headline": "OpenAI countersues Apple, alleging trade secret theft and pressure on shared suppliers",
+   "dek": "The fight over OpenAI's devices now runs both ways, with trial in Apple's case set for July 2027.",
+   "facts": [
+    {
+     "stat": "Nov 27",
+     "text": "OpenAI filed counterclaims in federal court in San Jose, citing federal trade secret law, contract interference and California unfair competition law",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "100+",
+     "text": "confidential files on an unreleased OpenAI device that a returning employee sent to personal accounts, OpenAI said in an October filing",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Jul 19, 2027",
+     "text": "trial date in Apple's July suit against OpenAI, io and two former Apple staff, before Judge Edward Davila",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No damages, no suppliers named",
+    "text": "The reports give no damages figure and name none of the suppliers Apple allegedly pressured. Apple called the counterclaims a bid to distract from its own case.",
+    "s": [
+     2,
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "N.D. Cal., Judge Davila",
+    "nodes": [
+     "Apple sues: Jul 10",
+     "OpenAI counters",
+     "Trial: Jul 19 2027"
+    ],
+    "target": "OpenAI",
+    "target_sub": "devices, io"
+   },
+   "sources": [
+    {
+     "name": "Stock Analysis",
+     "kind": "Press",
+     "desc": "Countersuit, docket details, Nov 27",
+     "url": "https://stockanalysis.com/news/openai-countersues-apple-trade-secrets/"
+    },
+    {
+     "name": "Political.org",
+     "kind": "Press",
+     "desc": "Supplier claims, Apple response",
+     "url": "https://political.org/2026/11/27/openai-countersues-apple-accusing-it-of-stealing-trade-secrets-and-pressuring-hardware-suppliers/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-11-29/openai-apple-countersuit/"
   },
   {
    "id": "muse-amazon",
@@ -493,7 +620,7 @@
      "url": "https://news.apps.myallies.com/article/617307/ai-agent-traffic-projected-to-increase-150x-during-cyber-week-according-to"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/muse-amazon/"
+   "url": "https://receiptswire.com/e/2026-11-29/muse-amazon/"
   },
   {
    "id": "nvidia",
@@ -617,7 +744,7 @@
      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/nvidia/"
+   "url": "https://receiptswire.com/e/2026-11-29/nvidia/"
   },
   {
    "id": "anthropic-ipo",
@@ -749,7 +876,7 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/anthropic-ipo/"
+   "url": "https://receiptswire.com/e/2026-11-29/anthropic-ipo/"
   },
   {
    "id": "dell",
@@ -848,7 +975,7 @@
      "url": "https://finance.yahoo.com/technology/articles/dell-shares-rise-earnings-beat-213400130.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/dell/"
+   "url": "https://receiptswire.com/e/2026-11-29/dell/"
   },
   {
    "id": "megaspeed",
@@ -937,94 +1064,7 @@
      "url": "https://shiftdelete.net/en/us-entity-list-megaspeed-alibaba-apex-nvidia"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/megaspeed/"
-  },
-  {
-   "id": "spacex-starmind",
-   "topic": "Chips",
-   "date": "Nov 25",
-   "tier": "ok",
-   "evidence": "Regulator + press",
-   "headline": "FCC clears SpaceX to launch up to 1 million satellites for data centers in orbit",
-   "dek": "It is the first US approval of an orbital data center network. Analysts call the idea technically and economically unproven.",
-   "facts": [
-    {
-     "stat": "1 million",
-     "text": "satellites authorized for SpaceX's Starmind network, flying between 500 and 1,002 km up",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "250 kW",
-     "text": "the most computing power per satellite in SpaceX's description, 175 kW on average",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "2027",
-     "text": "when SpaceX plans to start launching them, COO Gwynne Shotwell told investors in October",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Pending",
-     "text": "the FCC's approval of debris plans for satellites above 600 km. SpaceX wants a waiver from the five-year deorbit rule",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Deadlines unclear",
-    "text": "Via Satellite reports milestones from 2033 to 2040, while TechCrunch says seven years for the first satellite and 14 for all of them. Amazon, Viasat and astronomers had asked the FCC to deny the plan.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Orbital data center filings, satellites",
-    "data": [
-     [
-      "SpaceX Starmind (approved)",
-      1000000,
-      "1,000,000",
-      "main"
-     ],
-     [
-      "Starcloud (pending)",
-      88000,
-      "88,000",
-      "ctx"
-     ],
-     [
-      "Blue Origin Sunrise (pending)",
-      51600,
-      "51,600",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Via Satellite",
-     "kind": "Press",
-     "desc": "FCC decision, milestones",
-     "url": "https://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/"
-    },
-    {
-     "name": "TechCrunch",
-     "kind": "Press",
-     "desc": "Conditions and objections",
-     "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-11-28/spacex-starmind/"
+   "url": "https://receiptswire.com/e/2026-11-29/megaspeed/"
   },
   {
    "id": "crowdstrike-zscaler",
@@ -1104,89 +1144,21 @@
      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-28/crowdstrike-zscaler/"
-  },
-  {
-   "id": "canada-compute",
-   "topic": "Chips",
-   "date": "Nov 26",
-   "tier": "ok",
-   "evidence": "Government",
-   "headline": "Canada adds $700 million to its AI compute fund, paying up to 80% at sovereign providers",
-   "dek": "Companies get more of their compute paid for if they buy it from Canadian-owned clouds rather than foreign ones operating in Canada.",
-   "facts": [
-    {
-     "stat": "$700M",
-     "text": "the additional investment in the AI Compute Access Fund, on top of the initial $300M, about $1B in all (derived), in Canadian dollars",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "80%",
-     "text": "of eligible compute costs covered at a sovereign provider: Canadian-owned, incorporated and run in Canada. Other Canadian-based providers get 50%",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$5M",
-     "text": "the largest project size, with compute costs from $100,000, spent by March 31, 2030",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Dec 17",
-     "text": "the deadline for statements of interest in the current call, which targets health and life sciences",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Undated top-up",
-    "text": "The program page, updated Nov 26, does not say when the $700M was added or how fast it will be spent.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Share of compute costs Canada covers, %",
-    "data": [
-     [
-      "Sovereign provider",
-      80,
-      "80%",
-      "main"
-     ],
-     [
-      "Other Canadian-based provider",
-      50,
-      "50%",
-      "ctx"
-     ]
-    ],
-    "max": 100
-   },
-   "sources": [
-    {
-     "name": "Government of Canada",
-     "kind": "Filing",
-     "desc": "Program page, updated Nov 26",
-     "url": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-11-28/canada-compute/"
+   "url": "https://receiptswire.com/e/2026-11-29/crowdstrike-zscaler/"
   }
  ],
  "brief": [
   {
    "id": "holiday-ai-traffic",
    "kick": "Agents",
-   "big": "$7.1B",
-   "line": "Record US online spending on Thanksgiving, as AI-referred visits rose 162%, Adobe says."
+   "big": "$13.1B",
+   "line": "Record US online spending on Black Friday, as AI-referred visits doubled, Adobe says."
+  },
+  {
+   "id": "truelayer-agent-pay",
+   "kick": "Agents",
+   "big": "1st",
+   "line": "A UK AI agent paid a retailer straight from a bank account, under a limit the bank enforces."
   },
   {
    "id": "blackwell-shanghai",
@@ -1201,16 +1173,10 @@
    "line": "Southeast Asian countries where Nvidia halted AI server shipments, the FT reports."
   },
   {
-   "id": "muse-amazon",
-   "kick": "Agents",
-   "big": "~70%",
-   "line": "Share of Cyber Week agent shopping traffic HUMAN Security expects from Meta's Muse."
-  },
-  {
-   "id": "anthropic-ipo",
-   "kick": "Money",
-   "big": "$91.88",
-   "line": "Anthropic's Friday close, back above its $83 IPO price."
+   "id": "openai-apple-countersuit",
+   "kick": "Models",
+   "big": "2027",
+   "line": "OpenAI countersued Apple over trade secrets and suppliers; trial is set for July 2027."
   }
  ],
  "coming": [
@@ -1231,18 +1197,6 @@
    "Dec 11",
    "FTSE Russell adds Anthropic, if eligible",
    "anthropic-ipo"
-  ],
-  [
-   "Tue",
-   "Dec 15",
-   "Up to 303M more ANT shares unlock",
-   "anthropic-ipo"
-  ],
-  [
-   "Thu",
-   "Dec 17",
-   "Canada compute fund call closes",
-   "canada-compute"
   ]
  ]
 }
