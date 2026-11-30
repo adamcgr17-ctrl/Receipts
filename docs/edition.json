@@ -1,8 +1,296 @@
 {
- "date": "2026-11-29",
- "published_at": "2026-11-29T05:50-06:00",
- "url": "https://receiptswire.com/e/2026-11-29/",
+ "date": "2026-11-30",
+ "published_at": "2026-11-30T05:50-06:00",
+ "url": "https://receiptswire.com/e/2026-11-30/",
  "stories": [
+  {
+   "id": "nvidia",
+   "topic": "Chips",
+   "date": "Nov 29",
+   "tier": "warn",
+   "evidence": "Company + press",
+   "headline": "White House adviser says a few top AI chips may be in bad hands as Huang faces Congress",
+   "dek": "Huang sits for a closed-door House interview Tuesday and a public Senate hearing Thursday, with exports at the center of both.",
+   "facts": [
+    {
+     "stat": "A few",
+     "text": "advanced chips may have reached the wrong hands, directly or through data centers, White House economic adviser Kevin Hassett said on CNN on Sunday, adding controls need tightening if so",
+     "s": [
+      6
+     ]
+    },
+    {
+     "stat": "Dec 1",
+     "text": "Huang's closed-door interview with three House committees. He appears in public before the Senate Banking Committee on Dec 3",
+     "s": [
+      6
+     ]
+    },
+    {
+     "stat": "$150.49",
+     "text": "Friday's close, 8.8% below Monday's $165.05 (derived), which followed a 31.48% one-day jump when the board reinstated Huang",
+     "s": [
+      5,
+      2,
+      1
+     ]
+    },
+    {
+     "stat": "AA",
+     "text": "Nvidia's issuer rating, which S&P put on CreditWatch Negative over board independence and succession. A one-notch cut could come within 90 days",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Unresolved",
+    "text": "Hassett did not say which chips or where they went. Independent directors are still investigating reports that Huang was the target of a foreign intelligence effort, with no end date.",
+    "s": [
+     6,
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Nvidia, $ per share",
+    "data": [
+     [
+      "Nov 20*",
+      125.53,
+      "~$125.53",
+      "ctx"
+     ],
+     [
+      "Nov 23",
+      165.05,
+      "$165.05",
+      "ctx"
+     ],
+     [
+      "Nov 24",
+      155.38,
+      "$155.38",
+      "ctx"
+     ],
+     [
+      "Nov 25",
+      149.3,
+      "$149.30",
+      "ctx"
+     ],
+     [
+      "Nov 27",
+      150.49,
+      "$150.49",
+      "main"
+     ]
+    ],
+    "note": "Closing prices. *Nov 20 derived from Monday's 31.48% gain. Nov 25 is Friday's close minus its $1.19 gain."
+   },
+   "sources": [
+    {
+     "name": "Nvidia",
+     "kind": "Company",
+     "desc": "Board reinstates Huang, Nov 23",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+     "name": "The Motley Fool",
+     "kind": "Press",
+     "desc": "Nvidia's close and record gain",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-nvidia-surges-31-adding-nearly-usd1-trillion-in-market-value-as-jensen-huang-reclaims-ceo-role/"
+    },
+    {
+     "name": "Kotak Neo",
+     "kind": "Press",
+     "desc": "Nvidia's Tuesday close and chip index",
+     "url": "https://www.kotakneo.com/news/stocks/nvidia-share-price-falls-after-rally-ai-spending-trade-concerns/"
+    },
+    {
+     "name": "TradingKey",
+     "kind": "Press",
+     "desc": "Wall Street close, Nov 25",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262322728-us-stock-dow-erases-1100-point-loss-to-close-higher-tradingkey"
+    },
+    {
+     "name": "The Motley Fool",
+     "kind": "Press",
+     "desc": "Friday's close, Nov 27",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
+    },
+    {
+     "name": "Hindustan Times via Khanlist",
+     "kind": "Press",
+     "desc": "Hassett's Sunday TV remarks, schedule",
+     "url": "https://khanlist.com/story/white-house-says-a-few-advanced-ai-chips-may-have-reached-63a048f7"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-11-30/nvidia/"
+  },
+  {
+   "id": "glm-delay",
+   "topic": "Models",
+   "date": "Nov 26",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Zhipu's 3 trillion parameter GLM-5.5 slips past its November target, Reuters reports",
+   "dek": "New US compute rules and labs blocking distillation are slowing China's top model makers, a sign export policy now reaches training runs.",
+   "facts": [
+    {
+     "stat": "~3T",
+     "text": "parameters in Z.AI's planned GLM-5.5, due in November. Sources say it could slip into the first quarter of 2027 or later",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "750",
+     "text": "Nvidia H100s, roughly, is the compute threshold above which Chinese firms now need a US license to use overseas data centers, under a rule in force since Nov 19",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~200M",
+     "text": "exchanges with Claude that Anthropic said in September were linked to suspected distillation, naming Alibaba, Moonshot and Z.AI",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Mid-2027",
+     "text": "when Moonshot's Kimi K4 could arrive, one source estimated, as its usual six-month release gap stretches to 12 months or more",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Unconfirmed",
+    "text": "The account rests on people familiar with the companies. Z.AI and Moonshot did not respond, and Moonshot has denied that earlier models relied on distillation.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Moonshot's gap between flagship releases, months",
+    "data": [
+     [
+      "Usual cycle",
+      6,
+      "6",
+      "ctx"
+     ],
+     [
+      "Possible now",
+      12,
+      "12+",
+      "guide"
+     ]
+    ],
+    "max": 12,
+    "note": "Per sources cited by Reuters. Hatched bar is an estimate."
+   },
+   "sources": [
+    {
+     "name": "Reuters via Daily Maverick",
+     "kind": "Press",
+     "desc": "Exclusive on Chinese model delays, Nov 26",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-26-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say/"
+    }
+   ],
+   "disclosure": true,
+   "url": "https://receiptswire.com/e/2026-11-30/glm-delay/"
+  },
+  {
+   "id": "sierra-series-f",
+   "topic": "Agents",
+   "date": "Nov 27",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Sierra raises $1.75 billion at a $30 billion valuation, double its May price",
+   "dek": "Investors are paying up for agents that already handle customer service at big banks, sold on outcome-based pricing.",
+   "facts": [
+    {
+     "stat": "$1.75B",
+     "text": "Series F led by Greenoaks and Lightspeed Venture Partners, valuing Sierra at $30 billion",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$15B",
+     "text": "Sierra's valuation in May, when it raised $950 million and reported $150 million of annual recurring revenue",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$400M",
+     "text": "run-rate revenue, which doubled in five months as outcome-based pricing caught on, per Sierra as cited by The AI Insider",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~Half",
+     "text": "of Fortune 50 companies use Sierra, it says, including BNY, HSBC, Wells Fargo and JPMorganChase",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Unconfirmed",
+    "text": "We could not read a Sierra announcement of the round. The Information reported talks at $30 billion earlier in November, and run-rate revenue is not audited.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Sierra's valuation, $ billions",
+    "data": [
+     [
+      "May 2026",
+      15,
+      "$15B",
+      "ctx"
+     ],
+     [
+      "Nov 2026",
+      30,
+      "$30B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The AI Insider",
+     "kind": "Press",
+     "desc": "Series F report, Nov 27",
+     "url": "https://theaiinsider.tech/2026/11/27/sierra-doubles-valuation-to-30b-with-1-75b-series-f-as-enterprise-ai-agent-demand-surges/"
+    },
+    {
+     "name": "SiliconANGLE",
+     "kind": "Press",
+     "desc": "May round at $15B",
+     "url": "https://siliconangle.com/2026/05/04/ai-agent-startup-sierra-valued-15b-new-950m-funding-round"
+    },
+    {
+     "name": "The Information",
+     "kind": "Press",
+     "desc": "Talks at $30B valuation",
+     "url": "https://www.theinformation.com/articles/bret-taylors-sierra-talks-raise-30-billion-valuation"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-11-30/sierra-series-f/"
+  },
   {
    "id": "holiday-ai-traffic",
    "topic": "Agents",
@@ -101,79 +389,96 @@
      "url": "https://seekingalpha.com/news/4677049-black-friday-came-early-for-retailers-as-thanksgiving-delivered-record-71b-in-sales"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/holiday-ai-traffic/"
+   "url": "https://receiptswire.com/e/2026-11-30/holiday-ai-traffic/"
   },
   {
-   "id": "truelayer-agent-pay",
-   "topic": "Agents",
-   "date": "Nov 27",
-   "tier": "ok",
-   "evidence": "Company",
-   "headline": "Papa Johns' AI agent makes the UK's first agentic Pay by Bank payment, under bank-set limits",
-   "dek": "Agents can now pay UK merchants straight from a bank account, with the bank, not the agent, enforcing the spending cap.",
+   "id": "riemann-proof",
+   "topic": "Models",
+   "date": "Nov 26",
+   "tier": "warn",
+   "evidence": "Formal check + press",
+   "headline": "A shortened Claude-assisted proof of the Riemann hypothesis passes six Lean kernels",
+   "dek": "Machine checks keep passing for a claimed proof of a problem open since 1859, but no one has yet reviewed the argument itself.",
    "facts": [
     {
-     "stat": "1st",
-     "text": "time an AI agent completed a Pay by Bank payment to a named UK retailer, and the first agent use of Lloyds' and NatWest's recurring payment APIs",
+     "stat": "17M",
+     "text": "lines of Lean, in 175,187 files, in the proof Anthropic mathematician Levent Alpöge said on Nov 20 he found with Claude",
      "s": [
+      2,
       1
      ]
     },
     {
-     "stat": "Limit",
-     "text": "set once by the customer with their bank, per merchant or per period; the bank declines any payment above it",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$150B+",
-     "text": "TrueLayer's yearly payment volume across almost 30 million users",
+     "stat": "76K",
+     "text": "lines in a compact version made on Nov 25, about 300,000 in a readable one, across 794 modules",
      "s": [
       2
      ]
     },
     {
-     "stat": "21 of 199",
-     "text": "applicants picked for the FCA's Supercharged Sandbox, whose agentic payments cohort runs to Dec 31",
+     "stat": "6 of 6",
+     "text": "proof-checking kernels accepted the shortened proof on Nov 26, in checks run by Waterloo mathematician Michael Rubinstein",
      "s": [
       2
+     ]
+    },
+    {
+     "stat": "$1M",
+     "text": "the Clay Institute prize attached to the Riemann hypothesis, one of seven Millennium Problems",
+     "s": [
+      1
      ]
     }
    ],
    "open": {
-    "label": "A sandbox test",
-    "text": "The payment ran inside the regulator's sandbox. Neither company gave an amount, a volume or a date for a public launch.",
+    "label": "Not yet reviewed",
+    "text": "No peer review yet. Fields medalist James Maynard called it historic \"if this fully checks out\", and others say understanding it could take months or years.",
     "s": [
-     1
+     1,
+     2
     ]
    },
    "chart": {
-    "type": "diagram",
-    "zone": "Customer's bank",
-    "nodes": [
-     "Limit set once",
-     "Agent asks to pay",
-     "Bank checks limit"
+    "type": "hbars",
+    "title": "Size of the Lean proof, lines of code",
+    "data": [
+     [
+      "Original, Nov 20",
+      17000000,
+      "17M",
+      "ctx"
+     ],
+     [
+      "Readable, Nov 25",
+      300000,
+      "300K",
+      "main"
+     ],
+     [
+      "Compact, Nov 25",
+      76000,
+      "76K",
+      "main"
+     ]
     ],
-    "target": "Merchant",
-    "target_sub": "Papa Johns"
+    "note": "Drawn to scale. Original about 17 million lines."
    },
    "sources": [
     {
-     "name": "TrueLayer",
-     "kind": "Company",
-     "desc": "Papa Johns announcement, Nov 27",
-     "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/"
+     "name": "IBM Think",
+     "kind": "Press",
+     "desc": "Announcement and reactions",
+     "url": "https://www.ibm.com/think/news/anthropic-claude-riemann-hypothesis-math-proof"
     },
     {
-     "name": "TrueLayer",
-     "kind": "Company",
-     "desc": "FCA sandbox selection, Jul 22",
-     "url": "https://truelayer.com/newsroom/announcements/truelayer-selected-for-fcas-supercharged-sandbox-to-test-agentic-payments/"
+     "name": "Michael Rubinstein, Waterloo",
+     "kind": "Data",
+     "desc": "Proof files and kernel checks",
+     "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/truelayer-agent-pay/"
+   "disclosure": true,
+   "url": "https://receiptswire.com/e/2026-11-30/riemann-proof/"
   },
   {
    "id": "blackwell-shanghai",
@@ -276,7 +581,7 @@
      "url": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/blackwell-shanghai/"
+   "url": "https://receiptswire.com/e/2026-11-30/blackwell-shanghai/"
   },
   {
    "id": "nvidia-sea-halt",
@@ -365,165 +670,106 @@
      "url": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/nvidia-sea-halt/"
+   "url": "https://receiptswire.com/e/2026-11-30/nvidia-sea-halt/"
   },
   {
-   "id": "asia-dc-loans",
+   "id": "dell",
    "topic": "Chips",
-   "date": "Nov 26",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "Lenders stall a $6.6 billion loan and other Asian data center deals after US chip curbs",
-   "dek": "Banks are reviewing deals tied to Bytedance, Alibaba and Tencent, Bloomberg reports, an early sign of how far the new rules reach.",
+   "date": "Nov 24",
+   "tier": "ok",
+   "evidence": "Company + SEC",
+   "headline": "Dell's AI server backlog reaches $132.3 billion after $60.2 billion of orders in one quarter",
+   "dek": "Revenue doubled to $54.9 billion and Dell raised its full-year target to $202 billion, a read on how much AI hardware is still on order.",
    "facts": [
     {
-     "stat": "$6.6B",
-     "text": "the upsized loan Bain Capital's Bridge Data Centres is seeking. Some lenders are delaying it for more due diligence. Its Malaysian sites serve Bytedance",
+     "stat": "$132.3B",
+     "text": "Dell's AI backlog at the end of the quarter, after it booked $60.2B of AI orders",
      "s": [
       1
      ]
     },
     {
-     "stat": "5",
-     "text": "countries, Singapore, Malaysia, Indonesia, Thailand and Brazil, where buyers now need a US license for advanced American AI chips under a rule announced last week",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$300M",
-     "text": "loan to GMI Cloud for chips for a Thai data center Tencent would use. At least one fund has dropped out",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$49B+",
-     "text": "lent to Asia Pacific data center companies since 2023, up from virtually zero, by Bloomberg's count",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Anonymous sourcing",
-    "text": "The loan details come from people familiar with the talks. The companies declined to comment or did not reply. Sites already leasing a lot of compute to Chinese firms get 90 days to obtain a separate license.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Deals delayed or under review, $ billions",
-    "data": [
-     [
-      "Bridge Data Centres loan",
-      6.6,
-      "$6.6B",
-      "main"
-     ],
-     [
-      "UOB risk transfer",
-      1.0,
-      "~$1B",
-      "main"
-     ],
-     [
-      "Aolani loan",
-      0.48,
-      "$480M",
-      "main"
-     ],
-     [
-      "Digital Halo loan",
-      0.372,
-      "$372M",
-      "main"
-     ],
-     [
-      "GMI Cloud loan",
-      0.3,
-      "$300M",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Bloomberg via Swissinfo",
-     "kind": "Press",
-     "desc": "Data center loans stall, Nov 26",
-     "url": "https://www.swissinfo.ch/eng/billions-in-data-center-deals-grind-to-halt-after-chip-curbs/92440076"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-11-29/asia-dc-loans/"
-  },
-  {
-   "id": "openai-apple-countersuit",
-   "topic": "Models",
-   "date": "Nov 27",
-   "tier": "warn",
-   "evidence": "Press on court filing",
-   "headline": "OpenAI countersues Apple, alleging trade secret theft and pressure on shared suppliers",
-   "dek": "The fight over OpenAI's devices now runs both ways, with trial in Apple's case set for July 2027.",
-   "facts": [
-    {
-     "stat": "Nov 27",
-     "text": "OpenAI filed counterclaims in federal court in San Jose, citing federal trade secret law, contract interference and California unfair competition law",
+     "stat": "$22.0B",
+     "text": "AI server revenue in the quarter, up 291% from $5.6B a year earlier",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "100+",
-     "text": "confidential files on an unreleased OpenAI device that a returning employee sent to personal accounts, OpenAI said in an October filing",
+     "stat": "$54.9B",
+     "text": "total revenue, up 103%, against about $49.3B Wall Street expected. Shares rose nearly 4% after hours",
      "s": [
-      1
+      1,
+      3
      ]
     },
     {
-     "stat": "Jul 19, 2027",
-     "text": "trial date in Apple's July suit against OpenAI, io and two former Apple staff, before Judge Edward Davila",
+     "stat": "$202B",
+     "text": "full-year revenue guidance, raised from $192B, including $78B of AI server revenue, up from $74B",
      "s": [
       1
      ]
     }
    ],
    "open": {
-    "label": "No damages, no suppliers named",
-    "text": "The reports give no damages figure and name none of the suppliers Apple allegedly pressured. Apple called the counterclaims a bid to distract from its own case.",
+    "label": "Backlog is not revenue",
+    "text": "Dell does not say how much of the backlog ships this fiscal year or what customers can cancel. PC revenue grew 3% and its operating income fell 6%.",
     "s": [
-     2,
      1
     ]
    },
    "chart": {
-    "type": "diagram",
-    "zone": "N.D. Cal., Judge Davila",
-    "nodes": [
-     "Apple sues: Jul 10",
-     "OpenAI counters",
-     "Trial: Jul 19 2027"
-    ],
-    "target": "OpenAI",
-    "target_sub": "devices, io"
+    "type": "hbars",
+    "title": "Dell, fiscal Q3 2027, $ billions",
+    "data": [
+     [
+      "AI backlog",
+      132.3,
+      "$132.3B",
+      "main"
+     ],
+     [
+      "AI orders booked",
+      60.2,
+      "$60.2B",
+      "main"
+     ],
+     [
+      "Total revenue",
+      54.9,
+      "$54.9B",
+      "ctx"
+     ],
+     [
+      "AI server revenue",
+      22.0,
+      "$22.0B",
+      "ctx"
+     ]
+    ]
    },
    "sources": [
     {
-     "name": "Stock Analysis",
-     "kind": "Press",
-     "desc": "Countersuit, docket details, Nov 27",
-     "url": "https://stockanalysis.com/news/openai-countersues-apple-trade-secrets/"
+     "name": "Dell Technologies",
+     "kind": "Company",
+     "desc": "Q3 fiscal 2027 results, Nov 24",
+     "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"
     },
     {
-     "name": "Political.org",
+     "name": "SEC",
+     "kind": "Filing",
+     "desc": "Form 8-K, exhibit 99.1",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    },
+    {
+     "name": "Proactive via Yahoo Finance",
      "kind": "Press",
-     "desc": "Supplier claims, Apple response",
-     "url": "https://political.org/2026/11/27/openai-countersues-apple-accusing-it-of-stealing-trade-secrets-and-pressuring-hardware-suppliers/"
+     "desc": "Estimates and after-hours move",
+     "url": "https://finance.yahoo.com/technology/articles/dell-shares-rise-earnings-beat-213400130.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/openai-apple-countersuit/"
+   "url": "https://receiptswire.com/e/2026-11-30/dell/"
   },
   {
    "id": "muse-amazon",
@@ -620,131 +866,79 @@
      "url": "https://news.apps.myallies.com/article/617307/ai-agent-traffic-projected-to-increase-150x-during-cyber-week-according-to"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/muse-amazon/"
+   "url": "https://receiptswire.com/e/2026-11-30/muse-amazon/"
   },
   {
-   "id": "nvidia",
-   "topic": "Chips",
-   "date": "Nov 23–27",
+   "id": "truelayer-agent-pay",
+   "topic": "Agents",
+   "date": "Nov 27",
    "tier": "ok",
-   "evidence": "Company + press",
-   "headline": "Nvidia ends the week at $150.49, well below Monday's $165.05, before Huang's House interview",
-   "dek": "S&P has its rating on watch, and Friday's Shanghai report adds to the export questions lawmakers will raise on Dec 1.",
+   "evidence": "Company",
+   "headline": "Papa Johns' AI agent makes the UK's first agentic Pay by Bank payment, under bank-set limits",
+   "dek": "Agents can now pay UK merchants straight from a bank account, with the bank, not the agent, enforcing the spending cap.",
    "facts": [
     {
-     "stat": "31.48%",
-     "text": "Nvidia's rise on Nov 23, to $165.05, after the board reinstated Huang, its largest one-day percentage gain in more than two decades",
+     "stat": "1st",
+     "text": "time an AI agent completed a Pay by Bank payment to a named UK retailer, and the first agent use of Lloyds' and NatWest's recurring payment APIs",
      "s": [
-      2,
       1
      ]
     },
     {
-     "stat": "$150.49",
-     "text": "Friday's close, up 0.8% on the day and 8.8% below Monday's close (derived), after a 5.86% fall to $155.38 on Tuesday",
+     "stat": "Limit",
+     "text": "set once by the customer with their bank, per merchant or per period; the bank declines any payment above it",
      "s": [
-      6,
-      5
+      1
      ]
     },
     {
-     "stat": "AA",
-     "text": "Nvidia's issuer rating, which S&P put on CreditWatch Negative over board independence and succession. A one-notch cut could come within 90 days",
+     "stat": "$150B+",
+     "text": "TrueLayer's yearly payment volume across almost 30 million users",
      "s": [
-      4
+      2
      ]
     },
     {
-     "stat": "Dec 1",
-     "text": "Huang's closed-door interview before three House committees, including Intelligence. General counsel Tim Teter follows the next day",
+     "stat": "21 of 199",
+     "text": "applicants picked for the FCA's Supercharged Sandbox, whose agentic payments cohort runs to Dec 31",
      "s": [
-      3
+      2
      ]
     }
    ],
    "open": {
-    "label": "Unresolved",
-    "text": "A committee of independent directors is still investigating reports that Huang was the target of a foreign intelligence effort, with no end date.",
+    "label": "A sandbox test",
+    "text": "The payment ran inside the regulator's sandbox. Neither company gave an amount, a volume or a date for a public launch.",
     "s": [
      1
     ]
    },
    "chart": {
-    "type": "vbars",
-    "title": "Nvidia, $ per share",
-    "data": [
-     [
-      "Nov 20*",
-      125.53,
-      "~$125.53",
-      "ctx"
-     ],
-     [
-      "Nov 23",
-      165.05,
-      "$165.05",
-      "ctx"
-     ],
-     [
-      "Nov 24",
-      155.38,
-      "$155.38",
-      "ctx"
-     ],
-     [
-      "Nov 25",
-      149.3,
-      "$149.30",
-      "ctx"
-     ],
-     [
-      "Nov 27",
-      150.49,
-      "$150.49",
-      "main"
-     ]
+    "type": "diagram",
+    "zone": "Customer's bank",
+    "nodes": [
+     "Limit set once",
+     "Agent asks to pay",
+     "Bank checks limit"
     ],
-    "note": "Closing prices. *Nov 20 derived from Monday's 31.48% gain. Nov 25 is Friday's close minus its $1.19 gain."
+    "target": "Merchant",
+    "target_sub": "Papa Johns"
    },
    "sources": [
     {
-     "name": "Nvidia",
+     "name": "TrueLayer",
      "kind": "Company",
-     "desc": "Board reinstates Huang, Nov 23",
-     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+     "desc": "Papa Johns announcement, Nov 27",
+     "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/"
     },
     {
-     "name": "The Motley Fool",
-     "kind": "Press",
-     "desc": "Nvidia's close and record gain",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-nvidia-surges-31-adding-nearly-usd1-trillion-in-market-value-as-jensen-huang-reclaims-ceo-role/"
-    },
-    {
-     "name": "ABC News",
-     "kind": "Press",
-     "desc": "Testimony dates and Trump's comments",
-     "url": "https://abcnews.com/Business/nvidia-reinstates-jensen-huang-ceo/story?id=138375516"
-    },
-    {
-     "name": "TradingKey",
-     "kind": "Press",
-     "desc": "Wall Street close, Nov 25",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262322728-us-stock-dow-erases-1100-point-loss-to-close-higher-tradingkey"
-    },
-    {
-     "name": "Kotak Neo",
-     "kind": "Press",
-     "desc": "Nvidia's Tuesday close and chip index",
-     "url": "https://www.kotakneo.com/news/stocks/nvidia-share-price-falls-after-rally-ai-spending-trade-concerns/"
-    },
-    {
-     "name": "The Motley Fool",
-     "kind": "Press",
-     "desc": "Friday's close, Nov 27",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
+     "name": "TrueLayer",
+     "kind": "Company",
+     "desc": "FCA sandbox selection, Jul 22",
+     "url": "https://truelayer.com/newsroom/announcements/truelayer-selected-for-fcas-supercharged-sandbox-to-test-agentic-payments/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/nvidia/"
+   "url": "https://receiptswire.com/e/2026-11-30/truelayer-agent-pay/"
   },
   {
    "id": "anthropic-ipo",
@@ -876,307 +1070,106 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/anthropic-ipo/"
+   "url": "https://receiptswire.com/e/2026-11-30/anthropic-ipo/"
   },
   {
-   "id": "dell",
-   "topic": "Chips",
-   "date": "Nov 24",
-   "tier": "ok",
-   "evidence": "Company + SEC",
-   "headline": "Dell's AI server backlog reaches $132.3 billion after $60.2 billion of orders in one quarter",
-   "dek": "Revenue doubled to $54.9 billion and Dell raised its full-year target to $202 billion, a read on how much AI hardware is still on order.",
-   "facts": [
-    {
-     "stat": "$132.3B",
-     "text": "Dell's AI backlog at the end of the quarter, after it booked $60.2B of AI orders",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$22.0B",
-     "text": "AI server revenue in the quarter, up 291% from $5.6B a year earlier",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$54.9B",
-     "text": "total revenue, up 103%, against about $49.3B Wall Street expected. Shares rose nearly 4% after hours",
-     "s": [
-      1,
-      3
-     ]
-    },
-    {
-     "stat": "$202B",
-     "text": "full-year revenue guidance, raised from $192B, including $78B of AI server revenue, up from $74B",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Backlog is not revenue",
-    "text": "Dell does not say how much of the backlog ships this fiscal year or what customers can cancel. PC revenue grew 3% and its operating income fell 6%.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Dell, fiscal Q3 2027, $ billions",
-    "data": [
-     [
-      "AI backlog",
-      132.3,
-      "$132.3B",
-      "main"
-     ],
-     [
-      "AI orders booked",
-      60.2,
-      "$60.2B",
-      "main"
-     ],
-     [
-      "Total revenue",
-      54.9,
-      "$54.9B",
-      "ctx"
-     ],
-     [
-      "AI server revenue",
-      22.0,
-      "$22.0B",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Dell Technologies",
-     "kind": "Company",
-     "desc": "Q3 fiscal 2027 results, Nov 24",
-     "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"
-    },
-    {
-     "name": "SEC",
-     "kind": "Filing",
-     "desc": "Form 8-K, exhibit 99.1",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
-    },
-    {
-     "name": "Proactive via Yahoo Finance",
-     "kind": "Press",
-     "desc": "Estimates and after-hours move",
-     "url": "https://finance.yahoo.com/technology/articles/dell-shares-rise-earnings-beat-213400130.html"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-11-29/dell/"
-  },
-  {
-   "id": "megaspeed",
-   "topic": "Chips",
-   "date": "Nov 23",
+   "id": "openai-apple-countersuit",
+   "topic": "Models",
+   "date": "Nov 27",
    "tier": "warn",
-   "evidence": "Press reports",
-   "headline": "US blacklists Megaspeed and six linked firms, one an Alibaba unit, over chip diversion risk",
-   "dek": "Exports to the seven now need a license that will normally be denied. Megaspeed sits at the center of the reports around Jensen Huang.",
+   "evidence": "Press on court filing",
+   "headline": "OpenAI countersues Apple, alleging trade secret theft and pressure on shared suppliers",
+   "dek": "The fight over OpenAI's devices now runs both ways, with trial in Apple's case set for July 2027.",
    "facts": [
     {
-     "stat": "7",
-     "text": "entities added to the Entity List by the Commerce Department's Bureau of Industry and Security: Megaspeed International plus six others",
+     "stat": "Nov 27",
+     "text": "OpenAI filed counterclaims in federal court in San Jose, citing federal trade secret law, contract interference and California unfair competition law",
      "s": [
-      1
-     ]
-    },
-    {
-     "stat": "3",
-     "text": "countries named: three of the six others are in Malaysia, two in Singapore and one in Thailand. Megaspeed is based in Singapore",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Denial",
-     "text": "the presumption for license requests for any item under US export rules, including Nvidia's top GPUs. Shipments already under way get 30 days",
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "stat": "$4.2B",
-     "text": "what Alibaba's Singapore unit Apex Enterprise Solutions prepaid Megaspeed and others to rent computing capacity, a person familiar told Reuters",
-     "s": [
+      1,
       2
+     ]
+    },
+    {
+     "stat": "100+",
+     "text": "confidential files on an unreleased OpenAI device that a returning employee sent to personal accounts, OpenAI said in an October filing",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Jul 19, 2027",
+     "text": "trial date in Apple's July suit against OpenAI, io and two former Apple staff, before Judge Edward Davila",
+     "s": [
+      1
      ]
     }
    ],
    "open": {
-    "label": "Disputed",
-    "text": "BIS cites a risk of diversion, not proven diversion. Alibaba calls Apex's listing erroneous, Megaspeed calls itself lawful, and Malaysia says one listed firm is not Malaysian.",
+    "label": "No damages, no suppliers named",
+    "text": "The reports give no damages figure and name none of the suppliers Apple allegedly pressured. Apple called the counterclaims a bid to distract from its own case.",
     "s": [
      2,
      1
     ]
    },
    "chart": {
-    "type": "hbars",
-    "title": "Entities added, by country named",
-    "data": [
-     [
-      "Singapore, incl. Megaspeed",
-      3,
-      "3",
-      "main"
-     ],
-     [
-      "Malaysia",
-      3,
-      "3",
-      "main"
-     ],
-     [
-      "Thailand",
-      1,
-      "1",
-      "main"
-     ]
+    "type": "diagram",
+    "zone": "N.D. Cal., Judge Davila",
+    "nodes": [
+     "Apple sues: Jul 10",
+     "OpenAI counters",
+     "Trial: Jul 19 2027"
     ],
-    "max": 3,
-    "note": "Per Al Jazeera. Malaysia disputes one listing."
+    "target": "OpenAI",
+    "target_sub": "devices, io"
    },
    "sources": [
     {
-     "name": "Al Jazeera",
+     "name": "Stock Analysis",
      "kind": "Press",
-     "desc": "Megaspeed Entity List listing",
-     "url": "https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list"
+     "desc": "Countersuit, docket details, Nov 27",
+     "url": "https://stockanalysis.com/news/openai-countersues-apple-trade-secrets/"
     },
     {
-     "name": "ShiftDelete",
+     "name": "Political.org",
      "kind": "Press",
-     "desc": "Listed firms, license terms, Alibaba reply",
-     "url": "https://shiftdelete.net/en/us-entity-list-megaspeed-alibaba-apex-nvidia"
+     "desc": "Supplier claims, Apple response",
+     "url": "https://political.org/2026/11/27/openai-countersues-apple-accusing-it-of-stealing-trade-secrets-and-pressuring-hardware-suppliers/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-11-29/megaspeed/"
-  },
-  {
-   "id": "crowdstrike-zscaler",
-   "topic": "Money",
-   "date": "Nov 23",
-   "tier": "ok",
-   "evidence": "SEC filing",
-   "headline": "CrowdStrike agrees to buy Zscaler for about $43.9 billion in stock",
-   "dek": "CrowdStrike says its product for securing AI agents passed $100 million in annual recurring revenue in its first year.",
-   "facts": [
-    {
-     "stat": "$43.9B",
-     "text": "the value CrowdStrike's all-stock offer puts on Zscaler, announced with its quarterly results",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "1.135",
-     "text": "CrowdStrike shares for each Zscaler share",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$100M+",
-     "text": "annual recurring revenue of Falcon Guardian, which secures AI agents, in its first year, CEO George Kurtz said",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "17.67%",
-     "text": "Zscaler's rise on Monday, while CrowdStrike fell 8.92% on a day the Nasdaq rose 6.51%",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Not closed",
-    "text": "The deal needs regulatory approvals and a Zscaler shareholder vote. CrowdStrike's release gives no expected closing date or premium.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Monday's moves, % change",
-    "data": [
-     [
-      "Zscaler",
-      17.67,
-      "+17.67%",
-      "main"
-     ],
-     [
-      "CrowdStrike",
-      8.92,
-      "-8.92%",
-      "ctx"
-     ]
-    ],
-    "note": "The grey bar is a fall."
-   },
-   "sources": [
-    {
-     "name": "CrowdStrike",
-     "kind": "Filing",
-     "desc": "8-K exhibit: results and deal terms",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
-    },
-    {
-     "name": "The Motley Fool",
-     "kind": "Press",
-     "desc": "Monday's share moves",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-11-29/crowdstrike-zscaler/"
+   "url": "https://receiptswire.com/e/2026-11-30/openai-apple-countersuit/"
   }
  ],
  "brief": [
   {
+   "id": "nvidia",
+   "kick": "Chips",
+   "big": "Dec 1",
+   "line": "Huang faces House committees, after a White House adviser said a few top chips may be in bad hands."
+  },
+  {
+   "id": "glm-delay",
+   "kick": "Models",
+   "big": "~3T",
+   "line": "Zhipu's planned GLM-5.5 misses November as US compute rules bite, Reuters reports."
+  },
+  {
+   "id": "sierra-series-f",
+   "kick": "Agents",
+   "big": "$30B",
+   "line": "Customer service agent maker Sierra doubles its valuation in six months."
+  },
+  {
    "id": "holiday-ai-traffic",
    "kick": "Agents",
    "big": "$13.1B",
-   "line": "Record US online spending on Black Friday, as AI-referred visits doubled, Adobe says."
+   "line": "Record US Black Friday online spending, as AI-referred visits doubled, Adobe says."
   },
   {
-   "id": "truelayer-agent-pay",
-   "kick": "Agents",
-   "big": "1st",
-   "line": "A UK AI agent paid a retailer straight from a bank account, under a limit the bank enforces."
-  },
-  {
-   "id": "blackwell-shanghai",
-   "kick": "Chips",
-   "big": "GB300",
-   "line": "A banned Nvidia rack pledged as loan collateral at a Shanghai data center, Bloomberg reports."
-  },
-  {
-   "id": "nvidia-sea-halt",
-   "kick": "Chips",
-   "big": "4",
-   "line": "Southeast Asian countries where Nvidia halted AI server shipments, the FT reports."
-  },
-  {
-   "id": "openai-apple-countersuit",
+   "id": "riemann-proof",
    "kick": "Models",
-   "big": "2027",
-   "line": "OpenAI countersued Apple over trade secrets and suppliers; trial is set for July 2027."
+   "big": "6 of 6",
+   "line": "Lean kernels accept a shortened Claude-assisted Riemann proof. Peer review has not started."
   }
  ],
  "coming": [
@@ -1193,9 +1186,21 @@
    "nvidia"
   ],
   [
+   "Thu",
+   "Dec 3",
+   "Huang before Senate Banking, in public",
+   "nvidia"
+  ],
+  [
    "Fri",
    "Dec 11",
    "FTSE Russell adds Anthropic, if eligible",
+   "anthropic-ipo"
+  ],
+  [
+   "Tue",
+   "Dec 15",
+   "Up to 303M Anthropic shares can unlock",
    "anthropic-ipo"
   ]
  ]
