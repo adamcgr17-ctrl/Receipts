@@ -1,0 +1,1150 @@
+{
+ "published_at": "2026-12-02T05:50-06:00",
+ "stories": [
+  {
+   "id": "nvidia",
+   "topic": "Chips",
+   "date": "Dec 1",
+   "tier": "warn",
+   "evidence": "Lawmakers, via press",
+   "headline": "Huang told House investigators some Nvidia chips reached China, lawmakers say",
+   "dek": "Democrats call it a reversal of his denials; Republicans describe a smaller shift. He testifies in public on Thursday.",
+   "facts": [
+    {
+     "stat": "~12 hrs",
+     "text": "Huang's closed-door interview under oath on Dec 1 with House Foreign Affairs and the select committee on China. Lawmakers plan to release a transcript",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Diverted",
+     "text": "Rep. Gregory Meeks said Huang now agrees some Nvidia chips were diverted to China. Huang said Nvidia never knowingly sold restricted chips to customers it believed were diverting them",
+     "s": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "$25M",
+     "text": "Nvidia's donation to the White House ballroom, which Huang said the White House solicited",
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "stat": "+2.5%",
+     "text": "Nvidia's gain on Tuesday, followed by a 2.3% drop in premarket trading on Wednesday",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Whose account",
+    "text": "No transcript is public yet. Chair Brian Mast said Huang often answered that he did not recall, and Republicans said he could not say how much business Nvidia did with Megaspeed. Nvidia's general counsel gives his own interview today.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Nvidia, $ per share",
+    "data": [
+     [
+      "Nov 27",
+      150.49,
+      "$150.49",
+      "ctx"
+     ],
+     [
+      "Nov 30",
+      152.55,
+      "$152.55",
+      "ctx"
+     ],
+     [
+      "Dec 1*",
+      156.36,
+      "~$156.36",
+      "main"
+     ]
+    ],
+    "note": "Closes from sources 4 and 5. *Derived: the Nov 30 close plus the reported 2.5% gain."
+   },
+   "sources": [
+    {
+     "name": "NPR via GPB",
+     "kind": "Press",
+     "desc": "Account of the House interview",
+     "url": "https://www.gpb.org/news/2026/12/01/lawmakers-describe-willful-blindness-by-nvidias-huang-about-national-security"
+    },
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "Lawmakers' statements and share moves",
+     "url": "https://stockanalysis.com/news/lawmakers-say-huang-admits-chips-rerouted-to-china/"
+    },
+    {
+     "name": "AFP via The Korea Times",
+     "kind": "Press",
+     "desc": "Meeks quote and Nvidia statement",
+     "url": "https://www.koreatimes.co.kr/world/20261202/us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china"
+    },
+    {
+     "name": "Yahoo Finance",
+     "kind": "Press",
+     "desc": "Market live blog and closes, Nov 30",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+    },
+    {
+     "name": "The Motley Fool",
+     "kind": "Press",
+     "desc": "Friday's close, Nov 27",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
+    }
+   ]
+  },
+  {
+   "id": "aws-reinvent",
+   "topic": "Chips",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "Company keynote",
+   "headline": "AWS plans 2 million more Nvidia GPUs and a Trainium 4 with 10 times Trainium 3's compute",
+   "dek": "Amazon is buying more of Nvidia's chips while building its own, with OpenAI signed up to run on two Trainium generations.",
+   "facts": [
+    {
+     "stat": "2M",
+     "text": "more Nvidia GPUs AWS plans to deploy over the next two years, announced at re:Invent on Dec 1",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "10x",
+     "text": "Trainium 4's FP4 compute versus Trainium 3, with 5x the memory bandwidth. Its UltraServers are expected in the second half of 2027",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "~2 GW",
+     "text": "of compute OpenAI agreed to use through AWS on Trainium3 and Trainium4. Amazon plans to invest $50B in OpenAI",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "2.5x",
+     "text": "the inference performance AWS claims for its new P7 VeraRubin UltraServers over GB300 UltraServers",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "No price tag",
+    "text": "AWS gave no capital spending figure in the keynote. Bloomberg reported that Amazon plans to sell Trainium chips to outside customers from late 2027; Amazon has not confirmed a date.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Trainium 4 versus Trainium 3, multiple",
+    "data": [
+     [
+      "Trainium 3",
+      1,
+      "1x",
+      "ctx"
+     ],
+     [
+      "FP4 compute",
+      10,
+      "10x",
+      "main"
+     ],
+     [
+      "Memory bandwidth",
+      5,
+      "5x",
+      "main"
+     ],
+     [
+      "Memory capacity",
+      2,
+      "2x",
+      "main"
+     ],
+     [
+      "Power efficiency",
+      2,
+      "2x",
+      "main"
+     ]
+    ],
+    "note": "AWS keynote figures, not independent tests. Trainium 4 UltraServers are due in H2 2027."
+   },
+   "sources": [
+    {
+     "name": "ITPro",
+     "kind": "Press",
+     "desc": "Live blog of the Dec 1 keynote",
+     "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+    },
+    {
+     "name": "Logicata",
+     "kind": "Press",
+     "desc": "List of 31 keynote announcements",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "kind": "Press",
+     "desc": "re:Invent schedule, OpenAI deal, Trainium plans",
+     "url": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent"
+    }
+   ]
+  },
+  {
+   "id": "holiday-ai-traffic",
+   "topic": "Agents",
+   "date": "Dec 2",
+   "tier": "warn",
+   "evidence": "Press + Adobe data",
+   "headline": "AI agents placed about $20M of orders on Stripe's Link from Black Friday to Cyber Monday",
+   "dek": "Shoppers used AI to find deals far more than to pay with it. Adobe says Cyber Monday set a $15.6 billion online record.",
+   "facts": [
+    {
+     "stat": "~$20M",
+     "text": "orders AI agents placed through Stripe's Link wallet from Black Friday through Cyber Monday, per the New York Times. Businesses on Stripe processed about $40B over those days last year",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$15.6B",
+     "text": "US online spending on Cyber Monday, up 9.5% and a one-day record, per Adobe",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "+91%",
+     "text": "AI-referred visits to US retail sites on Cyber Monday. Those visits converted 72% better than other traffic",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "+95%",
+     "text": "Black Friday agent spending on Link versus the Friday before, per Stripe's chief economist. Link figures include travel",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Small and hard to size",
+    "text": "Stripe and Shopify did not disclose total agent purchases, and the $20M leaves out some business deals. Shopify's 560% rise in AI-channel orders counts shoppers who found a product through AI and then bought it themselves.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Growth from a year earlier",
+    "data": [
+     [
+      "Shopify AI-channel orders",
+      560,
+      "+560%",
+      "main"
+     ],
+     [
+      "AI-referred retail visits",
+      91,
+      "+91%",
+      "main"
+     ],
+     [
+      "Cyber Monday online spend",
+      9.5,
+      "+9.5%",
+      "ctx"
+     ]
+    ],
+    "max": 640,
+    "note": "Shopify figure per The Star; the others are Adobe, for Cyber Monday. AI referrals and AI-channel orders are not purchases made by agents."
+   },
+   "sources": [
+    {
+     "name": "AI Matter",
+     "kind": "Press",
+     "desc": "Summary of The Star on agent orders",
+     "url": "https://aimatter.in/2026/12/02/ai-agents-placed-only-us-20-million-of-black/"
+    },
+    {
+     "name": "Finwire",
+     "kind": "Press",
+     "desc": "Analysis citing Stripe, Forter and the NYT",
+     "url": "https://finwire.io/news/general/ai-shopping-agents-showed-up-shoppers-kept-their-cards"
+    },
+    {
+     "name": "Adobe",
+     "kind": "Data",
+     "desc": "Cyber Monday online sales results",
+     "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "Market data",
+   "disclosure": true,
+   "headline": "Anthropic closes at $110.76, up 4.05%, a second record close as analysts start coverage",
+   "dek": "The stock sits 50% above its Nov 25 low. Up to 303 million more shares can be sold from Dec 15.",
+   "facts": [
+    {
+     "stat": "$110.76",
+     "text": "ANT's close on Dec 1, up 4.05%, after a 15.86% jump to $106.45 the day before",
+     "s": [
+      1,
+      4
+     ]
+    },
+    {
+     "stat": "+50%",
+     "text": "above the $73.85 low of Nov 25, and 33% above the $83 IPO price (derived)",
+     "s": [
+      1,
+      6
+     ]
+    },
+    {
+     "stat": "$135",
+     "text": "the highest price target among Canaccord, Wedbush and William Blair, which began coverage with buy ratings",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "303M",
+     "text": "shares that can unlock on Dec 15, after about 315M were freed on the first trading day",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Why it moved",
+    "text": "Reports credit the new buy ratings and a fund letter saying Anthropic's revenue run rate could approach $1 trillion by end-2027. That is an investor's projection, not company guidance.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Nov 25 low",
+      73.85,
+      "$73.85",
+      "ctx"
+     ],
+     [
+      "Nov 27",
+      91.88,
+      "$91.88",
+      "ctx"
+     ],
+     [
+      "Nov 30",
+      106.45,
+      "$106.45",
+      "ctx"
+     ],
+     [
+      "Dec 1",
+      110.76,
+      "$110.76",
+      "main"
+     ]
+    ],
+    "note": "Closing prices from sources 1, 4 and 5, except the Nov 25 intraday low."
+   },
+   "sources": [
+    {
+     "name": "TokenPost",
+     "kind": "Press",
+     "desc": "Dec 1 close and Nov 25 low",
+     "url": "https://www.tokenpost.com/news/investing/66400"
+    },
+    {
+     "name": "ROIC.ai",
+     "kind": "Press",
+     "desc": "Analyst coverage and fund letter",
+     "url": "https://www.roic.ai/news/anthropic-shares-extend-rally-with-4-gain-after-record-close-12-01-2026"
+    },
+    {
+     "name": "Oninvest",
+     "kind": "Press",
+     "desc": "Lock-up schedule, Bloomberg",
+     "url": "https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price"
+    },
+    {
+     "name": "Yahoo Finance",
+     "kind": "Press",
+     "desc": "Market live blog and closes, Nov 30",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+    },
+    {
+     "name": "The Motley Fool",
+     "kind": "Press",
+     "desc": "Friday's close, range, volume",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
+    },
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Pricing announcement, Nov 18",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+    }
+   ]
+  },
+  {
+   "id": "amazon-ergo",
+   "topic": "Models",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "disclosure": true,
+   "headline": "Amazon releases Ergo, an open-weight coding model priced at $1 per million input tokens",
+   "dek": "Amazon's own tests put it ahead of Opus 5.5 on one coding benchmark and well behind the leaders on a harder terminal test.",
+   "facts": [
+    {
+     "stat": "1.1T",
+     "text": "total parameters in a mixture-of-experts design, about 55 billion active per token, with a 1 million token context",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$1 / $3",
+     "text": "Bedrock price per million input and output tokens. Weights are free on Hugging Face, but large model-hosting businesses need a separate deal",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "74.2%",
+     "text": "Ergo's DeepSWE score in Amazon's table, above Opus 5.5 at 71.3% and below Kimi K3.1 Pro at 77.9%",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "46.2%",
+     "text": "Ergo on Terminal-Bench 4.0, against 65.2% for Opus 5.5 and Fable 5.2 on the public leaderboard",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Vendor numbers",
+    "text": "Ergo's scores are Amazon's own runs, and Amazon has not said whether it used the public leaderboards' time and compute limits. An Epoch AI audit found DeepSWE marks some correct solutions as failures.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Terminal-Bench 4.0, % of tasks solved",
+    "data": [
+     [
+      "Opus 5.5",
+      65.2,
+      "65.2%",
+      "ctx"
+     ],
+     [
+      "Fable 5.2",
+      65.2,
+      "65.2%",
+      "ctx"
+     ],
+     [
+      "Kimi K3.1 Pro",
+      63.3,
+      "63.3%",
+      "ctx"
+     ],
+     [
+      "GPT-6 Astra",
+      58.3,
+      "58.3%",
+      "ctx"
+     ],
+     [
+      "Amazon Ergo",
+      46.2,
+      "46.2%",
+      "main"
+     ]
+    ],
+    "max": 100,
+    "note": "Opus and Fable from the public leaderboard; the other scores were measured by Amazon."
+   },
+   "sources": [
+    {
+     "name": "XenoSpectrum",
+     "kind": "Press",
+     "desc": "Breakdown of Amazon's model card and benchmarks",
+     "url": "https://xenospectrum.com/en/amazon-ergo-coding-benchmarks/"
+    },
+    {
+     "name": "Logicata",
+     "kind": "Press",
+     "desc": "Keynote announcements, Ergo price and speed",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-pacing",
+   "topic": "Models",
+   "date": "Nov 30",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "disclosure": true,
+   "headline": "Anthropic delays pretraining its next model at least six weeks and asks Congress for limits",
+   "dek": "Amodei wants a legal 60 to 90 day wait before a much stronger model helps build its successor. OpenAI answered hours later.",
+   "facts": [
+    {
+     "stat": "6+ weeks",
+     "text": "the delay to pretraining Anthropic had planned for November, now January 2027 at the earliest, to secure the model's weights and make it behave more reliably",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "60-90 days",
+     "text": "the wait Amodei wants the law to require before a substantially more capable model can help build its successors. Anthropic will try a 14-day version itself, with safety work exempt",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "100+",
+     "text": "technical staff Anthropic says it moved into safety and security, while six METR researchers got access comparable to its internal risk teams",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "11 days",
+     "text": "how long OpenAI paused training and evaluation of its top models, Sept 20 to Oct 1. Altman and Brockman's Nov 30 essay said such pauses carry a real competitive cost",
+     "s": [
+      2,
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Delay of what, and who follows",
+    "text": "Bloomberg's report says a model release was delayed; VentureBeat says pretraining. We could not load Amodei's essay to settle it. OpenAI's essay names no regulator or enforcement, and no other lab has matched the delay.",
+    "s": [
+     3,
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Waits and pauses, days",
+    "data": [
+     [
+      "OpenAI pause, Sep-Oct",
+      11,
+      "11",
+      "ctx"
+     ],
+     [
+      "Anthropic's own wait",
+      14,
+      "14",
+      "main"
+     ],
+     [
+      "Pretraining delay",
+      42,
+      "42+",
+      "main"
+     ],
+     [
+      "Proposed legal wait",
+      90,
+      "60-90",
+      "guide"
+     ]
+    ],
+    "note": "42 days is six weeks. Hatched bar is a proposal, drawn at its upper end."
+   },
+   "sources": [
+    {
+     "name": "VentureBeat",
+     "kind": "Press",
+     "desc": "Amodei essay and delay, Nov 30",
+     "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
+    },
+    {
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "OpenAI essay and its September pause, Dec 1",
+     "url": "https://www.techtimes.com/articles/331874/20261201/openai-superintelligence-pledge-cites-competitive-cost-11-day-pause-anthropic-delays-six-weeks.htm"
+    },
+    {
+     "name": "Bloomberg Law",
+     "kind": "Press",
+     "desc": "Amodei and Altman essays, Nov 30",
+     "url": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-delays-ai-model-urges-rules-to-slow-development-1"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-sea-halt",
+   "topic": "Chips",
+   "date": "Nov 26",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Nvidia halts AI server shipments to four Southeast Asian countries, the FT reports",
+   "dek": "Dell and Supermicro told buyers in Malaysia, Singapore, Thailand and Indonesia their orders will not ship as new US chip rules bite.",
+   "facts": [
+    {
+     "stat": "4",
+     "text": "countries, Malaysia, Singapore, Thailand and Indonesia, where Nvidia told partners including Dell and Supermicro to stop shipping servers with its chips",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$104B",
+     "text": "revenue Nvidia booked through its Singapore subsidiary in 2025, up 72%, per company accounts cited by the FT. Some of it is Taiwan and China revenue",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "~$500M",
+     "text": "in loans banks halted to Singapore cloud provider Aolani, which planned to rent computing to ByteDance, the FT reported",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "90 days",
+     "text": "what cloud providers have to apply for a license under the new US rules. A cloud executive called it chaos",
+     "s": [
+      2,
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Anonymous and maybe temporary",
+    "text": "The report rests on three people familiar with the matter. Nvidia, Dell and Supermicro did not respond to Reuters, and no source says how long the halt lasts. Bloomberg put Aolani's loan at $480M.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Nvidia revenue booked in Singapore, $ billions",
+    "data": [
+     [
+      "2024*",
+      60.5,
+      "~$60.5B",
+      "ctx"
+     ],
+     [
+      "2025",
+      104,
+      "$104B",
+      "main"
+     ]
+    ],
+    "note": "Per the FT, from company accounts. *Derived: $104B divided by 1.72."
+   },
+   "sources": [
+    {
+     "name": "Reuters via Business Standard",
+     "kind": "Press",
+     "desc": "Shipment halt, citing the FT",
+     "url": "https://www.business-standard.com/world-news/nvidia-halts-shipments-of-ai-servers-to-four-southeast-asian-countries-126112601562_1.html"
+    },
+    {
+     "name": "The Decoder",
+     "kind": "Press",
+     "desc": "Partners, Aolani loans, licenses",
+     "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/"
+    },
+    {
+     "name": "The National",
+     "kind": "Press",
+     "desc": "Singapore unit revenue",
+     "url": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/"
+    }
+   ]
+  },
+  {
+   "id": "spacex-bloom",
+   "topic": "Chips",
+   "date": "Nov 30",
+   "tier": "warn",
+   "evidence": "Press on permit filing",
+   "headline": "SpaceX plans 4.3 gigawatts of Bloom fuel cells for a Texas AI data center, permit shows",
+   "dek": "An AI campus making its own power at that scale skips the grid queue. Bloom shares rose 18% on the report.",
+   "facts": [
+    {
+     "stat": "4.3 GW",
+     "text": "of Bloom Energy fuel cells SpaceX plans at its Starbase, Texas data center, to help train a model for its planned Starmind orbital network",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Nov 13",
+     "text": "date of the air permit application to the Texas Commission on Environmental Quality, which Bloomberg obtained through a records request",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "+18.03%",
+     "text": "Bloom Energy's gain on Monday, followed by 8.99% more after hours, above $209",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$24B",
+     "text": "the computing campus and power plant SpaceX proposed near Brownsville in a Nov 9 city notice",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No contract",
+    "text": "The permit does not set up a supply contract or say what the equipment costs, and gives no build date. Neither company has commented in these reports. Brownsville holds a hearing on tax incentives Dec 9.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Starbase, Texas",
+    "nodes": [
+     "Bloom fuel cells",
+     "4.3 GW on site",
+     "AI data center"
+    ],
+    "target": "AI model",
+    "target_sub": "for Starmind"
+   },
+   "sources": [
+    {
+     "name": "TeslaNorth",
+     "kind": "Press",
+     "desc": "Permit details, citing Bloomberg, Nov 30",
+     "url": "https://teslanorth.com/2026/11/30/spacex-bloom-energy-starbase-texas-ai-data-center"
+    },
+    {
+     "name": "TokenPost",
+     "kind": "Press",
+     "desc": "Permit and Bloom share move, Nov 30",
+     "url": "https://www.tokenpost.com/news/business/65440"
+    }
+   ]
+  },
+  {
+   "id": "sierra-series-f",
+   "topic": "Agents",
+   "date": "Nov 27",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Sierra raises $1.75 billion at a $30 billion valuation, double its May price",
+   "dek": "Investors are paying up for agents that already handle customer service at big banks, sold on outcome-based pricing.",
+   "facts": [
+    {
+     "stat": "$1.75B",
+     "text": "Series F led by Greenoaks and Lightspeed Venture Partners, valuing Sierra at $30 billion",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$15B",
+     "text": "Sierra's valuation in May, when it raised $950 million and reported $150 million of annual recurring revenue",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$400M",
+     "text": "run-rate revenue, which doubled in five months as outcome-based pricing caught on, per Sierra as cited by The AI Insider",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~Half",
+     "text": "of Fortune 50 companies use Sierra, it says, including BNY, HSBC, Wells Fargo and JPMorganChase",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Unconfirmed",
+    "text": "We could not read a Sierra announcement of the round. The Information reported talks at $30 billion earlier in November, and run-rate revenue is not audited.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Sierra's valuation, $ billions",
+    "data": [
+     [
+      "May 2026",
+      15,
+      "$15B",
+      "ctx"
+     ],
+     [
+      "Nov 2026",
+      30,
+      "$30B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The AI Insider",
+     "kind": "Press",
+     "desc": "Series F report, Nov 27",
+     "url": "https://theaiinsider.tech/2026/11/27/sierra-doubles-valuation-to-30b-with-1-75b-series-f-as-enterprise-ai-agent-demand-surges/"
+    },
+    {
+     "name": "SiliconANGLE",
+     "kind": "Press",
+     "desc": "May round at $15B",
+     "url": "https://siliconangle.com/2026/05/04/ai-agent-startup-sierra-valued-15b-new-950m-funding-round"
+    },
+    {
+     "name": "The Information",
+     "kind": "Press",
+     "desc": "Talks at $30B valuation",
+     "url": "https://www.theinformation.com/articles/bret-taylors-sierra-talks-raise-30-billion-valuation"
+    }
+   ]
+  },
+  {
+   "id": "sap-cuts",
+   "topic": "Jobs",
+   "date": "Nov 26",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "SAP weighs cutting at least 10,000 jobs, about 9% of staff, in an AI restructuring",
+   "dek": "It would be SAP's second 10,000-job overhaul in under three years. SAP has not confirmed the number.",
+   "facts": [
+    {
+     "stat": "10,000+",
+     "text": "positions SAP is looking to cut, Bloomberg reported on Nov 26",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "113,076",
+     "text": "people in SAP's global workforce, so the cut would be about 9%",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "€3.1B",
+     "text": "what SAP's 2024 restructuring cost. CEO Christian Klein targets a €2B efficiency gain by 2028",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not final",
+    "text": "SAP says only that it continuously reviews its organization. The plan is not final and no timing or cost has been given.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 9,
+    "big": "~9%",
+    "label": "of SAP's 113,076 staff in the reported cut"
+   },
+   "sources": [
+    {
+     "name": "TheStreet via Yahoo Finance",
+     "kind": "Press",
+     "desc": "SAP cuts, citing Bloomberg, Nov 28",
+     "url": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-10-000-job-153700744.html"
+    }
+   ]
+  },
+  {
+   "id": "eon-round",
+   "topic": "Money",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "Eon raises $250 million at a $7 billion valuation, up from $4 billion a year ago",
+   "dek": "Investors are paying up for backup software that turns stored company data into context AI agents can use.",
+   "facts": [
+    {
+     "stat": "$250M",
+     "text": "round led by Georgian, with Sequoia Capital, Lightspeed, Greenoaks and Elad Gil also investing",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$7B",
+     "text": "valuation, 1.75 times the $4B of its $300M Series D about a year earlier",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "10x",
+     "text": "growth in annualized run-rate revenue, CEO Ofir Ehrlich said, without giving a figure",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "500",
+     "text": "companies using the product Eon launched last year",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No revenue number",
+    "text": "Eon gave a growth multiple but no revenue figure, so the valuation cannot be checked against sales.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Eon's valuation, $ billions",
+    "data": [
+     [
+      "Nov 2024",
+      1.4,
+      "$1.4B",
+      "ctx"
+     ],
+     [
+      "Late 2025",
+      4,
+      "$4B",
+      "ctx"
+     ],
+     [
+      "Dec 2026",
+      7,
+      "$7B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "kind": "Press",
+     "desc": "Round details from the company",
+     "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    }
+   ]
+  },
+  {
+   "id": "truelayer-agent-pay",
+   "topic": "Agents",
+   "date": "Nov 27",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "Papa Johns' AI agent makes the UK's first agentic Pay by Bank payment, under bank-set limits",
+   "dek": "Agents can now pay UK merchants straight from a bank account, with the bank, not the agent, enforcing the spending cap.",
+   "facts": [
+    {
+     "stat": "1st",
+     "text": "time an AI agent completed a Pay by Bank payment to a named UK retailer, and the first agent use of Lloyds' and NatWest's recurring payment APIs",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Limit",
+     "text": "set once by the customer with their bank, per merchant or per period; the bank declines any payment above it",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$150B+",
+     "text": "TrueLayer's yearly payment volume across almost 30 million users",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "21 of 199",
+     "text": "applicants picked for the FCA's Supercharged Sandbox, whose agentic payments cohort runs to Dec 31",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "A sandbox test",
+    "text": "The payment ran inside the regulator's sandbox. Neither company gave an amount, a volume or a date for a public launch.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Customer's bank",
+    "nodes": [
+     "Limit set once",
+     "Agent asks to pay",
+     "Bank checks limit"
+    ],
+    "target": "Merchant",
+    "target_sub": "Papa Johns"
+   },
+   "sources": [
+    {
+     "name": "TrueLayer",
+     "kind": "Company",
+     "desc": "Papa Johns announcement, Nov 27",
+     "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/"
+    },
+    {
+     "name": "TrueLayer",
+     "kind": "Company",
+     "desc": "FCA sandbox selection, Jul 22",
+     "url": "https://truelayer.com/newsroom/announcements/truelayer-selected-for-fcas-supercharged-sandbox-to-test-agentic-payments/"
+    }
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "id": "nvidia",
+   "kick": "Chips",
+   "big": "12 hrs",
+   "line": "Huang told House investigators some Nvidia chips reached China, lawmakers say."
+  },
+  {
+   "id": "aws-reinvent",
+   "kick": "Chips",
+   "big": "2M",
+   "line": "More Nvidia GPUs AWS plans over two years, beside its own Trainium 4."
+  },
+  {
+   "id": "holiday-ai-traffic",
+   "kick": "Agents",
+   "big": "~$20M",
+   "line": "Orders AI agents placed on Stripe's Link from Black Friday to Cyber Monday."
+  },
+  {
+   "id": "anthropic-ipo",
+   "kick": "Money",
+   "big": "$110.76",
+   "line": "Anthropic's second record close in a row, up 4.05%."
+  },
+  {
+   "id": "amazon-ergo",
+   "kick": "Models",
+   "big": "$1",
+   "line": "Per million input tokens for Amazon's new open-weight coding model."
+  }
+ ],
+ "coming": [
+  [
+   "Wed",
+   "Dec 2",
+   "Nvidia's general counsel before House panels",
+   "nvidia"
+  ],
+  [
+   "Thu",
+   "Dec 3",
+   "Huang before Senate Banking, in public",
+   "nvidia"
+  ],
+  [
+   "Wed",
+   "Dec 9",
+   "Brownsville hearing on SpaceX tax incentives",
+   "spacex-bloom"
+  ],
+  [
+   "Fri",
+   "Dec 11",
+   "FTSE Russell adds Anthropic, if eligible",
+   "anthropic-ipo"
+  ],
+  [
+   "Tue",
+   "Dec 15",
+   "Up to 303M Anthropic shares can unlock",
+   "anthropic-ipo"
+  ]
+ ]
+}
