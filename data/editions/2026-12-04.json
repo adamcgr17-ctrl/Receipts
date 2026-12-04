@@ -1,0 +1,1091 @@
+{
+ "published_at": "2026-12-04T06:06-06:00",
+ "stories": [
+  {
+   "id": "ai-job-cuts",
+   "topic": "Jobs",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Challenger data, via press",
+   "headline": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
+   "dek": "AI-linked cuts this year are now 2.6 times last year's, even as total layoff plans run 41% lower.",
+   "facts": [
+    {
+     "stat": "75,321",
+     "text": "announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray & Christmas.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "20,992",
+     "text": "of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "142,393",
+     "text": "AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "-41%",
+     "text": "total cuts through November, 692,510, against 1,170,821 in the same months of 2025.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Plans, not losses",
+    "text": "Challenger counts layoffs employers announce and the reasons they give. It does not track whether the jobs were actually lost or whether AI was the real cause.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "AI-cited US job cuts, January to November",
+    "data": [
+     [
+      "2025",
+      54694,
+      "54,694",
+      "ctx"
+     ],
+     [
+      "2026",
+      142393,
+      "142,393",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "TheStreet Pro",
+     "kind": "Press",
+     "desc": "Summary of Challenger's November report",
+     "url": "https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return"
+    },
+    {
+     "name": "Trend and Ticker",
+     "kind": "Press",
+     "desc": "Challenger November figures, by sector",
+     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs"
+    }
+   ]
+  },
+  {
+   "id": "cognition-round",
+   "topic": "Money",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "Cognition raises $3B+ at a $78 billion valuation, up from $48 billion in September",
+   "dek": "The maker of the Devin coding agent tripled its price in six months as banks and chipmakers put it to work.",
+   "facts": [
+    {
+     "stat": "$3B+",
+     "text": "raised in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, announced on Dec 3.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$1.4B+",
+     "text": "annualized revenue run rate, up from nearly $900 million at its September round, per the company.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "~56x",
+     "text": "the valuation as a multiple of that run rate (derived: $78 billion divided by $1.4 billion).",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "14,000",
+     "text": "Citi engineers use Devin as the bank's main agentic coding tool, CEO Jane Fraser said in October.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Company figures",
+    "text": "Run-rate revenue is Cognition's own unaudited figure, and the company gave the round only as more than $3 billion.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Cognition's valuation, $ billions",
+    "data": [
+     [
+      "Jun 2026",
+      26,
+      "$26B",
+      "ctx"
+     ],
+     [
+      "Sep 2026",
+      48,
+      "$48B",
+      "ctx"
+     ],
+     [
+      "Dec 2026",
+      78,
+      "$78B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "kind": "Press",
+     "desc": "Details from Cognition's announcement",
+     "url": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+    },
+    {
+     "name": "Reuters via The Star",
+     "kind": "Press",
+     "desc": "Reuters report on the round",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round"
+    },
+    {
+     "name": "Channel Insider",
+     "kind": "Press",
+     "desc": "September round at $48 billion",
+     "url": "https://www.channelinsider.com/ai/news-cognition-devin-2b-funding-48b-valuation/"
+    },
+    {
+     "name": "Built In",
+     "kind": "Press",
+     "desc": "June round at $26 billion",
+     "url": "https://builtin.com/articles/cognition-raises-1b-26b-valuation-20260601"
+    }
+   ]
+  },
+  {
+   "id": "nvidia",
+   "topic": "Chips",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Hearing + press",
+   "headline": "Huang tells senators he believes Nvidia chips are being smuggled into China inside computers",
+   "dek": "It was his first public admission. Senators moved to compel Commerce Secretary Lutnick, who now says he will testify Dec 17.",
+   "facts": [
+    {
+     "stat": "First",
+     "text": "public admission by Huang that computers carrying Nvidia chips are being smuggled, while saying Nvidia never knowingly sold restricted chips to a diverter.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Dec 17",
+     "text": "the date Lutnick says he will testify, after Sen. Thom Tillis asked the committee to consider subpoenaing him.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~$7B",
+     "text": "Mellanox acquisition, tied to a 2020 agreement with China that Huang confirmed but said was not secret.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~12 hrs",
+     "text": "Huang's closed-door House interview on Dec 1, followed by 9 hours for general counsel Tim Teter on Dec 2.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Revenue by country",
+    "text": "Huang called reports that Singapore is nearly a quarter of Nvidia's revenue inaccurate and agreed to give the committee country figures. Sen. Warren says she will lead a longer investigation next year.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Hours of closed-door House questioning this week",
+    "data": [
+     [
+      "Huang, Dec 1",
+      12,
+      "~12 hrs",
+      "ctx"
+     ],
+     [
+      "Teter, Dec 2",
+      9,
+      "9 hrs",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Boston Globe",
+     "kind": "Press",
+     "desc": "Live coverage of the Senate Banking hearing",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+    },
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "Lawmakers on Teter's interview",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say"
+    },
+    {
+     "name": "Senate Banking Committee",
+     "kind": "Filing",
+     "desc": "Hearing page and video",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    }
+   ]
+  },
+  {
+   "id": "openai-round",
+   "topic": "Money",
+   "date": "Dec 1",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "OpenAI struggles to close a $20 billion round it had already cut from $30 billion, FT says",
+   "dek": "The round tests OpenAI's $1.25 trillion price after Anthropic's IPO, which one investor told the FT hurt OpenAI most.",
+   "facts": [
+    {
+     "stat": "$20B",
+     "text": "The revised target at a $1.25 trillion valuation, cut at the end of October from $30 billion at $1.4 trillion or more",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~$11B",
+     "text": "Committed at a first close in early November, per earlier Reuters and Bloomberg reports, with SoftBank and MGX among backers",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$852B",
+     "text": "OpenAI's valuation in its record $122 billion round in March",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Will it close",
+    "text": "OpenAI has not commented. The FT reports that a deadline led several investors to cut their allocations and that backers were given more time.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "OpenAI's current round, $ billions",
+    "data": [
+     [
+      "September target",
+      30,
+      "$30B",
+      "ctx"
+     ],
+     [
+      "Revised target",
+      20,
+      "$20B",
+      "main"
+     ],
+     [
+      "Committed, early Nov",
+      11,
+      "~$11B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Account of the FT report",
+     "url": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles"
+    }
+   ]
+  },
+  {
+   "id": "hut8-lease",
+   "topic": "Chips",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "SEC filing",
+   "headline": "Hut 8 signs an 18-year, $7.2 billion data center lease with an unnamed frontier AI lab",
+   "dek": "Labs are locking up powered sites for close to two decades; Hut 8's contracted AI rent now totals $35.4 billion.",
+   "facts": [
+    {
+     "stat": "200 MW",
+     "text": "Of energized, grid-connected capacity in the lease; a Hut 8 affiliate does the build-out, targeted for Q2 2027",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$400M",
+     "text": "Expected average annual net operating income from the lease over its base term, with rent rising 3% a year",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$21.3B",
+     "text": "The lease's potential value if the tenant uses both 10-year renewal options",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "+12%",
+     "text": "Hut 8's share gain in early trading on Dec 1, to $63.39",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who is the tenant",
+    "text": "Hut 8 calls the tenant only a developer of frontier AI models and has not said where the 200 MW site is.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Contract value, $ billions",
+    "data": [
+     [
+      "This lease, base term",
+      7.2,
+      "$7.2B",
+      "main"
+     ],
+     [
+      "With both renewals",
+      21.3,
+      "$21.3B",
+      "guide"
+     ],
+     [
+      "All Hut 8 AI leases, base",
+      35.4,
+      "$35.4B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Hut 8",
+     "kind": "Filing",
+     "desc": "Release filed with the SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm"
+    },
+    {
+     "name": "The Block",
+     "kind": "Press",
+     "desc": "Share reaction",
+     "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+    }
+   ]
+  },
+  {
+   "id": "salesforce-guide",
+   "topic": "Agents",
+   "date": "Dec 2",
+   "tier": "ok",
+   "evidence": "SEC filing + press",
+   "headline": "Salesforce drops about 11% after hours as it guides to 8% to 10% growth, below estimates",
+   "dek": "A leading seller of business agents is growing slower even with acquisitions, and investors marked it down.",
+   "facts": [
+    {
+     "stat": "$11.6B",
+     "text": "Q3 revenue, up 13%, including $470 million from Informatica, which Salesforce bought.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$12.14-12.29B",
+     "text": "Q4 revenue guidance, up 8% to 10%, against about $12.34 billion analysts expected.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$33.6B",
+     "text": "current remaining performance obligation, up 14%, a measure of contracted revenue for the next year.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "-10.87%",
+     "text": "the after-hours fall on Dec 2, from a $192.37 close to $171.45.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Agent revenue",
+    "text": "The filed results give no Agentforce revenue figure, so how much of the growth comes from agents is not in the filing.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Salesforce revenue growth, year on year",
+    "data": [
+     [
+      "Q3 actual",
+      13,
+      "13%",
+      "ctx"
+     ],
+     [
+      "Q4 guide",
+      9,
+      "8-10%",
+      "guide"
+     ]
+    ],
+    "note": "Q4 bar shows the midpoint of guidance."
+   },
+   "sources": [
+    {
+     "name": "Salesforce",
+     "kind": "Filing",
+     "desc": "Q3 FY27 results, 8-K exhibit",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+     "name": "Beinsure",
+     "kind": "Press",
+     "desc": "Guidance against estimates, share move",
+     "url": "https://beinsure.com/news/salesforce-stock-plunges-as-q4-guidance-disappoints/"
+    }
+   ]
+  },
+  {
+   "id": "aws-reinvent",
+   "topic": "Chips",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "Company keynote",
+   "headline": "AWS plans 2 million more Nvidia GPUs and a Trainium 4 with 10 times Trainium 3's compute",
+   "dek": "Amazon is buying more of Nvidia's chips while building its own, with OpenAI signed up to run on two Trainium generations.",
+   "facts": [
+    {
+     "stat": "2M",
+     "text": "more Nvidia GPUs AWS plans to deploy over the next two years, announced at re:Invent on Dec 1",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "10x",
+     "text": "Trainium 4's FP4 compute versus Trainium 3, with 5x the memory bandwidth. Its UltraServers are expected in the second half of 2027",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "~2 GW",
+     "text": "of compute OpenAI agreed to use through AWS on Trainium3 and Trainium4. Amazon plans to invest $50B in OpenAI",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "2.5x",
+     "text": "the inference performance AWS claims for its new P7 VeraRubin UltraServers over GB300 UltraServers",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "No price tag",
+    "text": "AWS gave no capital spending figure in the keynote. Bloomberg reported that Amazon plans to sell Trainium chips to outside customers from late 2027; Amazon has not confirmed a date.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Trainium 4 versus Trainium 3, multiple",
+    "data": [
+     [
+      "Trainium 3",
+      1,
+      "1x",
+      "ctx"
+     ],
+     [
+      "FP4 compute",
+      10,
+      "10x",
+      "main"
+     ],
+     [
+      "Memory bandwidth",
+      5,
+      "5x",
+      "main"
+     ],
+     [
+      "Memory capacity",
+      2,
+      "2x",
+      "main"
+     ],
+     [
+      "Power efficiency",
+      2,
+      "2x",
+      "main"
+     ]
+    ],
+    "note": "AWS keynote figures, not independent tests. Trainium 4 UltraServers are due in H2 2027."
+   },
+   "sources": [
+    {
+     "name": "ITPro",
+     "kind": "Press",
+     "desc": "Live blog of the Dec 1 keynote",
+     "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+    },
+    {
+     "name": "Logicata",
+     "kind": "Press",
+     "desc": "List of 31 keynote announcements",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "kind": "Press",
+     "desc": "re:Invent schedule, OpenAI deal, Trainium plans",
+     "url": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-pacing",
+   "topic": "Models",
+   "date": "Nov 30",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "disclosure": true,
+   "headline": "Anthropic delays pretraining its next model at least six weeks and asks Congress for limits",
+   "dek": "Amodei wants a legal 60 to 90 day wait before a much stronger model helps build its successor. OpenAI answered hours later.",
+   "facts": [
+    {
+     "stat": "6+ weeks",
+     "text": "the delay to pretraining Anthropic had planned for November, now January 2027 at the earliest, to secure the model's weights and make it behave more reliably",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "60-90 days",
+     "text": "the wait Amodei wants the law to require before a substantially more capable model can help build its successors. Anthropic will try a 14-day version itself, with safety work exempt",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "100+",
+     "text": "technical staff Anthropic says it moved into safety and security, while six METR researchers got access comparable to its internal risk teams",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "11 days",
+     "text": "how long OpenAI paused training and evaluation of its top models, Sept 20 to Oct 1. Altman and Brockman's Nov 30 essay said such pauses carry a real competitive cost",
+     "s": [
+      2,
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Delay of what, and who follows",
+    "text": "Bloomberg's report says a model release was delayed; VentureBeat says pretraining. We could not load Amodei's essay to settle it. OpenAI's essay names no regulator or enforcement, and no other lab has matched the delay.",
+    "s": [
+     3,
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Waits and pauses, days",
+    "data": [
+     [
+      "OpenAI pause, Sep-Oct",
+      11,
+      "11",
+      "ctx"
+     ],
+     [
+      "Anthropic's own wait",
+      14,
+      "14",
+      "main"
+     ],
+     [
+      "Pretraining delay",
+      42,
+      "42+",
+      "main"
+     ],
+     [
+      "Proposed legal wait",
+      90,
+      "60-90",
+      "guide"
+     ]
+    ],
+    "note": "42 days is six weeks. Hatched bar is a proposal, drawn at its upper end."
+   },
+   "sources": [
+    {
+     "name": "VentureBeat",
+     "kind": "Press",
+     "desc": "Amodei essay and delay, Nov 30",
+     "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
+    },
+    {
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "OpenAI essay and its September pause, Dec 1",
+     "url": "https://www.techtimes.com/articles/331874/20261201/openai-superintelligence-pledge-cites-competitive-cost-11-day-pause-anthropic-delays-six-weeks.htm"
+    },
+    {
+     "name": "Bloomberg Law",
+     "kind": "Press",
+     "desc": "Amodei and Altman essays, Nov 30",
+     "url": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-delays-ai-model-urges-rules-to-slow-development-1"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Market data",
+   "disclosure": true,
+   "headline": "Anthropic closes at $119.31, up 6.74%, its fourth record close in a row",
+   "dek": "The stock is 44% above its $83 IPO price ahead of a likely Nasdaq-100 entry and a Dec 15 share unlock.",
+   "facts": [
+    {
+     "stat": "$119.31",
+     "text": "ANT's close on Dec 3, up 6.74% from $111.78 on Dec 2.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "+44%",
+     "text": "above the $83 IPO price set on Nov 18 (derived).",
+     "s": [
+      1,
+      4
+     ]
+    },
+    {
+     "stat": "~$12.7B",
+     "text": "index-fund buying J.P. Morgan estimates if Anthropic joins the Nasdaq-100, expected Dec 21 with results due Dec 11.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "303M",
+     "text": "shares that can unlock on Dec 15.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not yet official",
+    "text": "Nasdaq has not announced the index change; reports say results come Dec 11. One report put the Dec 3 move at 9.3% to $122.18, which appears to be an intraday figure.",
+    "s": [
+     2,
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Nov 25",
+      82.79,
+      "$82.79",
+      "ctx"
+     ],
+     [
+      "Nov 30",
+      106.45,
+      "$106.45",
+      "ctx"
+     ],
+     [
+      "Dec 2",
+      111.78,
+      "$111.78",
+      "ctx"
+     ],
+     [
+      "Dec 3",
+      119.31,
+      "$119.31",
+      "main"
+     ]
+    ],
+    "note": "Closing prices, except the IPO price."
+   },
+   "sources": [
+    {
+     "name": "Stock Analysis",
+     "kind": "Data",
+     "desc": "ANT daily price history",
+     "url": "https://stockanalysis.com/stocks/ant/history/"
+    },
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "Nasdaq-100 timing, J.P. Morgan estimate",
+     "url": "https://cryptobriefing.com/anthropic-joins-nasdaq-100-december-2026/"
+    },
+    {
+     "name": "Oninvest",
+     "kind": "Press",
+     "desc": "Lock-up schedule, Bloomberg",
+     "url": "https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price"
+    },
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Pricing announcement, Nov 18",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+    }
+   ]
+  },
+  {
+   "id": "marvell",
+   "topic": "Chips",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "SEC filing",
+   "headline": "Marvell's data center sales rise 75% to $2.65 billion, now 84% of its revenue",
+   "dek": "Custom AI chips and networking now make up 84% of Marvell's sales, and it expects data center revenue to double.",
+   "facts": [
+    {
+     "stat": "$3.16B",
+     "text": "record revenue for the quarter ended Oct 31, up about 52% from a year earlier.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "84%",
+     "text": "of revenue came from data centers, up from 73% a year earlier.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$3.90B",
+     "text": "Q4 revenue guidance, plus or minus 5%, with data center revenue expected to more than double year on year.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Lumentum deal",
+    "text": "Marvell's all-stock purchase of optical maker Lumentum, agreed Nov 1, is not expected to close until the end of 2027.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Marvell revenue, $ billions",
+    "data": [
+     [
+      "Q3 FY27",
+      3.16,
+      "$3.16B",
+      "main"
+     ],
+     [
+      "Q4 guide",
+      3.9,
+      "$3.90B",
+      "guide"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Marvell",
+     "kind": "Filing",
+     "desc": "Q3 FY27 results, 8-K exhibit",
+     "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "holiday-ai-traffic",
+   "topic": "Agents",
+   "date": "Dec 2",
+   "tier": "warn",
+   "evidence": "Press + Adobe data",
+   "headline": "AI agents placed about $20M of orders on Stripe's Link from Black Friday to Cyber Monday",
+   "dek": "Shoppers used AI to find deals far more than to pay with it. Adobe says Cyber Monday set a $15.6 billion online record.",
+   "facts": [
+    {
+     "stat": "~$20M",
+     "text": "orders AI agents placed through Stripe's Link wallet from Black Friday through Cyber Monday, per the New York Times. Businesses on Stripe processed about $40B over those days last year",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$15.6B",
+     "text": "US online spending on Cyber Monday, up 9.5% and a one-day record, per Adobe",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "+91%",
+     "text": "AI-referred visits to US retail sites on Cyber Monday. Those visits converted 72% better than other traffic",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "+95%",
+     "text": "Black Friday agent spending on Link versus the Friday before, per Stripe's chief economist. Link figures include travel",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Small and hard to size",
+    "text": "Stripe and Shopify did not disclose total agent purchases, and the $20M leaves out some business deals. Shopify's 560% rise in AI-channel orders counts shoppers who found a product through AI and then bought it themselves.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Growth from a year earlier",
+    "data": [
+     [
+      "Shopify AI-channel orders",
+      560,
+      "+560%",
+      "main"
+     ],
+     [
+      "AI-referred retail visits",
+      91,
+      "+91%",
+      "main"
+     ],
+     [
+      "Cyber Monday online spend",
+      9.5,
+      "+9.5%",
+      "ctx"
+     ]
+    ],
+    "max": 640,
+    "note": "Shopify figure per The Star; the others are Adobe, for Cyber Monday. AI referrals and AI-channel orders are not purchases made by agents."
+   },
+   "sources": [
+    {
+     "name": "AI Matter",
+     "kind": "Press",
+     "desc": "Summary of The Star on agent orders",
+     "url": "https://aimatter.in/2026/12/02/ai-agents-placed-only-us-20-million-of-black/"
+    },
+    {
+     "name": "Finwire",
+     "kind": "Press",
+     "desc": "Analysis citing Stripe, Forter and the NYT",
+     "url": "https://finwire.io/news/general/ai-shopping-agents-showed-up-shoppers-kept-their-cards"
+    },
+    {
+     "name": "Adobe",
+     "kind": "Data",
+     "desc": "Cyber Monday online sales results",
+     "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+    }
+   ]
+  },
+  {
+   "id": "nydfs-agentic",
+   "topic": "Agents",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Regulator",
+   "headline": "New York's financial regulator asks firms 26 questions about AI agents that trade and buy",
+   "dek": "The state wants to learn how agents acting for consumers are used and policed, with answers due Feb 16.",
+   "facts": [
+    {
+     "stat": "26",
+     "text": "questions to regulated firms and others, on how they use agents, how they record a consumer's authorization and how they handle fraud and prompt injection.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Feb 16",
+     "text": "2027, the deadline for responses to the Department of Financial Services.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$1T",
+     "text": "retail purchases by consumers using AI agents by 2030, a forecast the letter cites from an outside report.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No rule yet",
+    "text": "The letter is a request for information. It does not propose rules or say when any would follow.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Consumer's AI agent",
+    "nodes": [
+     "Executes trades",
+     "Makes purchases"
+    ],
+    "target": "NY DFS",
+    "target_sub": "26 questions"
+   },
+   "sources": [
+    {
+     "name": "NY Department of Financial Services",
+     "kind": "Filing",
+     "desc": "Industry letter, Dec 3, 2026",
+     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+    }
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "id": "ai-job-cuts",
+   "kick": "Jobs",
+   "big": "28%",
+   "line": "Share of November's US job cuts that employers blamed on AI."
+  },
+  {
+   "id": "cognition-round",
+   "kick": "Money",
+   "big": "$78B",
+   "line": "Cognition's new valuation, up from $48 billion in September."
+  },
+  {
+   "id": "nvidia",
+   "kick": "Chips",
+   "big": "Dec 17",
+   "line": "When Lutnick says he will testify, after Huang admitted chips are being smuggled."
+  },
+  {
+   "id": "openai-round",
+   "kick": "Money",
+   "big": "$20B",
+   "line": "OpenAI's scaled-back round is struggling to close, the FT reports."
+  },
+  {
+   "id": "hut8-lease",
+   "kick": "Chips",
+   "big": "$7.2B",
+   "line": "Hut 8's 18-year data center lease with an unnamed frontier AI lab."
+  }
+ ],
+ "coming": [
+  [
+   "Fri",
+   "Dec 11",
+   "Nasdaq-100 reshuffle results due",
+   "anthropic-ipo"
+  ],
+  [
+   "Tue",
+   "Dec 15",
+   "Up to 303M Anthropic shares can unlock",
+   "anthropic-ipo"
+  ],
+  [
+   "Thu",
+   "Dec 17",
+   "Lutnick testifies, he says",
+   "nvidia"
+  ]
+ ]
+}

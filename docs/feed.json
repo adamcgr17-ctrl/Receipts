@@ -8,6 +8,150 @@
  "favicon": "https://receiptswire.com/icon-32.png",
  "items": [
   {
+   "id": "https://receiptswire.com/e/2026-12-04/ai-job-cuts/",
+   "url": "https://receiptswire.com/e/2026-12-04/ai-job-cuts/",
+   "title": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
+   "summary": "AI-linked cuts this year are now 2.6 times last year's, even as total layoff plans run 41% lower.",
+   "content_html": "<p>AI-linked cuts this year are now 2.6 times last year&#x27;s, even as total layoff plans run 41% lower.</p><ul><li><b>75,321</b> announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray &amp; Christmas.</li><li><b>20,992</b> of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.</li><li><b>142,393</b> AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.</li><li><b>-41%</b> total cuts through November, 692,510, against 1,170,821 in the same months of 2025.</li></ul><p>Sources:</p><ol><li><a href=\"https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return\">TheStreet Pro</a>: Summary of Challenger&#x27;s November report (Press)</li><li><a href=\"https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs\">Trend and Ticker</a>: Challenger November figures, by sector (Press)</li></ol><p>Confidence: Challenger data, via press</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Jobs"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/ai-job-cuts.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/cognition-round/",
+   "url": "https://receiptswire.com/e/2026-12-04/cognition-round/",
+   "title": "Cognition raises $3B+ at a $78 billion valuation, up from $48 billion in September",
+   "summary": "The maker of the Devin coding agent tripled its price in six months as banks and chipmakers put it to work.",
+   "content_html": "<p>The maker of the Devin coding agent tripled its price in six months as banks and chipmakers put it to work.</p><ul><li><b>$3B+</b> raised in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, announced on Dec 3.</li><li><b>$1.4B+</b> annualized revenue run rate, up from nearly $900 million at its September round, per the company.</li><li><b>~56x</b> the valuation as a multiple of that run rate (derived: $78 billion divided by $1.4 billion).</li><li><b>14,000</b> Citi engineers use Devin as the bank&#x27;s main agentic coding tool, CEO Jane Fraser said in October.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/\">Unite.AI</a>: Details from Cognition&#x27;s announcement (Press)</li><li><a href=\"https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round\">Reuters via The Star</a>: Reuters report on the round (Press)</li><li><a href=\"https://www.channelinsider.com/ai/news-cognition-devin-2b-funding-48b-valuation/\">Channel Insider</a>: September round at $48 billion (Press)</li><li><a href=\"https://builtin.com/articles/cognition-raises-1b-26b-valuation-20260601\">Built In</a>: June round at $26 billion (Press)</li></ol><p>Confidence: Company, via press</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/cognition-round.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/nvidia/",
+   "url": "https://receiptswire.com/e/2026-12-04/nvidia/",
+   "title": "Huang tells senators he believes Nvidia chips are being smuggled into China inside computers",
+   "summary": "It was his first public admission. Senators moved to compel Commerce Secretary Lutnick, who now says he will testify Dec 17.",
+   "content_html": "<p>It was his first public admission. Senators moved to compel Commerce Secretary Lutnick, who now says he will testify Dec 17.</p><ul><li><b>First</b> public admission by Huang that computers carrying Nvidia chips are being smuggled, while saying Nvidia never knowingly sold restricted chips to a diverter.</li><li><b>Dec 17</b> the date Lutnick says he will testify, after Sen. Thom Tillis asked the committee to consider subpoenaing him.</li><li><b>~$7B</b> Mellanox acquisition, tied to a 2020 agreement with China that Huang confirmed but said was not secret.</li><li><b>~12 hrs</b> Huang&#x27;s closed-door House interview on Dec 1, followed by 9 hours for general counsel Tim Teter on Dec 2.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/\">Boston Globe</a>: Live coverage of the Senate Banking hearing (Press)</li><li><a href=\"https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say\">Al Jazeera</a>: Lawmakers on Teter&#x27;s interview (Press)</li><li><a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\">Senate Banking Committee</a>: Hearing page and video (Filing)</li></ol><p>Confidence: Hearing + press</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/nvidia.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/openai-round/",
+   "url": "https://receiptswire.com/e/2026-12-04/openai-round/",
+   "title": "OpenAI struggles to close a $20 billion round it had already cut from $30 billion, FT says",
+   "summary": "The round tests OpenAI's $1.25 trillion price after Anthropic's IPO, which one investor told the FT hurt OpenAI most.",
+   "content_html": "<p>The round tests OpenAI&#x27;s $1.25 trillion price after Anthropic&#x27;s IPO, which one investor told the FT hurt OpenAI most.</p><ul><li><b>$20B</b> The revised target at a $1.25 trillion valuation, cut at the end of October from $30 billion at $1.4 trillion or more</li><li><b>~$11B</b> Committed at a first close in early November, per earlier Reuters and Bloomberg reports, with SoftBank and MGX among backers</li><li><b>$852B</b> OpenAI&#x27;s valuation in its record $122 billion round in March</li></ul><p>Sources:</p><ol><li><a href=\"https://thenextweb.com/news/openai-20-billion-funding-round-struggles\">The Next Web</a>: Account of the FT report (Press)</li></ol><p>Confidence: Press report</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/openai-round.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/hut8-lease/",
+   "url": "https://receiptswire.com/e/2026-12-04/hut8-lease/",
+   "title": "Hut 8 signs an 18-year, $7.2 billion data center lease with an unnamed frontier AI lab",
+   "summary": "Labs are locking up powered sites for close to two decades; Hut 8's contracted AI rent now totals $35.4 billion.",
+   "content_html": "<p>Labs are locking up powered sites for close to two decades; Hut 8&#x27;s contracted AI rent now totals $35.4 billion.</p><ul><li><b>200 MW</b> Of energized, grid-connected capacity in the lease; a Hut 8 affiliate does the build-out, targeted for Q2 2027</li><li><b>$400M</b> Expected average annual net operating income from the lease over its base term, with rent rising 3% a year</li><li><b>$21.3B</b> The lease&#x27;s potential value if the tenant uses both 10-year renewal options</li><li><b>+12%</b> Hut 8&#x27;s share gain in early trading on Dec 1, to $63.39</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm\">Hut 8</a>: Release filed with the SEC (Filing)</li><li><a href=\"https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243\">The Block</a>: Share reaction (Press)</li></ol><p>Confidence: SEC filing</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/hut8-lease.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/salesforce-guide/",
+   "url": "https://receiptswire.com/e/2026-12-04/salesforce-guide/",
+   "title": "Salesforce drops about 11% after hours as it guides to 8% to 10% growth, below estimates",
+   "summary": "A leading seller of business agents is growing slower even with acquisitions, and investors marked it down.",
+   "content_html": "<p>A leading seller of business agents is growing slower even with acquisitions, and investors marked it down.</p><ul><li><b>$11.6B</b> Q3 revenue, up 13%, including $470 million from Informatica, which Salesforce bought.</li><li><b>$12.14-12.29B</b> Q4 revenue guidance, up 8% to 10%, against about $12.34 billion analysts expected.</li><li><b>$33.6B</b> current remaining performance obligation, up 14%, a measure of contracted revenue for the next year.</li><li><b>-10.87%</b> the after-hours fall on Dec 2, from a $192.37 close to $171.45.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm\">Salesforce</a>: Q3 FY27 results, 8-K exhibit (Filing)</li><li><a href=\"https://beinsure.com/news/salesforce-stock-plunges-as-q4-guidance-disappoints/\">Beinsure</a>: Guidance against estimates, share move (Press)</li></ol><p>Confidence: SEC filing + press</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/salesforce-guide.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/aws-reinvent/",
+   "url": "https://receiptswire.com/e/2026-12-04/aws-reinvent/",
+   "title": "AWS plans 2 million more Nvidia GPUs and a Trainium 4 with 10 times Trainium 3's compute",
+   "summary": "Amazon is buying more of Nvidia's chips while building its own, with OpenAI signed up to run on two Trainium generations.",
+   "content_html": "<p>Amazon is buying more of Nvidia&#x27;s chips while building its own, with OpenAI signed up to run on two Trainium generations.</p><ul><li><b>2M</b> more Nvidia GPUs AWS plans to deploy over the next two years, announced at re:Invent on Dec 1</li><li><b>10x</b> Trainium 4&#x27;s FP4 compute versus Trainium 3, with 5x the memory bandwidth. Its UltraServers are expected in the second half of 2027</li><li><b>~2 GW</b> of compute OpenAI agreed to use through AWS on Trainium3 and Trainium4. Amazon plans to invest $50B in OpenAI</li><li><b>2.5x</b> the inference performance AWS claims for its new P7 VeraRubin UltraServers over GB300 UltraServers</li></ul><p>Sources:</p><ol><li><a href=\"https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote\">ITPro</a>: Live blog of the Dec 1 keynote (Press)</li><li><a href=\"https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/\">Logicata</a>: List of 31 keynote announcements (Press)</li><li><a href=\"https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent\">Seoul Economic Daily</a>: re:Invent schedule, OpenAI deal, Trainium plans (Press)</li></ol><p>Confidence: Company keynote</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/aws-reinvent.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/anthropic-pacing/",
+   "url": "https://receiptswire.com/e/2026-12-04/anthropic-pacing/",
+   "title": "Anthropic delays pretraining its next model at least six weeks and asks Congress for limits",
+   "summary": "Amodei wants a legal 60 to 90 day wait before a much stronger model helps build its successor. OpenAI answered hours later.",
+   "content_html": "<p>Amodei wants a legal 60 to 90 day wait before a much stronger model helps build its successor. OpenAI answered hours later.</p><ul><li><b>6+ weeks</b> the delay to pretraining Anthropic had planned for November, now January 2027 at the earliest, to secure the model&#x27;s weights and make it behave more reliably</li><li><b>60-90 days</b> the wait Amodei wants the law to require before a substantially more capable model can help build its successors. Anthropic will try a 14-day version itself, with safety work exempt</li><li><b>100+</b> technical staff Anthropic says it moved into safety and security, while six METR researchers got access comparable to its internal risk teams</li><li><b>11 days</b> how long OpenAI paused training and evaluation of its top models, Sept 20 to Oct 1. Altman and Brockman&#x27;s Nov 30 essay said such pauses carry a real competitive cost</li></ul><p>Sources:</p><ol><li><a href=\"https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers\">VentureBeat</a>: Amodei essay and delay, Nov 30 (Press)</li><li><a href=\"https://www.techtimes.com/articles/331874/20261201/openai-superintelligence-pledge-cites-competitive-cost-11-day-pause-anthropic-delays-six-weeks.htm\">Tech Times</a>: OpenAI essay and its September pause, Dec 1 (Press)</li><li><a href=\"https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-delays-ai-model-urges-rules-to-slow-development-1\">Bloomberg Law</a>: Amodei and Altman essays, Nov 30 (Press)</li></ol><p>Confidence: Company, via press</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/anthropic-pacing.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/anthropic-ipo/",
+   "url": "https://receiptswire.com/e/2026-12-04/anthropic-ipo/",
+   "title": "Anthropic closes at $119.31, up 6.74%, its fourth record close in a row",
+   "summary": "The stock is 44% above its $83 IPO price ahead of a likely Nasdaq-100 entry and a Dec 15 share unlock.",
+   "content_html": "<p>The stock is 44% above its $83 IPO price ahead of a likely Nasdaq-100 entry and a Dec 15 share unlock.</p><ul><li><b>$119.31</b> ANT&#x27;s close on Dec 3, up 6.74% from $111.78 on Dec 2.</li><li><b>+44%</b> above the $83 IPO price set on Nov 18 (derived).</li><li><b>~$12.7B</b> index-fund buying J.P. Morgan estimates if Anthropic joins the Nasdaq-100, expected Dec 21 with results due Dec 11.</li><li><b>303M</b> shares that can unlock on Dec 15.</li></ul><p>Sources:</p><ol><li><a href=\"https://stockanalysis.com/stocks/ant/history/\">Stock Analysis</a>: ANT daily price history (Data)</li><li><a href=\"https://cryptobriefing.com/anthropic-joins-nasdaq-100-december-2026/\">Crypto Briefing</a>: Nasdaq-100 timing, J.P. Morgan estimate (Press)</li><li><a href=\"https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price\">Oninvest</a>: Lock-up schedule, Bloomberg (Press)</li><li><a href=\"https://www.anthropic.com/news/anthropic-prices-initial-public-offering\">Anthropic</a>: Pricing announcement, Nov 18 (Company)</li></ol><p>Confidence: Market data</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/anthropic-ipo.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/marvell/",
+   "url": "https://receiptswire.com/e/2026-12-04/marvell/",
+   "title": "Marvell's data center sales rise 75% to $2.65 billion, now 84% of its revenue",
+   "summary": "Custom AI chips and networking now make up 84% of Marvell's sales, and it expects data center revenue to double.",
+   "content_html": "<p>Custom AI chips and networking now make up 84% of Marvell&#x27;s sales, and it expects data center revenue to double.</p><ul><li><b>$3.16B</b> record revenue for the quarter ended Oct 31, up about 52% from a year earlier.</li><li><b>84%</b> of revenue came from data centers, up from 73% a year earlier.</li><li><b>$3.90B</b> Q4 revenue guidance, plus or minus 5%, with data center revenue expected to more than double year on year.</li></ul><p>Sources:</p><ol><li><a href=\"https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm\">Marvell</a>: Q3 FY27 results, 8-K exhibit (Filing)</li></ol><p>Confidence: SEC filing</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/marvell.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/holiday-ai-traffic/",
+   "url": "https://receiptswire.com/e/2026-12-04/holiday-ai-traffic/",
+   "title": "AI agents placed about $20M of orders on Stripe's Link from Black Friday to Cyber Monday",
+   "summary": "Shoppers used AI to find deals far more than to pay with it. Adobe says Cyber Monday set a $15.6 billion online record.",
+   "content_html": "<p>Shoppers used AI to find deals far more than to pay with it. Adobe says Cyber Monday set a $15.6 billion online record.</p><ul><li><b>~$20M</b> orders AI agents placed through Stripe&#x27;s Link wallet from Black Friday through Cyber Monday, per the New York Times. Businesses on Stripe processed about $40B over those days last year</li><li><b>$15.6B</b> US online spending on Cyber Monday, up 9.5% and a one-day record, per Adobe</li><li><b>+91%</b> AI-referred visits to US retail sites on Cyber Monday. Those visits converted 72% better than other traffic</li><li><b>+95%</b> Black Friday agent spending on Link versus the Friday before, per Stripe&#x27;s chief economist. Link figures include travel</li></ul><p>Sources:</p><ol><li><a href=\"https://aimatter.in/2026/12/02/ai-agents-placed-only-us-20-million-of-black/\">AI Matter</a>: Summary of The Star on agent orders (Press)</li><li><a href=\"https://finwire.io/news/general/ai-shopping-agents-showed-up-shoppers-kept-their-cards\">Finwire</a>: Analysis citing Stripe, Forter and the NYT (Press)</li><li><a href=\"https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record\">Adobe</a>: Cyber Monday online sales results (Data)</li></ol><p>Confidence: Press + Adobe data</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/holiday-ai-traffic.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-04/nydfs-agentic/",
+   "url": "https://receiptswire.com/e/2026-12-04/nydfs-agentic/",
+   "title": "New York's financial regulator asks firms 26 questions about AI agents that trade and buy",
+   "summary": "The state wants to learn how agents acting for consumers are used and policed, with answers due Feb 16.",
+   "content_html": "<p>The state wants to learn how agents acting for consumers are used and policed, with answers due Feb 16.</p><ul><li><b>26</b> questions to regulated firms and others, on how they use agents, how they record a consumer&#x27;s authorization and how they handle fraud and prompt injection.</li><li><b>Feb 16</b> 2027, the deadline for responses to the Department of Financial Services.</li><li><b>$1T</b> retail purchases by consumers using AI agents by 2030, a forecast the letter cites from an outside report.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI\">NY Department of Financial Services</a>: Industry letter, Dec 3, 2026 (Filing)</li></ol><p>Confidence: Regulator</p>",
+   "date_published": "2026-12-04T06:06-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-04/nydfs-agentic.png"
+  },
+  {
    "id": "https://receiptswire.com/e/2026-12-03/nvidia/",
    "url": "https://receiptswire.com/e/2026-12-03/nvidia/",
    "title": "Nvidia's top lawyer contradicted Huang in a nine-hour House interview, chairs say",
@@ -858,150 +1002,6 @@
     "Chips"
    ],
    "image": "https://receiptswire.com/og/2026-11-28/canada-compute.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/nvidia-sea-halt/",
-   "url": "https://receiptswire.com/e/2026-11-27/nvidia-sea-halt/",
-   "title": "Nvidia halts AI server shipments to four Southeast Asian countries, the FT reports",
-   "summary": "Dell and Supermicro told buyers in Malaysia, Singapore, Thailand and Indonesia their orders will not ship as new US chip rules bite.",
-   "content_html": "<p>Dell and Supermicro told buyers in Malaysia, Singapore, Thailand and Indonesia their orders will not ship as new US chip rules bite.</p><ul><li><b>4</b> countries, Malaysia, Singapore, Thailand and Indonesia, where Nvidia told partners including Dell and Supermicro to stop shipping servers with its chips</li><li><b>$104B</b> revenue Nvidia booked through its Singapore subsidiary in 2025, up 72%, per company accounts cited by the FT. Some of it is Taiwan and China revenue</li><li><b>~$500M</b> in loans banks halted to Singapore cloud provider Aolani, which planned to rent computing to ByteDance, the FT reported</li><li><b>90 days</b> what cloud providers have to apply for a license under the new US rules. A cloud executive called it chaos</li></ul><p>Sources:</p><ol><li><a href=\"https://www.business-standard.com/world-news/nvidia-halts-shipments-of-ai-servers-to-four-southeast-asian-countries-126112601562_1.html\">Reuters via Business Standard</a>: Shipment halt, citing the FT (Press)</li><li><a href=\"https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/\">The Decoder</a>: Partners, Aolani loans, licenses (Press)</li><li><a href=\"https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/\">The National</a>: Singapore unit revenue (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/nvidia-sea-halt.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/holiday-ai-traffic/",
-   "url": "https://receiptswire.com/e/2026-11-27/holiday-ai-traffic/",
-   "title": "Shoppers spent $82.5 billion online before Thanksgiving as AI referrals rose 127%, Adobe says",
-   "summary": "Adobe's data is the first measured read on how much of the holiday rush now starts in an AI assistant.",
-   "content_html": "<p>Adobe&#x27;s data is the first measured read on how much of the holiday rush now starts in an AI assistant.</p><ul><li><b>$82.5B</b> US online spending from Nov 1 to Nov 22, up 9.1% from a year earlier</li><li><b>127%</b> the rise in visits to US retail sites referred by AI tools so far this season, compared with 2025</li><li><b>$12.9B</b> Adobe&#x27;s Black Friday forecast, up 9.2%. It expects $15.1B on Cyber Monday, the first day above $15B</li><li><b>$75.8B</b> of Salesforce&#x27;s $357B global Cyber Week forecast that it expects AI tools, including agents, to influence</li></ul><p>Sources:</p><ol><li><a href=\"https://business.adobe.com/resources/holiday-shopping-report.html\">Adobe</a>: 2026 holiday shopping report (Company)</li><li><a href=\"https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/\">Digital Commerce 360</a>: Adobe and Salesforce data, Nov 25 (Press)</li></ol><p>Confidence: Company + press</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Agents"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/holiday-ai-traffic.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/asia-dc-loans/",
-   "url": "https://receiptswire.com/e/2026-11-27/asia-dc-loans/",
-   "title": "Lenders stall a $6.6 billion loan and other Asian data center deals after US chip curbs",
-   "summary": "Banks are reviewing deals tied to Bytedance, Alibaba and Tencent, Bloomberg reports, an early sign of how far the new rules reach.",
-   "content_html": "<p>Banks are reviewing deals tied to Bytedance, Alibaba and Tencent, Bloomberg reports, an early sign of how far the new rules reach.</p><ul><li><b>$6.6B</b> the upsized loan Bain Capital&#x27;s Bridge Data Centres is seeking. Some lenders are delaying it for more due diligence. Its Malaysian sites serve Bytedance</li><li><b>5</b> countries, Singapore, Malaysia, Indonesia, Thailand and Brazil, where buyers now need a US license for advanced American AI chips under a rule announced last week</li><li><b>$300M</b> loan to GMI Cloud for chips for a Thai data center Tencent would use. At least one fund has dropped out</li><li><b>$49B+</b> lent to Asia Pacific data center companies since 2023, up from virtually zero, by Bloomberg&#x27;s count</li></ul><p>Sources:</p><ol><li><a href=\"https://www.swissinfo.ch/eng/billions-in-data-center-deals-grind-to-halt-after-chip-curbs/92440076\">Bloomberg via Swissinfo</a>: Data center loans stall, Nov 26 (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/asia-dc-loans.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/nvidia/",
-   "url": "https://receiptswire.com/e/2026-11-27/nvidia/",
-   "title": "Nvidia falls 3.91% more as S&P puts its credit rating on watch after Huang's return",
-   "summary": "The stock has given back much of Monday's 31% jump. S&P cites board independence and succession concerns.",
-   "content_html": "<p>The stock has given back much of Monday&#x27;s 31% jump. S&amp;P cites board independence and succession concerns.</p><ul><li><b>31.48%</b> Nvidia&#x27;s rise on Nov 23, to $165.05, after the board reinstated Huang, its largest one-day percentage gain in more than two decades</li><li><b>3.91%</b> Wednesday&#x27;s drop, after a 5.86% fall to $155.38 on Tuesday. That leaves it near $149.30 (derived)</li><li><b>AA</b> Nvidia&#x27;s issuer rating, which S&amp;P put on CreditWatch Negative over board independence and succession. A one-notch cut could come within 90 days</li><li><b>Dec 1</b> Huang&#x27;s closed-door interview before three House committees, including Intelligence. General counsel Tim Teter follows the next day</li></ul><p>Sources:</p><ol><li><a href=\"https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director\">Nvidia</a>: Board reinstates Huang, Nov 23 (Company)</li><li><a href=\"https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-nvidia-surges-31-adding-nearly-usd1-trillion-in-market-value-as-jensen-huang-reclaims-ceo-role/\">The Motley Fool</a>: Nvidia&#x27;s close and record gain (Press)</li><li><a href=\"https://www.kotakneo.com/news/stocks/nvidia-share-price-falls-after-rally-ai-spending-trade-concerns/\">Kotak Neo</a>: Nvidia&#x27;s Tuesday close and chip index (Press)</li><li><a href=\"https://abcnews.com/Business/nvidia-reinstates-jensen-huang-ceo/story?id=138375516\">ABC News</a>: Testimony dates and Trump&#x27;s comments (Press)</li><li><a href=\"https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026\">StockTitan</a>: Market live blog, Nov 25 (Press)</li><li><a href=\"https://www.tradingkey.com/analysis/stocks/us-stocks/262322728-us-stock-dow-erases-1100-point-loss-to-close-higher-tradingkey\">TradingKey</a>: Wall Street close, Nov 25 (Press)</li></ol><p>Confidence: Company + press</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/nvidia.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/dell/",
-   "url": "https://receiptswire.com/e/2026-11-27/dell/",
-   "title": "Dell's AI server backlog reaches $132.3 billion after $60.2 billion of orders in one quarter",
-   "summary": "Revenue doubled to $54.9 billion and Dell raised its full-year target to $202 billion, a read on how much AI hardware is still on order.",
-   "content_html": "<p>Revenue doubled to $54.9 billion and Dell raised its full-year target to $202 billion, a read on how much AI hardware is still on order.</p><ul><li><b>$132.3B</b> Dell&#x27;s AI backlog at the end of the quarter, after it booked $60.2B of AI orders</li><li><b>$22.0B</b> AI server revenue in the quarter, up 291% from $5.6B a year earlier</li><li><b>$54.9B</b> total revenue, up 103%, against about $49.3B Wall Street expected. Shares rose nearly 4% after hours</li><li><b>$202B</b> full-year revenue guidance, raised from $192B, including $78B of AI server revenue, up from $74B</li></ul><p>Sources:</p><ol><li><a href=\"https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results\">Dell Technologies</a>: Q3 fiscal 2027 results, Nov 24 (Company)</li><li><a href=\"https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm\">SEC</a>: Form 8-K, exhibit 99.1 (Filing)</li><li><a href=\"https://finance.yahoo.com/technology/articles/dell-shares-rise-earnings-beat-213400130.html\">Proactive via Yahoo Finance</a>: Estimates and after-hours move (Press)</li></ol><p>Confidence: Company + SEC</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/dell.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/spacex-starmind/",
-   "url": "https://receiptswire.com/e/2026-11-27/spacex-starmind/",
-   "title": "FCC clears SpaceX to launch up to 1 million satellites for data centers in orbit",
-   "summary": "It is the first US approval of an orbital data center network. Analysts call the idea technically and economically unproven.",
-   "content_html": "<p>It is the first US approval of an orbital data center network. Analysts call the idea technically and economically unproven.</p><ul><li><b>1 million</b> satellites authorized for SpaceX&#x27;s Starmind network, flying between 500 and 1,002 km up</li><li><b>250 kW</b> the most computing power per satellite in SpaceX&#x27;s description, 175 kW on average</li><li><b>2027</b> when SpaceX plans to start launching them, COO Gwynne Shotwell told investors in October</li><li><b>Pending</b> the FCC&#x27;s approval of debris plans for satellites above 600 km. SpaceX wants a waiver from the five-year deorbit rule</li></ul><p>Sources:</p><ol><li><a href=\"https://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/\">Via Satellite</a>: FCC decision, milestones (Press)</li><li><a href=\"https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/\">TechCrunch</a>: Conditions and objections (Press)</li></ol><p>Confidence: Regulator + press</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/spacex-starmind.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/crowdstrike-zscaler/",
-   "url": "https://receiptswire.com/e/2026-11-27/crowdstrike-zscaler/",
-   "title": "CrowdStrike agrees to buy Zscaler for about $43.9 billion in stock",
-   "summary": "CrowdStrike says its product for securing AI agents passed $100 million in annual recurring revenue in its first year.",
-   "content_html": "<p>CrowdStrike says its product for securing AI agents passed $100 million in annual recurring revenue in its first year.</p><ul><li><b>$43.9B</b> the value CrowdStrike&#x27;s all-stock offer puts on Zscaler, announced with its quarterly results</li><li><b>1.135</b> CrowdStrike shares for each Zscaler share</li><li><b>$100M+</b> annual recurring revenue of Falcon Guardian, which secures AI agents, in its first year, CEO George Kurtz said</li><li><b>17.67%</b> Zscaler&#x27;s rise on Monday, while CrowdStrike fell 8.92% on a day the Nasdaq rose 6.51%</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm\">CrowdStrike</a>: 8-K exhibit: results and deal terms (Filing)</li><li><a href=\"https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/\">The Motley Fool</a>: Monday&#x27;s share moves (Press)</li></ol><p>Confidence: SEC filing</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/crowdstrike-zscaler.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/muse-amazon/",
-   "url": "https://receiptswire.com/e/2026-11-27/muse-amazon/",
-   "title": "Amazon and Meta discuss ending Amazon's two-month block on Meta's Muse shopping agent",
-   "summary": "Amazon shut Muse out in September to protect a nearly $70 billion ad business. Any deal needs both CEOs' approval, Fortune reports.",
-   "content_html": "<p>Amazon shut Muse out in September to protect a nearly $70 billion ad business. Any deal needs both CEOs&#x27; approval, Fortune reports.</p><ul><li><b>~$70B</b> Amazon&#x27;s yearly advertising business, which shopping agents can bypass by skipping sponsored listings</li><li><b>6%</b> of shoppers surveyed by Salesforce in four countries have used an AI agent at checkout, although 31% have tried one</li><li><b>4</b> big retailers already letting Muse search and buy: Walmart, Best Buy, Gap and Sephora. Walmart opened its Black Friday deals to Muse on Tuesday</li></ul><p>Sources:</p><ol><li><a href=\"https://finance.yahoo.com/technology/article/amazon-and-meta-are-negotiating-the-future-of-ai-shopping-consumers-arent-quite-there-yet-144215428.html\">Yahoo Finance</a>: Amazon and Meta talks, Nov 25 (Press)</li><li><a href=\"https://www.androidheadlines.com/2026/11/amazon-meta-talks-end-muse-ai-shopping-block.html\">Android Headlines</a>: Talks, CEO approval, partners (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Agents"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/muse-amazon.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/anthropic-ipo/",
-   "url": "https://receiptswire.com/e/2026-11-27/anthropic-ipo/",
-   "title": "Anthropic closes at $82.79, up 1.08% but still just under its $83 IPO price",
-   "summary": "ANT fell to $79.65 in Wednesday's morning sell-off, then recovered with the market on its fifth day of trading.",
-   "content_html": "<p>ANT fell to $79.65 in Wednesday&#x27;s morning sell-off, then recovered with the market on its fifth day of trading.</p><ul><li><b>$82.79</b> ANT&#x27;s close on Nov 25, up 1.08% on the day</li><li><b>$79.65</b> where it traded at 11:02 a.m. ET, during the morning sell-off</li><li><b>750,000+</b> shares ARK Invest added. Arete Research started coverage with a Buy rating and a $300 target</li><li><b>Dec 11</b> when FTSE Russell will add Anthropic after the close, if it meets fast entry rules</li></ul><p>Sources:</p><ol><li><a href=\"https://www.tradingkey.com/analysis/stocks/us-stocks/262322728-us-stock-dow-erases-1100-point-loss-to-close-higher-tradingkey\">TradingKey</a>: Wall Street close, Nov 25 (Press)</li><li><a href=\"https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026\">StockTitan</a>: Market live blog, Nov 25 (Press)</li><li><a href=\"https://www.fool.com/investing/2026/11/23/the-nasdaq-just-had-its-best-day-since-april-2025-anthropic-stock-fell-anyway/\">The Motley Fool</a>: Monday&#x27;s close and range (Press)</li><li><a href=\"https://www.anthropic.com/news/anthropic-prices-initial-public-offering\">Anthropic</a>: Pricing announcement, Nov 18 (Company)</li><li><a href=\"https://fourweekmba.com/ai-russell-says-anthropic-joins-11-dec-if-eligible-not-day-5/\">FourWeekMBA</a>: FTSE Russell&#x27;s Nov 13 notice (Press)</li><li><a href=\"https://pomegra.io/news/anthropic-ant-slips-to-8764-as-tech-rally-passes-it-by\">Pomegra</a>: Close versus IPO and first day (Press)</li></ol><p>Confidence: Market data</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/anthropic-ipo.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/megaspeed/",
-   "url": "https://receiptswire.com/e/2026-11-27/megaspeed/",
-   "title": "US blacklists Megaspeed and six linked firms, one an Alibaba unit, over chip diversion risk",
-   "summary": "Exports to the seven now need a license that will normally be denied. Megaspeed sits at the center of the reports around Jensen Huang.",
-   "content_html": "<p>Exports to the seven now need a license that will normally be denied. Megaspeed sits at the center of the reports around Jensen Huang.</p><ul><li><b>7</b> entities added to the Entity List by the Commerce Department&#x27;s Bureau of Industry and Security: Megaspeed International plus six others</li><li><b>3</b> countries named: three of the six others are in Malaysia, two in Singapore and one in Thailand. Megaspeed is based in Singapore</li><li><b>Denial</b> the presumption for license requests for any item under US export rules, including Nvidia&#x27;s top GPUs. Shipments already under way get 30 days</li><li><b>$4.2B</b> what Alibaba&#x27;s Singapore unit Apex Enterprise Solutions prepaid Megaspeed and others to rent computing capacity, a person familiar told Reuters</li></ul><p>Sources:</p><ol><li><a href=\"https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list\">Al Jazeera</a>: Megaspeed Entity List listing (Press)</li><li><a href=\"https://shiftdelete.net/en/us-entity-list-megaspeed-alibaba-apex-nvidia\">ShiftDelete</a>: Listed firms, license terms, Alibaba reply (Press)</li></ol><p>Confidence: Press reports</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/megaspeed.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/amazon-decart/",
-   "url": "https://receiptswire.com/e/2026-11-27/amazon-decart/",
-   "title": "Amazon signs a deal for Decart's AI chip software and team, valued at $7.5B by Calcalist",
-   "summary": "Amazon is buying the technology and hiring the founders, not buying the company, and gave no price. Decart was valued near $4B in May.",
-   "content_html": "<p>Amazon is buying the technology and hiring the founders, not buying the company, and gave no price. Decart was valued near $4B in May.</p><ul><li><b>Nov 23</b> Amazon announced it signed an agreement to buy the technology behind the Decart Optimization Stack and bring over the founders and team</li><li><b>$7.5B</b> the deal&#x27;s value in cash and stock paid in installments, Calcalist reported. Amazon did not disclose a price</li><li><b>30x</b> the frame-rate gain over baseline Decart claims on Amazon&#x27;s Trainium chips. Its software tunes kernels, compilers and runtime to each chip</li><li><b>~$4B</b> Decart&#x27;s valuation in May, when it raised $300M in a round that included Nvidia</li></ul><p>Sources:</p><ol><li><a href=\"https://www.calcalistech.com/ctechnews/article/g0mtcg4mi\">Calcalist</a>: Signed deal, value and terms (Press)</li><li><a href=\"https://www.securities.io/amazon-signs-decart-deal-to-add-ai-optimization-software-and-team/\">Securities.io</a>: Amazon&#x27;s announcement and Decart&#x27;s claims (Press)</li></ol><p>Confidence: Company, via press</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/amazon-decart.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-11-27/canada-compute/",
-   "url": "https://receiptswire.com/e/2026-11-27/canada-compute/",
-   "title": "Canada adds $700 million to its AI compute fund, paying up to 80% at sovereign providers",
-   "summary": "Companies get more of their compute paid for if they buy it from Canadian-owned clouds rather than foreign ones operating in Canada.",
-   "content_html": "<p>Companies get more of their compute paid for if they buy it from Canadian-owned clouds rather than foreign ones operating in Canada.</p><ul><li><b>$700M</b> the additional investment in the AI Compute Access Fund, on top of the initial $300M, about $1B in all (derived), in Canadian dollars</li><li><b>80%</b> of eligible compute costs covered at a sovereign provider: Canadian-owned, incorporated and run in Canada. Other Canadian-based providers get 50%</li><li><b>$5M</b> the largest project size, with compute costs from $100,000, spent by March 31, 2030</li><li><b>Dec 17</b> the deadline for statements of interest in the current call, which targets health and life sciences</li></ul><p>Sources:</p><ol><li><a href=\"https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund\">Government of Canada</a>: Program page, updated Nov 26 (Filing)</li></ol><p>Confidence: Government</p>",
-   "date_published": "2026-11-27T05:49-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-11-27/canada-compute.png"
   }
  ]
 }
