@@ -1,16 +1,386 @@
 {
- "date": "2026-12-04",
- "published_at": "2026-12-04T06:06-06:00",
- "url": "https://receiptswire.com/e/2026-12-04/",
+ "date": "2026-12-05",
+ "published_at": "2026-12-05T05:59-06:00",
+ "url": "https://receiptswire.com/e/2026-12-05/",
  "stories": [
+  {
+   "id": "openai-revenue",
+   "topic": "Money",
+   "date": "Dec 4",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "OpenAI's revenue stalled near a $50B run rate, about 20% below its Q4 goal, WSJ says",
+   "dek": "The report set off a sell-off in AI stocks: CoreWeave fell 12%, Oracle 9% and Nvidia 8% on Friday.",
+   "facts": [
+    {
+     "stat": "~$50B",
+     "text": "OpenAI's annualized revenue at the end of November, about the same as two months earlier, per the Wall Street Journal.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~20%",
+     "text": "how far that run rate sits below OpenAI's internal fourth-quarter target; the WSJ tied the stall partly to a lukewarm reception for GPT-6.2.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "-7.81%",
+     "text": "Nvidia's fall on Dec 4, to $138.81. CoreWeave lost 12.23%, Oracle 9.44% and Microsoft 3.66%.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "-2.37%",
+     "text": "the Nasdaq Composite's drop on the day, to 24,186.78. Anthropic's shares rose 4.10%.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Company has not given numbers",
+    "text": "OpenAI did not dispute the figures; a spokesperson said it is in the very early stages of capturing AI's value and pointed to ad growth. Its $20 billion round, cut from $30 billion, is still open.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Share price falls on Dec 4, %",
+    "data": [
+     [
+      "CoreWeave",
+      12.23,
+      "-12.2%",
+      "main"
+     ],
+     [
+      "Oracle",
+      9.44,
+      "-9.4%",
+      "main"
+     ],
+     [
+      "AMD",
+      8.01,
+      "-8.0%",
+      "main"
+     ],
+     [
+      "Nvidia",
+      7.81,
+      "-7.8%",
+      "main"
+     ],
+     [
+      "Microsoft",
+      3.66,
+      "-3.7%",
+      "main"
+     ],
+     [
+      "Nasdaq Composite",
+      2.37,
+      "-2.4%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Account of the WSJ report, Dec 4",
+     "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+    },
+    {
+     "name": "Reuters via Investing.com",
+     "kind": "Press",
+     "desc": "Dec 4 market close",
+     "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-05/openai-revenue/"
+  },
+  {
+   "id": "chip-curbs",
+   "topic": "Chips",
+   "date": "Dec 4",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Congress agrees to fold three China chip curbs into the defense bill, Bloomberg reports",
+   "dek": "One would bar Blackwell-class sales to China for at least 18 months. The bill has passed every year for about 50 years.",
+   "facts": [
+    {
+     "stat": "18 months",
+     "text": "the minimum ban on selling Nvidia's Blackwell-class chips to China under the AI Overwatch Act, which also limits Chinese remote access to chips abroad.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "3 bills",
+     "text": "AI Overwatch, the Chip Security Act (location checks on exported chips) and the MATCH Act (chipmaking tools), cleared when Senate Banking chair Tim Scott signed off on Dec 3.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "150 days",
+     "text": "the time the MATCH Act would give allied countries to align their equipment export rules.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Dec 17",
+     "text": "when Commerce Secretary Lutnick says he will testify, after Huang told senators on Dec 3 he believes Nvidia chips are being smuggled into China.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not law yet",
+    "text": "The curbs take effect only if the final defense bill passes, and its text has not been released.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 20,
+    "big": "~20%",
+    "label": "of ASML's expected 2026 revenue comes from China"
+   },
+   "sources": [
+    {
+     "name": "HIMIAO Horizon",
+     "kind": "Press",
+     "desc": "Summary of Bloomberg's Dec 4 report",
+     "url": "https://himiao.ai/en/news/2026-12-03-congress-chip-bills-ndaa?from=cc-side"
+    },
+    {
+     "name": "Aju Press",
+     "kind": "Press",
+     "desc": "Bill details, Nvidia and ASML exposure",
+     "url": "https://www.ajupress.com/view/20261204144070707"
+    },
+    {
+     "name": "Boston Globe",
+     "kind": "Press",
+     "desc": "Live coverage of the Senate Banking hearing",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-05/chip-curbs/"
+  },
+  {
+   "id": "astra-cyber",
+   "topic": "Models",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "Government test",
+   "headline": "OpenAI's GPT-6.2 Astra broke into the UK's hardest test network in all 12 runs",
+   "dek": "Britain's cyber agency says such models could breach some company networks on their own and urged firms to act now.",
+   "facts": [
+    {
+     "stat": "12 of 12",
+     "text": "runs in which GPT-6.2 Astra solved Zero Energy, the AI Security Institute's hardest cyber range, with safeguards switched off. GPT-5.6 Sol solved none.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5h 18m",
+     "text": "the fastest solve, at an estimated $50 of model use.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$168",
+     "text": "median cost per solve for GPT-6.2 Astra, against $429 for GPT-6 Astra.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Hours",
+     "text": "how fast the NCSC now tells organizations to patch flaws; it says risk analyses from 2025 or earlier are likely outdated.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "A floor, with a caveat",
+    "text": "The range had no defenders watching, and a misconfiguration gave the models more internal access at the start than intended. AISI calls the result a floor, not a ceiling.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Median cost per successful break-in",
+    "data": [
+     [
+      "GPT-6 Astra",
+      429,
+      "$429",
+      "ctx"
+     ],
+     [
+      "GPT-6.2 Astra",
+      168,
+      "$168",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "UK AI Security Institute",
+     "kind": "Data",
+     "desc": "Zero Energy results, Dec 1",
+     "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Results and NCSC guidance, Dec 2",
+     "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-05/astra-cyber/"
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 4",
+   "tier": "ok",
+   "evidence": "Exchange + market data",
+   "disclosure": true,
+   "headline": "Nasdaq confirms Anthropic joins the Nasdaq-100 on Dec 21; shares rise 4.1% to $126",
+   "dek": "Anthropic gained on a day most AI stocks fell, and index funds will have to buy in two weeks.",
+   "facts": [
+    {
+     "stat": "Dec 21",
+     "text": "Anthropic enters the Nasdaq-100 before the open, under fast-entry rules, Nasdaq said on Dec 3.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$126.00",
+     "text": "ANT's close on Dec 4, up 4.10% from $121.04, a market value of about $1.72 trillion.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "+52%",
+     "text": "above the $83 IPO price of Nov 18 (derived: $126.00 divided by $83).",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "~$12.7B",
+     "text": "index-fund buying J.P. Morgan estimates from the inclusion.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "303M",
+     "text": "shares that can unlock on Dec 15.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who leaves",
+    "text": "Nasdaq has not named the company Anthropic replaces; full results come after the close on Dec 11. J.P. Morgan expects CoreWeave to be removed.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "correction": {
+    "date": "Dec 5",
+    "text": "Yesterday we gave ANT's Dec 3 close as $119.31, up 6.74%. It closed at $121.04, up about 8%."
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Dec 3",
+      121.04,
+      "$121.04",
+      "ctx"
+     ],
+     [
+      "Dec 4",
+      126,
+      "$126.00",
+      "main"
+     ]
+    ],
+    "note": "Closing prices, except the IPO price."
+   },
+   "sources": [
+    {
+     "name": "Nasdaq",
+     "kind": "Company",
+     "desc": "Index announcement, Dec 3",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
+    },
+    {
+     "name": "Stock Analysis",
+     "kind": "Data",
+     "desc": "ANT quote and Dec 4 close",
+     "url": "https://stockanalysis.com/stocks/ant/"
+    },
+    {
+     "name": "Disruption Banking",
+     "kind": "Press",
+     "desc": "Dec 3 close, J.P. Morgan estimate",
+     "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
+    },
+    {
+     "name": "Oninvest",
+     "kind": "Press",
+     "desc": "Lock-up schedule, Bloomberg",
+     "url": "https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-05/anthropic-ipo/"
+  },
   {
    "id": "ai-job-cuts",
    "topic": "Jobs",
-   "date": "Dec 3",
+   "date": "Dec 4",
    "tier": "ok",
    "evidence": "Challenger data, via press",
    "headline": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
-   "dek": "AI-linked cuts this year are now 2.6 times last year's, even as total layoff plans run 41% lower.",
+   "dek": "AI-linked cuts this year are 2.6 times last year's. Government data out Dec 4 showed payrolls slipping by 6,000.",
    "facts": [
     {
      "stat": "75,321",
@@ -36,11 +406,10 @@
      ]
     },
     {
-     "stat": "-41%",
-     "text": "total cuts through November, 692,510, against 1,170,821 in the same months of 2025.",
+     "stat": "-6,000",
+     "text": "US payroll change in November in the government's count, with unemployment at 4.0%; September and October were revised down by 78,000 combined.",
      "s": [
-      1,
-      2
+      3
      ]
     }
    ],
@@ -81,9 +450,15 @@
      "kind": "Press",
      "desc": "Challenger November figures, by sector",
      "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs"
+    },
+    {
+     "name": "Bureau of Labor Statistics",
+     "kind": "Data",
+     "desc": "November employment report, Dec 4",
+     "url": "https://www.bls.gov/news.release/empsit.htm"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-04/ai-job-cuts/"
+   "url": "https://receiptswire.com/e/2026-12-05/ai-job-cuts/"
   },
   {
    "id": "cognition-round",
@@ -183,164 +558,80 @@
      "url": "https://builtin.com/articles/cognition-raises-1b-26b-valuation-20260601"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-04/cognition-round/"
+   "url": "https://receiptswire.com/e/2026-12-05/cognition-round/"
   },
   {
-   "id": "nvidia",
-   "topic": "Chips",
+   "id": "baseten-round",
+   "topic": "Money",
    "date": "Dec 3",
    "tier": "ok",
-   "evidence": "Hearing + press",
-   "headline": "Huang tells senators he believes Nvidia chips are being smuggled into China inside computers",
-   "dek": "It was his first public admission. Senators moved to compel Commerce Secretary Lutnick, who now says he will testify Dec 17.",
+   "evidence": "Company, via press",
+   "headline": "Baseten raises $3 billion at up to $30 billion, more than double its June valuation",
+   "dek": "Investors are paying up for the companies that run AI models for others, a business built on inference demand.",
    "facts": [
     {
-     "stat": "First",
-     "text": "public admission by Huang that computers carrying Nvidia chips are being smuggled, while saying Nvidia never knowingly sold restricted chips to a diverter.",
+     "stat": "$3B",
+     "text": "Series G in two tranches, at $26 billion and $30 billion, co-led by Sands Capital and Altimeter; Nvidia also invested.",
      "s": [
       1
      ]
     },
     {
-     "stat": "Dec 17",
-     "text": "the date Lutnick says he will testify, after Sen. Thom Tillis asked the committee to consider subpoenaing him.",
+     "stat": "3x",
+     "text": "growth in Baseten's annualized revenue since its last round, per the company, which gave no dollar figure.",
      "s": [
       1
      ]
     },
     {
-     "stat": "~$7B",
-     "text": "Mellanox acquisition, tied to a 2020 agreement with China that Huang confirmed but said was not secret.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~12 hrs",
-     "text": "Huang's closed-door House interview on Dec 1, followed by 9 hours for general counsel Tim Teter on Dec 2.",
+     "stat": "$13B",
+     "text": "its valuation in June, after a $1.5 billion Series F.",
      "s": [
       2
      ]
     }
    ],
    "open": {
-    "label": "Revenue by country",
-    "text": "Huang called reports that Singapore is nearly a quarter of Nvidia's revenue inaccurate and agreed to give the committee country figures. Sen. Warren says she will lead a longer investigation next year.",
+    "label": "No revenue figure",
+    "text": "Baseten has not disclosed its revenue or whether it is profitable, so the price cannot be checked against sales.",
     "s": [
      1
     ]
    },
    "chart": {
-    "type": "hbars",
-    "title": "Hours of closed-door House questioning this week",
+    "type": "vbars",
+    "title": "Baseten's valuation, $ billions",
     "data": [
      [
-      "Huang, Dec 1",
-      12,
-      "~12 hrs",
+      "Jun 2026",
+      13,
+      "$13B",
       "ctx"
      ],
      [
-      "Teter, Dec 2",
-      9,
-      "9 hrs",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Boston Globe",
-     "kind": "Press",
-     "desc": "Live coverage of the Senate Banking hearing",
-     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
-    },
-    {
-     "name": "Al Jazeera",
-     "kind": "Press",
-     "desc": "Lawmakers on Teter's interview",
-     "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say"
-    },
-    {
-     "name": "Senate Banking Committee",
-     "kind": "Filing",
-     "desc": "Hearing page and video",
-     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-04/nvidia/"
-  },
-  {
-   "id": "openai-round",
-   "topic": "Money",
-   "date": "Dec 1",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "OpenAI struggles to close a $20 billion round it had already cut from $30 billion, FT says",
-   "dek": "The round tests OpenAI's $1.25 trillion price after Anthropic's IPO, which one investor told the FT hurt OpenAI most.",
-   "facts": [
-    {
-     "stat": "$20B",
-     "text": "The revised target at a $1.25 trillion valuation, cut at the end of October from $30 billion at $1.4 trillion or more",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~$11B",
-     "text": "Committed at a first close in early November, per earlier Reuters and Bloomberg reports, with SoftBank and MGX among backers",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$852B",
-     "text": "OpenAI's valuation in its record $122 billion round in March",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Will it close",
-    "text": "OpenAI has not commented. The FT reports that a deadline led several investors to cut their allocations and that backers were given more time.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "OpenAI's current round, $ billions",
-    "data": [
-     [
-      "September target",
+      "Dec 2026",
       30,
       "$30B",
-      "ctx"
-     ],
-     [
-      "Revised target",
-      20,
-      "$20B",
       "main"
-     ],
-     [
-      "Committed, early Nov",
-      11,
-      "~$11B",
-      "ctx"
      ]
-    ]
+    ],
+    "note": "December figure is the top of the two-tranche round."
    },
    "sources": [
+    {
+     "name": "Tech Startups",
+     "kind": "Press",
+     "desc": "Round details, Dec 4",
+     "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/"
+    },
     {
      "name": "The Next Web",
      "kind": "Press",
-     "desc": "Account of the FT report",
-     "url": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles"
+     "desc": "Bloomberg report and June round",
+     "url": "https://thenextweb.com/news/baseten-valuation-30bn-2bn-round-bloomberg"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-04/openai-round/"
+   "url": "https://receiptswire.com/e/2026-12-05/baseten-round/"
   },
   {
    "id": "hut8-lease",
@@ -425,88 +716,7 @@
      "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-04/hut8-lease/"
-  },
-  {
-   "id": "salesforce-guide",
-   "topic": "Agents",
-   "date": "Dec 2",
-   "tier": "ok",
-   "evidence": "SEC filing + press",
-   "headline": "Salesforce drops about 11% after hours as it guides to 8% to 10% growth, below estimates",
-   "dek": "A leading seller of business agents is growing slower even with acquisitions, and investors marked it down.",
-   "facts": [
-    {
-     "stat": "$11.6B",
-     "text": "Q3 revenue, up 13%, including $470 million from Informatica, which Salesforce bought.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$12.14-12.29B",
-     "text": "Q4 revenue guidance, up 8% to 10%, against about $12.34 billion analysts expected.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$33.6B",
-     "text": "current remaining performance obligation, up 14%, a measure of contracted revenue for the next year.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "-10.87%",
-     "text": "the after-hours fall on Dec 2, from a $192.37 close to $171.45.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Agent revenue",
-    "text": "The filed results give no Agentforce revenue figure, so how much of the growth comes from agents is not in the filing.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Salesforce revenue growth, year on year",
-    "data": [
-     [
-      "Q3 actual",
-      13,
-      "13%",
-      "ctx"
-     ],
-     [
-      "Q4 guide",
-      9,
-      "8-10%",
-      "guide"
-     ]
-    ],
-    "note": "Q4 bar shows the midpoint of guidance."
-   },
-   "sources": [
-    {
-     "name": "Salesforce",
-     "kind": "Filing",
-     "desc": "Q3 FY27 results, 8-K exhibit",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm"
-    },
-    {
-     "name": "Beinsure",
-     "kind": "Press",
-     "desc": "Guidance against estimates, share move",
-     "url": "https://beinsure.com/news/salesforce-stock-plunges-as-q4-guidance-disappoints/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-04/salesforce-guide/"
+   "url": "https://receiptswire.com/e/2026-12-05/hut8-lease/"
   },
   {
    "id": "aws-reinvent",
@@ -613,7 +823,7 @@
      "url": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-04/aws-reinvent/"
+   "url": "https://receiptswire.com/e/2026-12-05/aws-reinvent/"
   },
   {
    "id": "anthropic-pacing",
@@ -716,186 +926,65 @@
      "url": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-delays-ai-model-urges-rules-to-slow-development-1"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-04/anthropic-pacing/"
+   "url": "https://receiptswire.com/e/2026-12-05/anthropic-pacing/"
   },
   {
-   "id": "anthropic-ipo",
-   "topic": "Money",
+   "id": "nydfs-agentic",
+   "topic": "Agents",
    "date": "Dec 3",
    "tier": "ok",
-   "evidence": "Market data",
-   "disclosure": true,
-   "headline": "Anthropic closes at $119.31, up 6.74%, its fourth record close in a row",
-   "dek": "The stock is 44% above its $83 IPO price ahead of a likely Nasdaq-100 entry and a Dec 15 share unlock.",
+   "evidence": "Regulator",
+   "headline": "New York's financial regulator asks firms 26 questions about AI agents that trade and buy",
+   "dek": "The state wants to learn how agents acting for consumers are used and policed, with answers due Feb 16.",
    "facts": [
     {
-     "stat": "$119.31",
-     "text": "ANT's close on Dec 3, up 6.74% from $111.78 on Dec 2.",
+     "stat": "26",
+     "text": "questions to regulated firms and others, on how they use agents, how they record a consumer's authorization and how they handle fraud and prompt injection.",
      "s": [
       1
      ]
     },
     {
-     "stat": "+44%",
-     "text": "above the $83 IPO price set on Nov 18 (derived).",
+     "stat": "Feb 16",
+     "text": "2027, the deadline for responses to the Department of Financial Services.",
      "s": [
-      1,
-      4
+      1
      ]
     },
     {
-     "stat": "~$12.7B",
-     "text": "index-fund buying J.P. Morgan estimates if Anthropic joins the Nasdaq-100, expected Dec 21 with results due Dec 11.",
+     "stat": "$1T",
+     "text": "retail purchases by consumers using AI agents by 2030, a forecast the letter cites from an outside report.",
      "s": [
-      2
-     ]
-    },
-    {
-     "stat": "303M",
-     "text": "shares that can unlock on Dec 15.",
-     "s": [
-      3
+      1
      ]
     }
    ],
    "open": {
-    "label": "Not yet official",
-    "text": "Nasdaq has not announced the index change; reports say results come Dec 11. One report put the Dec 3 move at 9.3% to $122.18, which appears to be an intraday figure.",
+    "label": "No rule yet",
+    "text": "The letter is a request for information. It does not propose rules or say when any would follow.",
     "s": [
-     2,
      1
     ]
    },
    "chart": {
-    "type": "vbars",
-    "title": "ANT, $ per share",
-    "data": [
-     [
-      "IPO",
-      83,
-      "$83",
-      "ctx"
-     ],
-     [
-      "Nov 25",
-      82.79,
-      "$82.79",
-      "ctx"
-     ],
-     [
-      "Nov 30",
-      106.45,
-      "$106.45",
-      "ctx"
-     ],
-     [
-      "Dec 2",
-      111.78,
-      "$111.78",
-      "ctx"
-     ],
-     [
-      "Dec 3",
-      119.31,
-      "$119.31",
-      "main"
-     ]
+    "type": "diagram",
+    "zone": "Consumer's AI agent",
+    "nodes": [
+     "Executes trades",
+     "Makes purchases"
     ],
-    "note": "Closing prices, except the IPO price."
+    "target": "NY DFS",
+    "target_sub": "26 questions"
    },
    "sources": [
     {
-     "name": "Stock Analysis",
-     "kind": "Data",
-     "desc": "ANT daily price history",
-     "url": "https://stockanalysis.com/stocks/ant/history/"
-    },
-    {
-     "name": "Crypto Briefing",
-     "kind": "Press",
-     "desc": "Nasdaq-100 timing, J.P. Morgan estimate",
-     "url": "https://cryptobriefing.com/anthropic-joins-nasdaq-100-december-2026/"
-    },
-    {
-     "name": "Oninvest",
-     "kind": "Press",
-     "desc": "Lock-up schedule, Bloomberg",
-     "url": "https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price"
-    },
-    {
-     "name": "Anthropic",
-     "kind": "Company",
-     "desc": "Pricing announcement, Nov 18",
-     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-04/anthropic-ipo/"
-  },
-  {
-   "id": "marvell",
-   "topic": "Chips",
-   "date": "Dec 1",
-   "tier": "ok",
-   "evidence": "SEC filing",
-   "headline": "Marvell's data center sales rise 75% to $2.65 billion, now 84% of its revenue",
-   "dek": "Custom AI chips and networking now make up 84% of Marvell's sales, and it expects data center revenue to double.",
-   "facts": [
-    {
-     "stat": "$3.16B",
-     "text": "record revenue for the quarter ended Oct 31, up about 52% from a year earlier.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "84%",
-     "text": "of revenue came from data centers, up from 73% a year earlier.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$3.90B",
-     "text": "Q4 revenue guidance, plus or minus 5%, with data center revenue expected to more than double year on year.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Lumentum deal",
-    "text": "Marvell's all-stock purchase of optical maker Lumentum, agreed Nov 1, is not expected to close until the end of 2027.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Marvell revenue, $ billions",
-    "data": [
-     [
-      "Q3 FY27",
-      3.16,
-      "$3.16B",
-      "main"
-     ],
-     [
-      "Q4 guide",
-      3.9,
-      "$3.90B",
-      "guide"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Marvell",
+     "name": "NY Department of Financial Services",
      "kind": "Filing",
-     "desc": "Q3 FY27 results, 8-K exhibit",
-     "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm"
+     "desc": "Industry letter, Dec 3, 2026",
+     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-04/marvell/"
+   "url": "https://receiptswire.com/e/2026-12-05/nydfs-agentic/"
   },
   {
    "id": "holiday-ai-traffic",
@@ -989,104 +1078,46 @@
      "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-04/holiday-ai-traffic/"
-  },
-  {
-   "id": "nydfs-agentic",
-   "topic": "Agents",
-   "date": "Dec 3",
-   "tier": "ok",
-   "evidence": "Regulator",
-   "headline": "New York's financial regulator asks firms 26 questions about AI agents that trade and buy",
-   "dek": "The state wants to learn how agents acting for consumers are used and policed, with answers due Feb 16.",
-   "facts": [
-    {
-     "stat": "26",
-     "text": "questions to regulated firms and others, on how they use agents, how they record a consumer's authorization and how they handle fraud and prompt injection.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Feb 16",
-     "text": "2027, the deadline for responses to the Department of Financial Services.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$1T",
-     "text": "retail purchases by consumers using AI agents by 2030, a forecast the letter cites from an outside report.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No rule yet",
-    "text": "The letter is a request for information. It does not propose rules or say when any would follow.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "zone": "Consumer's AI agent",
-    "nodes": [
-     "Executes trades",
-     "Makes purchases"
-    ],
-    "target": "NY DFS",
-    "target_sub": "26 questions"
-   },
-   "sources": [
-    {
-     "name": "NY Department of Financial Services",
-     "kind": "Filing",
-     "desc": "Industry letter, Dec 3, 2026",
-     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-04/nydfs-agentic/"
+   "url": "https://receiptswire.com/e/2026-12-05/holiday-ai-traffic/"
   }
  ],
  "brief": [
   {
+   "id": "openai-revenue",
+   "kick": "Money",
+   "big": "~$50B",
+   "line": "OpenAI's run rate, flat for two months and about 20% under target, the WSJ says."
+  },
+  {
+   "id": "chip-curbs",
+   "kick": "Chips",
+   "big": "18 mo",
+   "line": "Minimum Blackwell ban for China in curbs Congress plans to add to the defense bill."
+  },
+  {
+   "id": "astra-cyber",
+   "kick": "Models",
+   "big": "12/12",
+   "line": "Runs in which GPT-6.2 Astra broke into the UK's hardest test network."
+  },
+  {
+   "id": "anthropic-ipo",
+   "kick": "Money",
+   "big": "Dec 21",
+   "line": "Anthropic joins the Nasdaq-100, Nasdaq confirmed."
+  },
+  {
    "id": "ai-job-cuts",
    "kick": "Jobs",
    "big": "28%",
-   "line": "Share of November's US job cuts that employers blamed on AI."
-  },
-  {
-   "id": "cognition-round",
-   "kick": "Money",
-   "big": "$78B",
-   "line": "Cognition's new valuation, up from $48 billion in September."
-  },
-  {
-   "id": "nvidia",
-   "kick": "Chips",
-   "big": "Dec 17",
-   "line": "When Lutnick says he will testify, after Huang admitted chips are being smuggled."
-  },
-  {
-   "id": "openai-round",
-   "kick": "Money",
-   "big": "$20B",
-   "line": "OpenAI's scaled-back round is struggling to close, the FT reports."
-  },
-  {
-   "id": "hut8-lease",
-   "kick": "Chips",
-   "big": "$7.2B",
-   "line": "Hut 8's 18-year data center lease with an unnamed frontier AI lab."
+   "line": "Share of November's announced US job cuts that employers blamed on AI."
   }
  ],
  "coming": [
   [
    "Fri",
    "Dec 11",
-   "Nasdaq-100 reshuffle results due",
+   "Nasdaq-100 full results due",
    "anthropic-ipo"
   ],
   [
@@ -1099,7 +1130,13 @@
    "Thu",
    "Dec 17",
    "Lutnick testifies, he says",
-   "nvidia"
+   "chip-curbs"
+  ],
+  [
+   "Mon",
+   "Dec 21",
+   "Anthropic enters the Nasdaq-100",
+   "anthropic-ipo"
   ]
  ]
 }
