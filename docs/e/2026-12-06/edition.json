@@ -1,0 +1,1070 @@
+{
+ "date": "2026-12-06",
+ "published_at": "2026-12-06T05:49-06:00",
+ "url": "https://receiptswire.com/e/2026-12-06/",
+ "stories": [
+  {
+   "id": "crypto-flaws",
+   "topic": "Models",
+   "date": "Dec 5",
+   "tier": "ok",
+   "evidence": "Company + press",
+   "disclosure": true,
+   "headline": "OpenAI and Anthropic say their models found crypto flaws, pull post-quantum switch to 2027",
+   "dek": "Both labs moved their own post-quantum switch to the first half of 2027. Crypto firms began moving coins the same day.",
+   "facts": [
+    {
+     "stat": "H1 2027",
+     "text": "when both labs now aim to finish moving their own systems to post-quantum cryptography, pulled in from several years away, with critical systems earlier.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Dec 2",
+     "text": "the NSA told owners of national security systems to speed up that move; a joint NSA, CISA and ONCD statement said there is no immediate, widespread threat.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "32,231 BTC",
+     "text": "River is moving out of a cold-storage address whose public key is exposed. Binance is moving cold wallets and pledged at least $10 million to post-quantum work.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "-9.8%",
+     "text": "bitcoin's fall over 24 hours to about $43,560 at 4:30 PM ET on Saturday, Dec 5.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Which systems",
+    "text": "The labs did not name the affected schemes or publish their methods. They say the weaknesses are in the underlying math, do not touch NIST's post-quantum standards and are not an immediate public threat.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Bitcoin price, $",
+    "data": [
+     [
+      "24h earlier",
+      48293,
+      "~$48.3K",
+      "ctx"
+     ],
+     [
+      "Sat 4:30 PM ET",
+      43560,
+      "$43.6K",
+      "main"
+     ]
+    ],
+    "note": "Earlier figure derived from the 9.8% fall. Bitcoin was already sliding before the statement."
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Joint statement with OpenAI, Dec 5",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "name": "The Block",
+     "kind": "Press",
+     "desc": "Government notices and crypto firms' moves, Dec 5",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
+    {
+     "name": "Digital Trends",
+     "kind": "Press",
+     "desc": "What the labs did and did not disclose",
+     "url": "https://www.digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/crypto-flaws/"
+  },
+  {
+   "id": "openai-revenue",
+   "topic": "Money",
+   "date": "Dec 4",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "OpenAI's revenue stalled near a $50B run rate, about 20% below its Q4 goal, WSJ says",
+   "dek": "The report set off a sell-off in AI stocks: CoreWeave fell 12%, Oracle 9% and Nvidia 8% on Friday.",
+   "facts": [
+    {
+     "stat": "~$50B",
+     "text": "OpenAI's annualized revenue at the end of November, about the same as two months earlier, per the Wall Street Journal.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~20%",
+     "text": "how far that run rate sits below OpenAI's internal fourth-quarter target; the WSJ tied the stall partly to a lukewarm reception for GPT-6.2.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "-7.81%",
+     "text": "Nvidia's fall on Dec 4, to $138.81. CoreWeave lost 12.23%, Oracle 9.44% and Microsoft 3.66%.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "-2.37%",
+     "text": "the Nasdaq Composite's drop on the day, to 24,186.78. Anthropic's shares rose 4.10%.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Company has not given numbers",
+    "text": "OpenAI did not dispute the figures; a spokesperson said it is in the very early stages of capturing AI's value and pointed to ad growth. Its $20 billion round, cut from $30 billion, is still open.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Share price falls on Dec 4, %",
+    "data": [
+     [
+      "CoreWeave",
+      12.23,
+      "-12.2%",
+      "main"
+     ],
+     [
+      "Oracle",
+      9.44,
+      "-9.4%",
+      "main"
+     ],
+     [
+      "AMD",
+      8.01,
+      "-8.0%",
+      "main"
+     ],
+     [
+      "Nvidia",
+      7.81,
+      "-7.8%",
+      "main"
+     ],
+     [
+      "Microsoft",
+      3.66,
+      "-3.7%",
+      "main"
+     ],
+     [
+      "Nasdaq Composite",
+      2.37,
+      "-2.4%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Account of the WSJ report, Dec 4",
+     "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+    },
+    {
+     "name": "Reuters via Investing.com",
+     "kind": "Press",
+     "desc": "Dec 4 market close",
+     "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/openai-revenue/"
+  },
+  {
+   "id": "fbi-ai-agents",
+   "topic": "Agents",
+   "date": "Dec 5",
+   "tier": "ok",
+   "evidence": "FBI notice, via press",
+   "headline": "FBI warns attackers have used AI agents against US agencies and infrastructure since October",
+   "dek": "Hacking crews now hand most steps of an intrusion to agents, which cuts the time from first scan to stolen data.",
+   "facts": [
+    {
+     "stat": "Oct 2026",
+     "text": "since at least then, attackers have run agent-driven intrusions against several critical infrastructure sectors, including government and law enforcement, the FBI says.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "200+",
+     "text": "organizations in at least 14 countries a China-linked group hit with the ARTEX agent framework over 11 days, per CrowdStrike.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "<3 hours",
+     "text": "time to privileged cloud access in several intrusions Microsoft tied to ARTEX.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "6 groups",
+     "text": "Microsoft has named as ARTEX users, including Salt Typhoon. The tool plugs outside AI models into a team of agents.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much damage",
+    "text": "The FBI gave no count of victims. Microsoft says ARTEX adds no new techniques, only speed, and its original code was pulled from GitHub in October.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Attacker's ARTEX setup",
+    "nodes": [
+     "Outside AI model",
+     "Six sub-agents",
+     "Web console"
+    ],
+    "target": "Victims",
+    "target_sub": "gov and infra"
+   },
+   "sources": [
+    {
+     "name": "Cyber Security News",
+     "kind": "Press",
+     "desc": "Summary of FBI notice I-120526-PSA",
+     "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/fbi-ai-agents/"
+  },
+  {
+   "id": "chip-curbs",
+   "topic": "Chips",
+   "date": "Dec 4",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Congress agrees to fold three China chip curbs into the defense bill, Bloomberg reports",
+   "dek": "One would bar Blackwell-class sales to China for at least 18 months. The bill has passed every year for about 50 years.",
+   "facts": [
+    {
+     "stat": "18 months",
+     "text": "the minimum ban on selling Nvidia's Blackwell-class chips to China under the AI Overwatch Act, which also limits Chinese remote access to chips abroad.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "3 bills",
+     "text": "AI Overwatch, the Chip Security Act (location checks on exported chips) and the MATCH Act (chipmaking tools), cleared when Senate Banking chair Tim Scott signed off on Dec 3.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "150 days",
+     "text": "the time the MATCH Act would give allied countries to align their equipment export rules.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "50-60",
+     "text": "Nvidia smuggling probes that Lutnick and export chief Jeffrey Kessler stalled, sources told CBS News. Lutnick's spokesman called that completely false; he testifies Dec 17.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not law yet",
+    "text": "The curbs take effect only if the final defense bill passes, and its text has not been released. Huang returns for a classified House Intelligence hearing on Dec 10.",
+    "s": [
+     1,
+     2,
+     5
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 20,
+    "big": "~20%",
+    "label": "of ASML's expected 2026 revenue comes from China"
+   },
+   "sources": [
+    {
+     "name": "HIMIAO Horizon",
+     "kind": "Press",
+     "desc": "Summary of Bloomberg's Dec 4 report",
+     "url": "https://himiao.ai/en/news/2026-12-03-congress-chip-bills-ndaa?from=cc-side"
+    },
+    {
+     "name": "Aju Press",
+     "kind": "Press",
+     "desc": "Bill details, Nvidia and ASML exposure",
+     "url": "https://www.ajupress.com/view/20261204144070707"
+    },
+    {
+     "name": "Boston Globe",
+     "kind": "Press",
+     "desc": "Live coverage of the Senate Banking hearing",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+    },
+    {
+     "name": "Stock Analysis",
+     "kind": "Press",
+     "desc": "Summary of CBS News report, Dec 4",
+     "url": "https://stockanalysis.com/news/lutnick-stalled-nvidia-chip-smuggling-probes/"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Huang House transcript and next hearings",
+     "url": "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/chip-curbs/"
+  },
+  {
+   "id": "tsmc-arizona",
+   "topic": "Chips",
+   "date": "Dec 4",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "TSMC adds $100 billion to its Arizona plans, lifting the total to $365 billion",
+   "dek": "CEO C.C. Wei announced it at the groundbreaking for the fifth phase of the Phoenix campus, with Trump in attendance.",
+   "facts": [
+    {
+     "stat": "$100B",
+     "text": "new US investment Wei announced at the Dec 4 ceremony, per Reuters.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$365B",
+     "text": "total planned investment in Arizona, up from $265 billion.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "18,000",
+     "text": "jobs directly with TSMC, Wei said; executives also cited 40,000 construction jobs.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$6.6B",
+     "text": "in CHIPS Act grants, plus $5 billion in loans, already backing the project.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No timeline",
+    "text": "TSMC gave no completion or production dates for the new phase or the extra $100 billion.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "TSMC's planned Arizona investment, $ billions",
+    "data": [
+     [
+      "Before Dec 4",
+      265,
+      "$265B",
+      "ctx"
+     ],
+     [
+      "After Dec 4",
+      365,
+      "$365B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "Groundbreaking report, Dec 4",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+    },
+    {
+     "name": "iClarified",
+     "kind": "Press",
+     "desc": "Account of Reuters report, Dec 4",
+     "url": "https://www.iclarified.com/104109/tsmc-breaks-ground-on-arizona-expansion-pledges-another-100-billion-in-us-investment"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/tsmc-arizona/"
+  },
+  {
+   "id": "datacenter-power-law",
+   "topic": "Chips",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Law, via press",
+   "headline": "New US law makes data centers pay for their own grid costs; they covered 38% in 2025",
+   "dek": "Power is now a direct cost of building AI capacity. One analysis puts the shift onto operators at about $35 billion over a decade.",
+   "facts": [
+    {
+     "stat": "Dec 3",
+     "text": "Trump signed the Bipartisan American Affordability and Jobs Act, which also speeds permits and narrows legal challenges to projects.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "38%",
+     "text": "of $8.25 billion in 2025 grid costs tied to data center growth on four major US grids that data centers paid, per Cornell research. $5.13 billion fell on other customers.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~$35B",
+     "text": "cost moved onto data center operators over a decade compared with current rules, per a World Resources Institute analysis.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$1.5T",
+     "text": "new energy investment administration officials say the permitting changes could unlock.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Rules still to come",
+    "text": "FERC must rewrite transmission pricing, and states may set higher data center rates. No compliance deadlines have been reported.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "share",
+    "pct": 38,
+    "a": "Paid by data centers",
+    "b": "Paid by other customers"
+   },
+   "sources": [
+    {
+     "name": "Techlicious via Yahoo News",
+     "kind": "Press",
+     "desc": "What the law requires, Dec 4",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-signs-law-making-ai-202821474.html"
+    },
+    {
+     "name": "Associated Press via ADN",
+     "kind": "Press",
+     "desc": "Signing and permitting changes, Dec 3",
+     "url": "https://www.adn.com/business-economy/energy/2026/12/03/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/datacenter-power-law/"
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 4",
+   "tier": "ok",
+   "evidence": "Exchange + market data",
+   "disclosure": true,
+   "headline": "Nasdaq confirms Anthropic joins the Nasdaq-100 on Dec 21; shares rise 4.1% to $126",
+   "dek": "Anthropic gained on a day most AI stocks fell, and index funds will have to buy in two weeks.",
+   "facts": [
+    {
+     "stat": "Dec 21",
+     "text": "Anthropic enters the Nasdaq-100 before the open, under fast-entry rules, Nasdaq said on Dec 3.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$126.00",
+     "text": "ANT's close on Dec 4, up 4.10% from $121.04, a market value of about $1.72 trillion.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "+52%",
+     "text": "above the $83 IPO price of Nov 18 (derived: $126.00 divided by $83).",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "~$12.7B",
+     "text": "index-fund buying J.P. Morgan estimates from the inclusion.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "303M",
+     "text": "shares that can unlock on Dec 15.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who leaves",
+    "text": "Nasdaq has not named the company Anthropic replaces; full results come after the close on Dec 11. J.P. Morgan expects CoreWeave to be removed.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "correction": {
+    "date": "Dec 5",
+    "text": "Yesterday we gave ANT's Dec 3 close as $119.31, up 6.74%. It closed at $121.04, up about 8%."
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Dec 3",
+      121.04,
+      "$121.04",
+      "ctx"
+     ],
+     [
+      "Dec 4",
+      126,
+      "$126.00",
+      "main"
+     ]
+    ],
+    "note": "Closing prices, except the IPO price."
+   },
+   "sources": [
+    {
+     "name": "Nasdaq",
+     "kind": "Company",
+     "desc": "Index announcement, Dec 3",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
+    },
+    {
+     "name": "Stock Analysis",
+     "kind": "Data",
+     "desc": "ANT quote and Dec 4 close",
+     "url": "https://stockanalysis.com/stocks/ant/"
+    },
+    {
+     "name": "Disruption Banking",
+     "kind": "Press",
+     "desc": "Dec 3 close, J.P. Morgan estimate",
+     "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
+    },
+    {
+     "name": "Oninvest",
+     "kind": "Press",
+     "desc": "Lock-up schedule, Bloomberg",
+     "url": "https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/anthropic-ipo/"
+  },
+  {
+   "id": "ai-job-cuts",
+   "topic": "Jobs",
+   "date": "Dec 4",
+   "tier": "ok",
+   "evidence": "Challenger data, via press",
+   "headline": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
+   "dek": "AI-linked cuts this year are 2.6 times last year's. Government data out Dec 4 showed payrolls slipping by 6,000.",
+   "facts": [
+    {
+     "stat": "75,321",
+     "text": "announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray & Christmas.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "20,992",
+     "text": "of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "142,393",
+     "text": "AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "-6,000",
+     "text": "US payroll change in November in the government's count, with unemployment at 4.0%; September and October were revised down by 78,000 combined.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Plans, not losses",
+    "text": "Challenger counts layoffs employers announce and the reasons they give. It does not track whether the jobs were actually lost or whether AI was the real cause.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "AI-cited US job cuts, January to November",
+    "data": [
+     [
+      "2025",
+      54694,
+      "54,694",
+      "ctx"
+     ],
+     [
+      "2026",
+      142393,
+      "142,393",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "TheStreet Pro",
+     "kind": "Press",
+     "desc": "Summary of Challenger's November report",
+     "url": "https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return"
+    },
+    {
+     "name": "Trend and Ticker",
+     "kind": "Press",
+     "desc": "Challenger November figures, by sector",
+     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs"
+    },
+    {
+     "name": "Bureau of Labor Statistics",
+     "kind": "Data",
+     "desc": "November employment report, Dec 4",
+     "url": "https://www.bls.gov/news.release/empsit.htm"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/ai-job-cuts/"
+  },
+  {
+   "id": "astra-cyber",
+   "topic": "Models",
+   "date": "Dec 1",
+   "tier": "ok",
+   "evidence": "Government test",
+   "headline": "OpenAI's GPT-6.2 Astra broke into the UK's hardest test network in all 12 runs",
+   "dek": "Britain's cyber agency says such models could breach some company networks on their own and urged firms to act now.",
+   "facts": [
+    {
+     "stat": "12 of 12",
+     "text": "runs in which GPT-6.2 Astra solved Zero Energy, the AI Security Institute's hardest cyber range, with safeguards switched off. GPT-5.6 Sol solved none.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5h 18m",
+     "text": "the fastest solve, at an estimated $50 of model use.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$168",
+     "text": "median cost per solve for GPT-6.2 Astra, against $429 for GPT-6 Astra.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Hours",
+     "text": "how fast the NCSC now tells organizations to patch flaws; it says risk analyses from 2025 or earlier are likely outdated.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "A floor, with a caveat",
+    "text": "The range had no defenders watching, and a misconfiguration gave the models more internal access at the start than intended. AISI calls the result a floor, not a ceiling.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Median cost per successful break-in",
+    "data": [
+     [
+      "GPT-6 Astra",
+      429,
+      "$429",
+      "ctx"
+     ],
+     [
+      "GPT-6.2 Astra",
+      168,
+      "$168",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "UK AI Security Institute",
+     "kind": "Data",
+     "desc": "Zero Energy results, Dec 1",
+     "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Results and NCSC guidance, Dec 2",
+     "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/astra-cyber/"
+  },
+  {
+   "id": "cognition-round",
+   "topic": "Money",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "Cognition raises $3B+ at a $78 billion valuation, up from $48 billion in September",
+   "dek": "The maker of the Devin coding agent tripled its price in six months as banks and chipmakers put it to work.",
+   "facts": [
+    {
+     "stat": "$3B+",
+     "text": "raised in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, announced on Dec 3.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$1.4B+",
+     "text": "annualized revenue run rate, up from nearly $900 million at its September round, per the company.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "~56x",
+     "text": "the valuation as a multiple of that run rate (derived: $78 billion divided by $1.4 billion).",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "14,000",
+     "text": "Citi engineers use Devin as the bank's main agentic coding tool, CEO Jane Fraser said in October.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Company figures",
+    "text": "Run-rate revenue is Cognition's own unaudited figure, and the company gave the round only as more than $3 billion.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Cognition's valuation, $ billions",
+    "data": [
+     [
+      "Jun 2026",
+      26,
+      "$26B",
+      "ctx"
+     ],
+     [
+      "Sep 2026",
+      48,
+      "$48B",
+      "ctx"
+     ],
+     [
+      "Dec 2026",
+      78,
+      "$78B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "kind": "Press",
+     "desc": "Details from Cognition's announcement",
+     "url": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+    },
+    {
+     "name": "Reuters via The Star",
+     "kind": "Press",
+     "desc": "Reuters report on the round",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round"
+    },
+    {
+     "name": "Channel Insider",
+     "kind": "Press",
+     "desc": "September round at $48 billion",
+     "url": "https://www.channelinsider.com/ai/news-cognition-devin-2b-funding-48b-valuation/"
+    },
+    {
+     "name": "Built In",
+     "kind": "Press",
+     "desc": "June round at $26 billion",
+     "url": "https://builtin.com/articles/cognition-raises-1b-26b-valuation-20260601"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/cognition-round/"
+  },
+  {
+   "id": "nydfs-agentic",
+   "topic": "Agents",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Regulator",
+   "headline": "New York's financial regulator asks firms 26 questions about AI agents that trade and buy",
+   "dek": "The state wants to learn how agents acting for consumers are used and policed, with answers due Feb 16.",
+   "facts": [
+    {
+     "stat": "26",
+     "text": "questions to regulated firms and others, on how they use agents, how they record a consumer's authorization and how they handle fraud and prompt injection.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Feb 16",
+     "text": "2027, the deadline for responses to the Department of Financial Services.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$1T",
+     "text": "retail purchases by consumers using AI agents by 2030, a forecast the letter cites from an outside report.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No rule yet",
+    "text": "The letter is a request for information. It does not propose rules or say when any would follow.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Consumer's AI agent",
+    "nodes": [
+     "Executes trades",
+     "Makes purchases"
+    ],
+    "target": "NY DFS",
+    "target_sub": "26 questions"
+   },
+   "sources": [
+    {
+     "name": "NY Department of Financial Services",
+     "kind": "Filing",
+     "desc": "Industry letter, Dec 3, 2026",
+     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/nydfs-agentic/"
+  },
+  {
+   "id": "f5-zenity",
+   "topic": "Agents",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "SEC filing",
+   "headline": "F5 agrees to buy AI agent security firm Zenity for about $700 million",
+   "dek": "Controlling what agents can reach inside a company is becoming its own product line, and F5 raised its growth outlook on the deal.",
+   "facts": [
+    {
+     "stat": "~$700M",
+     "text": "cash-free and debt-free, plus equity to keep staff, paid with cash and a term loan of up to $500 million.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~$20M",
+     "text": "revenue Zenity is expected to add in F5's fiscal 2027.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "9-10%",
+     "text": "F5's new fiscal 2027 revenue growth guidance, up from 8-9%.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "47%",
+     "text": "of organizations reported an AI agent security incident in the past year, in an April 2026 Cloud Security Alliance survey F5 cites.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not closed",
+    "text": "The deal is expected to close in F5's fiscal second quarter of 2027. F5 did not say how many customers Zenity has.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "F5 fiscal 2027 revenue growth guidance, top of range",
+    "data": [
+     [
+      "Before the deal",
+      9,
+      "8-9%",
+      "ctx"
+     ],
+     [
+      "After the deal",
+      10,
+      "9-10%",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "F5",
+     "kind": "Filing",
+     "desc": "Release filed with the SEC (8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-06/f5-zenity/"
+  }
+ ],
+ "brief": [
+  {
+   "id": "crypto-flaws",
+   "kick": "Models",
+   "big": "H1 2027",
+   "line": "OpenAI and Anthropic's new post-quantum deadline after their models found flaws in internet cryptography."
+  },
+  {
+   "id": "openai-revenue",
+   "kick": "Money",
+   "big": "~$50B",
+   "line": "OpenAI's run rate, flat for two months and about 20% under target, the WSJ says."
+  },
+  {
+   "id": "fbi-ai-agents",
+   "kick": "Agents",
+   "big": "200+",
+   "line": "Organizations one group hit in 11 days using an AI agent hacking kit, as the FBI warns."
+  },
+  {
+   "id": "tsmc-arizona",
+   "kick": "Chips",
+   "big": "$365B",
+   "line": "TSMC's planned Arizona investment after adding $100 billion."
+  },
+  {
+   "id": "datacenter-power-law",
+   "kick": "Chips",
+   "big": "38%",
+   "line": "Share of their 2025 grid costs data centers paid. A new law makes them pay their own."
+  }
+ ],
+ "coming": [
+  [
+   "Thu",
+   "Dec 10",
+   "Huang's classified House Intelligence hearing",
+   "chip-curbs"
+  ],
+  [
+   "Fri",
+   "Dec 11",
+   "Nasdaq-100 full results due",
+   "anthropic-ipo"
+  ],
+  [
+   "Tue",
+   "Dec 15",
+   "Up to 303M Anthropic shares can unlock",
+   "anthropic-ipo"
+  ],
+  [
+   "Thu",
+   "Dec 17",
+   "Lutnick testifies to Senate Banking",
+   "chip-curbs"
+  ]
+ ]
+}
