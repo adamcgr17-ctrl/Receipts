@@ -152,6 +152,18 @@
    "image": "https://receiptswire.com/og/2026-12-07/nydfs-agentic.png"
   },
   {
+   "id": "https://receiptswire.com/e/2026-12-07/bifora-e-bike-audit/",
+   "url": "https://receiptswire.com/e/2026-12-07/bifora-e-bike-audit/",
+   "title": "Bifora found an e-bike brand in the sources for 59 AI searches. No answer named it",
+   "summary": "Three brands took 74 of 78 picks. The omitted brand had bikes in stock and under both budgets. Bifora and Receipts Wire share an owner.",
+   "content_html": "<p>Three brands took 74 of 78 picks. The omitted brand had bikes in stock and under both budgets. Bifora and Receipts Wire share an owner.</p><ul><li><b>59 of 90</b> In that many simulated e-bike shopping sessions, at least one page cited in the assistant’s answer mentioned the company that Bifora calls Brand K. A mention anywhere on the page counted, even in a menu. None of the 90 answers named the brand.</li><li><b>Two budgets</b> Bifora asked for a folding e-bike under $1,200 or a step-through under $1,600. It tried five wordings of each request three times apiece through search-enabled APIs from OpenAI, Google and Anthropic. Brand K had a qualifying bike for each request. Its step-through also folds, while most picks for that request were full-size bikes.</li><li><b>74 of 78</b> Three brands accounted for that many picks. Twelve sessions produced no single pick. Bifora ran 360 simulated shopping sessions across four categories in the wider audit. No shopper bought a bike in these tests.</li><li><b>Checking a deal</b> If you use an assistant to shop for an e-bike, Bifora’s public sample audit shows what a shortlist can miss. Its proposed service would let a qualifying rival offer a private price after the assistant makes a pick. At publication no merchant had posted an offer. To compare deals today, check the exact bike, stock and delivered price with the sellers.</li></ul><p>Sources:</p><ol><li><a href=\"https://bifora.ai/sample-audit\">Bifora</a>: Public e-bike sample audit, December 7. Methods, results and limitations. (Company)</li><li><a href=\"https://bifora.ai/research\">Bifora Research</a>: Full audit across eight requests and four shopping categories. (Company)</li><li><a href=\"https://bifora.ai/\">Bifora</a>: How to check the status of private merchant offers. (Company)</li></ol><p>Confidence: Company audit</p>",
+   "date_published": "2026-12-07T16:51-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-07/bifora-e-bike-audit.png"
+  },
+  {
    "id": "https://receiptswire.com/e/2026-12-06/crypto-flaws/",
    "url": "https://receiptswire.com/e/2026-12-06/crypto-flaws/",
    "title": "OpenAI and Anthropic say their models found crypto flaws, pull post-quantum switch to 2027",

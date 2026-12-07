@@ -73,7 +73,7 @@ def page_meta(date, d, story=None, root=False):
     base, perma = f"{SP}e/{date}/", f"{SITE}e/{date}/"
     m = dict(base=base, permalink=perma, site_path=SP, home=SP, archived=date != LATEST,
              about=f"{SP}about/", archive=f"{SP}archive/", feed=f"{SP}feed.xml", json=f"{SP}edition.json",
-             published=d["published_at"], analytics=CFG.get("analytics", ""))
+             published=(story or {}).get("published_at") or d["published_at"], analytics=CFG.get("analytics", ""))
     lead = d["stories"][0]
     if story:
         m.update(title=f'{story["headline"]} | Receipts', og_title=story["headline"], description=story["dek"],
@@ -107,6 +107,24 @@ def light_story_page(date, d, s):
             f'<body><p><a href="{esc(target)}">{esc(s["headline"])}</a></p></body></html>')
 
 
+REPORT_CSS = " main.report{max-width:680px;margin:32px auto}"
+
+
+def standalone_story_page(date, d, s):
+    """A story added after its edition went out ("standalone": true, with its own "published_at"):
+    a plain page for that one story, linking back to the full edition."""
+    m = page_meta(date, d, s)
+    B.load(d, m)
+    i = [x["id"] for x in d["stories"]].index(s["id"])
+    return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width, initial-scale=1">{B.head()}'
+            f'<style>{B.CSS}{REPORT_CSS}</style></head>'
+            f'<body><div class="app"><header class="bar"><a class="wm" href="{esc(m["home"])}">{B.LOGO}<span>Receipts</span></a>'
+            f'<a href="{esc(m["base"])}">Full edition</a></header>'
+            f'<main class="report">{B.story_article(i, s, standalone=True)}</main>'
+            f'<footer><a href="{esc(m["about"])}">How Receipts works</a></footer></div></body></html>')
+
+
 pages = []  # (url, lastmod) for the sitemap
 for date, d in EDS:
     age = (TODAY - datetime.date.fromisoformat(date)).days
@@ -114,7 +132,10 @@ for date, d in EDS:
     write(f"e/{date}/index.html", B.render()[0])
     pages.append((f"{SITE}e/{date}/", date))
     for s in d["stories"]:
-        if age <= FULL_STORY_DAYS:
+        if age <= FULL_STORY_DAYS and s.get("standalone"):
+            write(f"e/{date}/{s['id']}/index.html", standalone_story_page(date, d, s))
+            pages.append((f"{SITE}e/{date}/{s['id']}/", date))
+        elif age <= FULL_STORY_DAYS:
             B.load(d, page_meta(date, d, s))
             write(f"e/{date}/{s['id']}/index.html", B.render()[0])
             pages.append((f"{SITE}e/{date}/{s['id']}/", date))
@@ -234,14 +255,15 @@ def story_html(s):
 recent = list(reversed(EDS))[:7]
 items, jitems = [], []
 for date, ed in recent:
-    when = datetime.datetime.fromisoformat(ed["published_at"])
     for s in ed["stories"]:
+        stamp = s.get("published_at") or ed["published_at"]  # a standalone story keeps its own time
+        when = datetime.datetime.fromisoformat(stamp)
         url = f"{SITE}e/{date}/{s['id']}/"
         items.append(f"<item><title>{esc(s['headline'])}</title><link>{url}</link>"
                      f'<guid isPermaLink="true">{url}</guid><pubDate>{format_datetime(when)}</pubDate>'
                      f"<category>{esc(s['topic'])}</category><description>{esc(story_html(s))}</description></item>")
         jitems.append({"id": url, "url": url, "title": s["headline"], "summary": s["dek"],
-                       "content_html": story_html(s), "date_published": ed["published_at"],
+                       "content_html": story_html(s), "date_published": stamp,
                        "tags": [s["topic"]], "image": og_url(date, s["id"])})
 now = datetime.datetime.fromisoformat(d["published_at"])
 write("feed.xml", f"""<?xml version="1.0" encoding="UTF-8"?>

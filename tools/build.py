@@ -292,6 +292,11 @@ def card(i, s):
 
 
 def sheet_tpl(i, s):
+    return f'<template id="tpl-{esc(s["id"])}">{story_article(i, s)}</template>'
+
+
+def story_article(i, s, standalone=False):
+    """One story as an <article>: a sheet in the edition app, or the body of a standalone story page."""
     nxt = STORIES[(i + 1) % len(STORIES)]
     c = s["chart"]
     cap = f'<p class="s-cap">{esc(c["title"])}</p>' if c.get("title") else ""
@@ -312,14 +317,16 @@ def sheet_tpl(i, s):
     corr = (f'<p class="corr"><b>Correction, {esc(cor["date"])}.</b> {esc(cor["text"])}</p>' if cor else "")
     disc = ('<p class="disc">Disclosure: Receipts is written with Claude, an AI model made by Anthropic. '
             'Anthropic is covered like any other company.</p>') if s.get("disclosure") else ""
-    return (f'<template id="tpl-{esc(s["id"])}"><article class="s">{kicker(s)}'
-            f'<h2 class="s-hl" id="s-hl">{esc(s["headline"])}</h2><p class="s-dek">{esc(s["dek"])}</p>'
+    hl = "h1" if standalone else "h2"
+    actions = ("" if standalone else
+               f'<div class="s-actions"><button class="pill copy" type="button" data-id="{esc(s["id"])}">Copy link</button></div>')
+    return (f'<article class="s">{kicker(s)}'
+            f'<{hl} class="s-hl" id="s-hl">{esc(s["headline"])}</{hl}><p class="s-dek">{esc(s["dek"])}</p>'
             f'<figure class="s-fig">{cap}{chart(s, s["id"] + "-s")}{note}</figure>'
             f'<div class="facts">{facts}</div>{open_html}{corr}'
-            f'<section class="srcs"><h3>Sources</h3>{srcs}</section>{disc}'
-            f'<div class="s-actions"><button class="pill copy" type="button" data-id="{esc(s["id"])}">Copy link</button></div>'
+            f'<section class="srcs"><h3>Sources</h3>{srcs}</section>{disc}{actions}'
             f'<a class="s-next" {slink(nxt["id"])}><span class="lbl">Next story</span><span class="nh">{esc(nxt["headline"])}</span></a>'
-            f'</article></template>')
+            f'</article>')
 
 
 LOGO = ('<svg class="logo" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" class="logo-bg"/>'

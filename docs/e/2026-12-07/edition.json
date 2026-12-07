@@ -1025,6 +1025,96 @@
     }
    ],
    "url": "https://receiptswire.com/e/2026-12-07/nydfs-agentic/"
+  },
+  {
+   "id": "bifora-e-bike-audit",
+   "topic": "Agents",
+   "date": "Dec 7",
+   "tier": "ok",
+   "evidence": "Company audit",
+   "standalone": true,
+   "headline": "Bifora found an e-bike brand in the sources for 59 AI searches. No answer named it",
+   "dek": "Three brands took 74 of 78 picks. The omitted brand had bikes in stock and under both budgets. Bifora and Receipts Wire share an owner.",
+   "facts": [
+    {
+     "stat": "59 of 90",
+     "text": "In that many simulated e-bike shopping sessions, at least one page cited in the assistant’s answer mentioned the company that Bifora calls Brand K. A mention anywhere on the page counted, even in a menu. None of the 90 answers named the brand.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Two budgets",
+     "text": "Bifora asked for a folding e-bike under $1,200 or a step-through under $1,600. It tried five wordings of each request three times apiece through search-enabled APIs from OpenAI, Google and Anthropic. Brand K had a qualifying bike for each request. Its step-through also folds, while most picks for that request were full-size bikes.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "74 of 78",
+     "text": "Three brands accounted for that many picks. Twelve sessions produced no single pick. Bifora ran 360 simulated shopping sessions across four categories in the wider audit. No shopper bought a bike in these tests.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Checking a deal",
+     "text": "If you use an assistant to shop for an e-bike, Bifora’s public sample audit shows what a shortlist can miss. Its proposed service would let a qualifying rival offer a private price after the assistant makes a pick. At publication no merchant had posted an offer. To compare deals today, check the exact bike, stock and delivered price with the sellers.",
+     "s": [
+      1,
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "What is still unknown",
+    "text": "The count cannot establish why the assistants omitted Brand K or whether it had the best deal. Bifora anonymized the brands and could not read 55 of the 429 cited pages.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Where Brand K appeared in 90 e-bike shopping sessions",
+    "data": [
+     [
+      "At least one cited page",
+      59,
+      "59",
+      "main"
+     ],
+     [
+      "Assistant’s answer",
+      0,
+      "0",
+      "ctx"
+     ]
+    ],
+    "max": 90
+   },
+   "sources": [
+    {
+     "name": "Bifora",
+     "kind": "Company",
+     "desc": "Public e-bike sample audit, December 7. Methods, results and limitations.",
+     "url": "https://bifora.ai/sample-audit"
+    },
+    {
+     "name": "Bifora Research",
+     "kind": "Company",
+     "desc": "Full audit across eight requests and four shopping categories.",
+     "url": "https://bifora.ai/research"
+    },
+    {
+     "name": "Bifora",
+     "kind": "Company",
+     "desc": "How to check the status of private merchant offers.",
+     "url": "https://bifora.ai/"
+    }
+   ],
+   "published_at": "2026-12-07T16:51-06:00",
+   "url": "https://receiptswire.com/e/2026-12-07/bifora-e-bike-audit/"
   }
  ],
  "brief": [
