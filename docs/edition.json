@@ -1,74 +1,73 @@
 {
- "date": "2026-12-06",
- "published_at": "2026-12-06T05:49-06:00",
- "url": "https://receiptswire.com/e/2026-12-06/",
+ "date": "2026-12-07",
+ "published_at": "2026-12-07T05:51-06:00",
+ "url": "https://receiptswire.com/e/2026-12-07/",
  "stories": [
   {
    "id": "crypto-flaws",
    "topic": "Models",
-   "date": "Dec 5",
+   "date": "Dec 6",
    "tier": "ok",
    "evidence": "Company + press",
    "disclosure": true,
-   "headline": "OpenAI and Anthropic say their models found crypto flaws, pull post-quantum switch to 2027",
-   "dek": "Both labs moved their own post-quantum switch to the first half of 2027. Crypto firms began moving coins the same day.",
+   "headline": "Binance moves about $15 billion in bitcoin after AI labs flag flaws in encryption math",
+   "dek": "OpenAI and Anthropic pulled their post-quantum deadline to early 2027. Bitcoin lost about a quarter of its value in a week.",
    "facts": [
     {
      "stat": "H1 2027",
-     "text": "when both labs now aim to finish moving their own systems to post-quantum cryptography, pulled in from several years away, with critical systems earlier.",
+     "text": "when both labs now aim to finish moving their own systems to post-quantum cryptography, with critical systems earlier.",
      "s": [
-      1,
-      2
+      1
      ]
     },
     {
-     "stat": "Dec 2",
-     "text": "the NSA told owners of national security systems to speed up that move; a joint NSA, CISA and ONCD statement said there is no immediate, widespread threat.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "32,231 BTC",
-     "text": "River is moving out of a cold-storage address whose public key is exposed. Binance is moving cold wallets and pledged at least $10 million to post-quantum work.",
+     "stat": "340,526 BTC",
+     "text": "Binance moved into new cold-storage addresses by Dec 6, about $15 billion, per Galaxy Research. Binance calls it an internal custody move.",
      "s": [
       2
      ]
     },
     {
-     "stat": "-9.8%",
-     "text": "bitcoin's fall over 24 hours to about $43,560 at 4:30 PM ET on Saturday, Dec 5.",
+     "stat": "~25%",
+     "text": "bitcoin's fall over the week, to a low near $41,400 before a rebound to $44,600 on Dec 5.",
      "s": [
-      2
+      3
+     ]
+    },
+    {
+     "stat": "$60,000",
+     "text": "Standard Chartered's new year-end bitcoin target, cut from $100,000.",
+     "s": [
+      3
      ]
     }
    ],
    "open": {
     "label": "Which systems",
-    "text": "The labs did not name the affected schemes or publish their methods. They say the weaknesses are in the underlying math, do not touch NIST's post-quantum standards and are not an immediate public threat.",
+    "text": "The labs have not named the affected schemes or published methods, and say the flaws are not an immediate public threat. OpenAI researchers denied a claim by Martin Shkreli that it had briefed intelligence agencies on a deeper break.",
     "s": [
      1,
      3
     ]
    },
    "chart": {
-    "type": "vbars",
-    "title": "Bitcoin price, $",
+    "type": "hbars",
+    "title": "Bitcoin moved to new addresses, BTC",
     "data": [
      [
-      "24h earlier",
-      48293,
-      "~$48.3K",
-      "ctx"
+      "Binance",
+      340526,
+      "340,526",
+      "main"
      ],
      [
-      "Sat 4:30 PM ET",
-      43560,
-      "$43.6K",
-      "main"
+      "River",
+      32231,
+      "32,231",
+      "ctx"
      ]
     ],
-    "note": "Earlier figure derived from the 9.8% fall. Bitcoin was already sliding before the statement."
+    "max": 380000
    },
    "sources": [
     {
@@ -78,19 +77,19 @@
      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-     "name": "The Block",
+     "name": "The Cryptonomist",
      "kind": "Press",
-     "desc": "Government notices and crypto firms' moves, Dec 5",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+     "desc": "Binance and River migrations, Galaxy data",
+     "url": "https://en.cryptonomist.ch/2026/12/07/binance-bitcoin-quantum-migration/"
     },
     {
-     "name": "Digital Trends",
+     "name": "CoinDesk",
      "kind": "Press",
-     "desc": "What the labs did and did not disclose",
-     "url": "https://www.digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security/"
+     "desc": "Bitcoin prices and lab statements, Dec 5-6",
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/crypto-flaws/"
+   "url": "https://receiptswire.com/e/2026-12-07/crypto-flaws/"
   },
   {
    "id": "openai-revenue",
@@ -193,7 +192,105 @@
      "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/openai-revenue/"
+   "url": "https://receiptswire.com/e/2026-12-07/openai-revenue/"
+  },
+  {
+   "id": "agent-holiday",
+   "topic": "Agents",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Company data, via press",
+   "disclosure": true,
+   "headline": "Shopping agents made 5.1 million holiday store visits; 1 in 500 ended in a purchase",
+   "dek": "Holiday data shows plenty of agent browsing and very little agent buying, even as payment tools for agents roll out.",
+   "facts": [
+    {
+     "stat": "5.1M",
+     "text": "agent sessions on 1,047 shopping domains from Nov 18 to 30 in Microsoft Clarity data, about one for every 1,100 human sessions.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "10,251",
+     "text": "of those sessions included a detected purchase, about 0.2%. Microsoft says a human may have finished some of them.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "<0.5%",
+     "text": "share of Adyen's Black Friday to Cyber Monday transactions placed by agents, per CNBC.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$224",
+     "text": "average agent order in Forter's data, against $99 for orders placed by people.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "No payment totals",
+    "text": "Visa, Shopify and Stripe have not published dollar totals for agent-placed orders, so the size of agent spending is still unmeasured.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Agent sessions with a purchase, Nov 18-30",
+    "data": [
+     [
+      "Microsoft Copilot",
+      0.9,
+      "0.90%",
+      "main"
+     ],
+     [
+      "Anthropic",
+      0.71,
+      "0.71%",
+      "main"
+     ],
+     [
+      "Meta Muse",
+      0.2,
+      "0.20%",
+      "main"
+     ],
+     [
+      "OpenAI",
+      0.17,
+      "0.17%",
+      "main"
+     ],
+     [
+      "Google",
+      0.09,
+      "0.09%",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "PPC Land",
+     "kind": "Press",
+     "desc": "Microsoft Clarity holiday agent data",
+     "url": "https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/"
+    },
+    {
+     "name": "Tatum",
+     "kind": "Press",
+     "desc": "Roundup of Adyen, Forter and others",
+     "url": "https://tatum.io/blog/ai-agent-payments-black-friday-cyber-monday-2026"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-07/agent-holiday/"
   },
   {
    "id": "fbi-ai-agents",
@@ -259,7 +356,7 @@
      "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/fbi-ai-agents/"
+   "url": "https://receiptswire.com/e/2026-12-07/fbi-ai-agents/"
   },
   {
    "id": "chip-curbs",
@@ -348,156 +445,7 @@
      "url": "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/chip-curbs/"
-  },
-  {
-   "id": "tsmc-arizona",
-   "topic": "Chips",
-   "date": "Dec 4",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "TSMC adds $100 billion to its Arizona plans, lifting the total to $365 billion",
-   "dek": "CEO C.C. Wei announced it at the groundbreaking for the fifth phase of the Phoenix campus, with Trump in attendance.",
-   "facts": [
-    {
-     "stat": "$100B",
-     "text": "new US investment Wei announced at the Dec 4 ceremony, per Reuters.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$365B",
-     "text": "total planned investment in Arizona, up from $265 billion.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "18,000",
-     "text": "jobs directly with TSMC, Wei said; executives also cited 40,000 construction jobs.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$6.6B",
-     "text": "in CHIPS Act grants, plus $5 billion in loans, already backing the project.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No timeline",
-    "text": "TSMC gave no completion or production dates for the new phase or the extra $100 billion.",
-    "s": [
-     2
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "TSMC's planned Arizona investment, $ billions",
-    "data": [
-     [
-      "Before Dec 4",
-      265,
-      "$265B",
-      "ctx"
-     ],
-     [
-      "After Dec 4",
-      365,
-      "$365B",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "kind": "Press",
-     "desc": "Groundbreaking report, Dec 4",
-     "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
-    },
-    {
-     "name": "iClarified",
-     "kind": "Press",
-     "desc": "Account of Reuters report, Dec 4",
-     "url": "https://www.iclarified.com/104109/tsmc-breaks-ground-on-arizona-expansion-pledges-another-100-billion-in-us-investment"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-06/tsmc-arizona/"
-  },
-  {
-   "id": "datacenter-power-law",
-   "topic": "Chips",
-   "date": "Dec 3",
-   "tier": "ok",
-   "evidence": "Law, via press",
-   "headline": "New US law makes data centers pay for their own grid costs; they covered 38% in 2025",
-   "dek": "Power is now a direct cost of building AI capacity. One analysis puts the shift onto operators at about $35 billion over a decade.",
-   "facts": [
-    {
-     "stat": "Dec 3",
-     "text": "Trump signed the Bipartisan American Affordability and Jobs Act, which also speeds permits and narrows legal challenges to projects.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "38%",
-     "text": "of $8.25 billion in 2025 grid costs tied to data center growth on four major US grids that data centers paid, per Cornell research. $5.13 billion fell on other customers.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~$35B",
-     "text": "cost moved onto data center operators over a decade compared with current rules, per a World Resources Institute analysis.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$1.5T",
-     "text": "new energy investment administration officials say the permitting changes could unlock.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Rules still to come",
-    "text": "FERC must rewrite transmission pricing, and states may set higher data center rates. No compliance deadlines have been reported.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "share",
-    "pct": 38,
-    "a": "Paid by data centers",
-    "b": "Paid by other customers"
-   },
-   "sources": [
-    {
-     "name": "Techlicious via Yahoo News",
-     "kind": "Press",
-     "desc": "What the law requires, Dec 4",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-signs-law-making-ai-202821474.html"
-    },
-    {
-     "name": "Associated Press via ADN",
-     "kind": "Press",
-     "desc": "Signing and permitting changes, Dec 3",
-     "url": "https://www.adn.com/business-economy/energy/2026/12/03/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-06/datacenter-power-law/"
+   "url": "https://receiptswire.com/e/2026-12-07/chip-curbs/"
   },
   {
    "id": "anthropic-ipo",
@@ -609,7 +557,156 @@
      "url": "https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/anthropic-ipo/"
+   "url": "https://receiptswire.com/e/2026-12-07/anthropic-ipo/"
+  },
+  {
+   "id": "tsmc-arizona",
+   "topic": "Chips",
+   "date": "Dec 4",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "TSMC adds $100 billion to its Arizona plans, lifting the total to $365 billion",
+   "dek": "CEO C.C. Wei announced it at the groundbreaking for the fifth phase of the Phoenix campus, with Trump in attendance.",
+   "facts": [
+    {
+     "stat": "$100B",
+     "text": "new US investment Wei announced at the Dec 4 ceremony, per Reuters.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$365B",
+     "text": "total planned investment in Arizona, up from $265 billion.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "18,000",
+     "text": "jobs directly with TSMC, Wei said; executives also cited 40,000 construction jobs.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$6.6B",
+     "text": "in CHIPS Act grants, plus $5 billion in loans, already backing the project.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No timeline",
+    "text": "TSMC gave no completion or production dates for the new phase or the extra $100 billion.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "TSMC's planned Arizona investment, $ billions",
+    "data": [
+     [
+      "Before Dec 4",
+      265,
+      "$265B",
+      "ctx"
+     ],
+     [
+      "After Dec 4",
+      365,
+      "$365B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "Groundbreaking report, Dec 4",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+    },
+    {
+     "name": "iClarified",
+     "kind": "Press",
+     "desc": "Account of Reuters report, Dec 4",
+     "url": "https://www.iclarified.com/104109/tsmc-breaks-ground-on-arizona-expansion-pledges-another-100-billion-in-us-investment"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-07/tsmc-arizona/"
+  },
+  {
+   "id": "datacenter-power-law",
+   "topic": "Chips",
+   "date": "Dec 3",
+   "tier": "ok",
+   "evidence": "Law, via press",
+   "headline": "New US law makes data centers pay for their own grid costs; they covered 38% in 2025",
+   "dek": "Power is now a direct cost of building AI capacity. One analysis puts the shift onto operators at about $35 billion over a decade.",
+   "facts": [
+    {
+     "stat": "Dec 3",
+     "text": "Trump signed the Bipartisan American Affordability and Jobs Act, which also speeds permits and narrows legal challenges to projects.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "38%",
+     "text": "of $8.25 billion in 2025 grid costs tied to data center growth on four major US grids that data centers paid, per Cornell research. $5.13 billion fell on other customers.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~$35B",
+     "text": "cost moved onto data center operators over a decade compared with current rules, per a World Resources Institute analysis.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$1.5T",
+     "text": "new energy investment administration officials say the permitting changes could unlock.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Rules still to come",
+    "text": "FERC must rewrite transmission pricing, and states may set higher data center rates. No compliance deadlines have been reported.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "share",
+    "pct": 38,
+    "a": "Paid by data centers",
+    "b": "Paid by other customers"
+   },
+   "sources": [
+    {
+     "name": "Techlicious via Yahoo News",
+     "kind": "Press",
+     "desc": "What the law requires, Dec 4",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-signs-law-making-ai-202821474.html"
+    },
+    {
+     "name": "Associated Press via ADN",
+     "kind": "Press",
+     "desc": "Signing and permitting changes, Dec 3",
+     "url": "https://www.adn.com/business-economy/energy/2026/12/03/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-07/datacenter-power-law/"
   },
   {
    "id": "ai-job-cuts",
@@ -696,86 +793,80 @@
      "url": "https://www.bls.gov/news.release/empsit.htm"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/ai-job-cuts/"
+   "url": "https://receiptswire.com/e/2026-12-07/ai-job-cuts/"
   },
   {
-   "id": "astra-cyber",
+   "id": "minimax-m4",
    "topic": "Models",
-   "date": "Dec 1",
+   "date": "Dec 3",
    "tier": "ok",
-   "evidence": "Government test",
-   "headline": "OpenAI's GPT-6.2 Astra broke into the UK's hardest test network in all 12 runs",
-   "dek": "Britain's cyber agency says such models could breach some company networks on their own and urged firms to act now.",
+   "evidence": "Company, via press",
+   "headline": "MiniMax launches 2.74-trillion-parameter M4 for Huawei chips at $0.80 per million tokens",
+   "dek": "A Chinese frontier model tuned for non-Nvidia hardware lands the same week Congress moved to tighten chip curbs.",
    "facts": [
     {
-     "stat": "12 of 12",
-     "text": "runs in which GPT-6.2 Astra solved Zero Energy, the AI Security Institute's hardest cyber range, with safeguards switched off. GPT-5.6 Sol solved none.",
+     "stat": "2.74T",
+     "text": "total parameters, with 66 billion active per token and a 1-million-token context window.",
      "s": [
       1
      ]
     },
     {
-     "stat": "5h 18m",
-     "text": "the fastest solve, at an estimated $50 of model use.",
+     "stat": "$0.80",
+     "text": "per million input tokens through MiniMax's API, and $3.10 per million output tokens.",
      "s": [
       1
      ]
     },
     {
-     "stat": "$168",
-     "text": "median cost per solve for GPT-6.2 Astra, against $429 for GPT-6 Astra.",
+     "stat": "1,589",
+     "text": "tokens per second per Huawei Ascend 950DT chip, MiniMax reports, at 100 tokens per second for each user.",
      "s": [
       1
      ]
     },
     {
-     "stat": "Hours",
-     "text": "how fast the NCSC now tells organizations to patch flaws; it says risk analyses from 2025 or earlier are likely outdated.",
+     "stat": "27 of 30",
+     "text": "evaluations where MiniMax's own report claims the top open-weight score.",
      "s": [
-      2
+      1
      ]
     }
    ],
    "open": {
-    "label": "A floor, with a caveat",
-    "text": "The range had no defenders watching, and a misconfiguration gave the models more internal access at the start than intended. AISI calls the result a floor, not a ceiling.",
+    "label": "Weights and tests pending",
+    "text": "MiniMax has not released the weights or the license, and gave no date. Most benchmark figures are its own, not independent runs.",
     "s": [
      1
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "Median cost per successful break-in",
+    "title": "M4 parameters, billions",
     "data": [
      [
-      "GPT-6 Astra",
-      429,
-      "$429",
+      "Total",
+      2740,
+      "2,740B",
       "ctx"
      ],
      [
-      "GPT-6.2 Astra",
-      168,
-      "$168",
+      "Active per token",
+      66,
+      "66B",
       "main"
      ]
     ]
    },
    "sources": [
     {
-     "name": "UK AI Security Institute",
-     "kind": "Data",
-     "desc": "Zero Energy results, Dec 1",
-     "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
-    },
-    {
-     "name": "The Next Web",
+     "name": "VentureBeat",
      "kind": "Press",
-     "desc": "Results and NCSC guidance, Dec 2",
-     "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+     "desc": "Launch details and technical report, Dec 3",
+     "url": "https://venturebeat.com/ai/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/astra-cyber/"
+   "url": "https://receiptswire.com/e/2026-12-07/minimax-m4/"
   },
   {
    "id": "cognition-round",
@@ -875,7 +966,7 @@
      "url": "https://builtin.com/articles/cognition-raises-1b-26b-valuation-20260601"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/cognition-round/"
+   "url": "https://receiptswire.com/e/2026-12-07/cognition-round/"
   },
   {
    "id": "nydfs-agentic",
@@ -933,88 +1024,15 @@
      "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-06/nydfs-agentic/"
-  },
-  {
-   "id": "f5-zenity",
-   "topic": "Agents",
-   "date": "Dec 3",
-   "tier": "ok",
-   "evidence": "SEC filing",
-   "headline": "F5 agrees to buy AI agent security firm Zenity for about $700 million",
-   "dek": "Controlling what agents can reach inside a company is becoming its own product line, and F5 raised its growth outlook on the deal.",
-   "facts": [
-    {
-     "stat": "~$700M",
-     "text": "cash-free and debt-free, plus equity to keep staff, paid with cash and a term loan of up to $500 million.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~$20M",
-     "text": "revenue Zenity is expected to add in F5's fiscal 2027.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "9-10%",
-     "text": "F5's new fiscal 2027 revenue growth guidance, up from 8-9%.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "47%",
-     "text": "of organizations reported an AI agent security incident in the past year, in an April 2026 Cloud Security Alliance survey F5 cites.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Not closed",
-    "text": "The deal is expected to close in F5's fiscal second quarter of 2027. F5 did not say how many customers Zenity has.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "F5 fiscal 2027 revenue growth guidance, top of range",
-    "data": [
-     [
-      "Before the deal",
-      9,
-      "8-9%",
-      "ctx"
-     ],
-     [
-      "After the deal",
-      10,
-      "9-10%",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "F5",
-     "kind": "Filing",
-     "desc": "Release filed with the SEC (8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-06/f5-zenity/"
+   "url": "https://receiptswire.com/e/2026-12-07/nydfs-agentic/"
   }
  ],
  "brief": [
   {
    "id": "crypto-flaws",
    "kick": "Models",
-   "big": "H1 2027",
-   "line": "OpenAI and Anthropic's new post-quantum deadline after their models found flaws in internet cryptography."
+   "big": "$15B",
+   "line": "Bitcoin Binance moved to new wallets after AI labs flagged flaws in encryption math."
   },
   {
    "id": "openai-revenue",
@@ -1023,22 +1041,22 @@
    "line": "OpenAI's run rate, flat for two months and about 20% under target, the WSJ says."
   },
   {
+   "id": "agent-holiday",
+   "kick": "Agents",
+   "big": "1 in 500",
+   "line": "Holiday shopping-agent sessions that ended in a purchase, in Microsoft data."
+  },
+  {
    "id": "fbi-ai-agents",
    "kick": "Agents",
    "big": "200+",
    "line": "Organizations one group hit in 11 days using an AI agent hacking kit, as the FBI warns."
   },
   {
-   "id": "tsmc-arizona",
+   "id": "chip-curbs",
    "kick": "Chips",
-   "big": "$365B",
-   "line": "TSMC's planned Arizona investment after adding $100 billion."
-  },
-  {
-   "id": "datacenter-power-law",
-   "kick": "Chips",
-   "big": "38%",
-   "line": "Share of their 2025 grid costs data centers paid. A new law makes them pay their own."
+   "big": "18 months",
+   "line": "Minimum ban on Blackwell-class sales to China in the defense bill deal."
   }
  ],
  "coming": [
