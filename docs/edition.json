@@ -1,8 +1,314 @@
 {
- "date": "2026-12-07",
- "published_at": "2026-12-07T05:51-06:00",
- "url": "https://receiptswire.com/e/2026-12-07/",
+ "date": "2026-12-08",
+ "published_at": "2026-12-08T05:57-06:00",
+ "url": "https://receiptswire.com/e/2026-12-08/",
  "stories": [
+  {
+   "id": "nvidia-10q",
+   "topic": "Chips",
+   "date": "Dec 7",
+   "tier": "ok",
+   "evidence": "SEC filing, via press",
+   "headline": "Nvidia misses its quarterly filing deadline and flags weak controls; it has until Dec 9",
+   "dek": "Its first late quarterly report since 2006 follows a board probe of CEO Jensen Huang. Shares fell 7.8% on Friday.",
+   "facts": [
+    {
+     "stat": "Dec 9",
+     "text": "is the last day Nvidia can file its fiscal third-quarter 10-Q under the five-day extension in its Dec 4 late-filing notice. It says it expects to file by then.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Nov 8",
+     "text": "is when the board opened an independent investigation of Huang, covering his relationship with a former executive of customer Megaspeed International and possible export-control breaches.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Dec 3",
+     "text": "is when Nvidia decided its earlier finding that its financial controls worked, and PwC's opinion on them, should no longer be relied on. It says no published financial statements were misstated.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "-7.8%",
+     "text": "was the stock's fall on Dec 4, to $138.81, before the notice came out. It slipped another 2.7% after hours.",
+     "s": [
+      2,
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Probe not finished",
+    "text": "Filing the 10-Q will not close the investigation or the control weaknesses already disclosed. Nvidia has not said when the probe will end.",
+    "s": [
+     4
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "NVDA, $ per share",
+    "data": [
+     [
+      "52-week high",
+      243.37,
+      "$243.37",
+      "ctx"
+     ],
+     [
+      "Dec 4 close",
+      138.81,
+      "$138.81",
+      "main"
+     ]
+    ],
+    "note": "52-week high as shown in Motley Fool quote data on Dec 6."
+   },
+   "sources": [
+    {
+     "name": "CFO Dive",
+     "kind": "Press",
+     "desc": "Report on the late-filing notice",
+     "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/"
+    },
+    {
+     "name": "Stock Analysis",
+     "kind": "Press",
+     "desc": "Summary of the NT 10-Q filing",
+     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+    },
+    {
+     "name": "Bloomberg via Bloomberg Tax",
+     "kind": "Press",
+     "desc": "Dec 4 share move",
+     "url": "https://news.bloombergtax.com/financial-accounting/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety-1"
+    },
+    {
+     "name": "The Motley Fool",
+     "kind": "Press",
+     "desc": "Explainer on the late 10-Q",
+     "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-08/nvidia-10q/"
+  },
+  {
+   "id": "coreweave-jane-street",
+   "topic": "Money",
+   "date": "Dec 7",
+   "tier": "ok",
+   "evidence": "SEC filing, via press",
+   "headline": "Jane Street buys $3B more of CoreWeave at $60 a unit, 25% above Friday's close",
+   "dek": "The AI cloud gets cash for its $132.5 billion backlog, but new warrants could add up to 17.6% to its share count.",
+   "facts": [
+    {
+     "stat": "$60",
+     "text": "per unit of one share or pre-funded warrant plus one extra warrant, 50 million units in all, about $2.96 billion after fees. The deal is set to close Dec 9.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$95",
+     "text": "is the exercise price of the 50 million warrants, good until Dec 19, 2031. Exercising all of them would bring in $4.75 billion more.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "17.6%",
+     "text": "would be added to about 567.5 million shares outstanding if every warrant is exercised, against 8.8% from the units alone.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$109",
+     "text": "a share is what Jane Street paid for $1 billion of stock in April, when it also committed about $6 billion to use CoreWeave's cloud.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Unnamed customer",
+    "text": "The prospectus says CoreWeave is arranging a loan of up to about $4.3 billion to buy equipment for one large customer it does not name.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "CoreWeave, $ per share",
+    "data": [
+     [
+      "Jane Street, April",
+      109,
+      "$109",
+      "ctx"
+     ],
+     [
+      "New warrant price",
+      95,
+      "$95",
+      "ctx"
+     ],
+     [
+      "Jane Street, December",
+      60,
+      "$60",
+      "main"
+     ],
+     [
+      "Dec 4 close",
+      47.94,
+      "$47.94",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Stock Analysis",
+     "kind": "Press",
+     "desc": "Summary of the prospectus and shelf filing",
+     "url": "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/"
+    },
+    {
+     "name": "Dealroom",
+     "kind": "Press",
+     "desc": "Deal report with backlog figures",
+     "url": "https://dealroom.co/news/179569-jane-street-doubles-down-on-coreweave-with-3b-equity-deal/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-08/coreweave-jane-street/"
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 7",
+   "tier": "ok",
+   "evidence": "Company + market data",
+   "disclosure": true,
+   "headline": "Anthropic shares fall over 6% after Amodei backs an AI pause only if China joins",
+   "dek": "The stock gave back part of its rally ahead of a Dec 15 share unlock and its Dec 21 entry into the Nasdaq-100.",
+   "facts": [
+    {
+     "stat": "-6.31%",
+     "text": "was ANT's fall to $118.05 by 9:45 a.m. ET on Dec 7, from a $126.00 close on Dec 4. It traded near $115.42 later in the morning.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Very low",
+     "text": "is how Amodei rated the chances of a truly global, verifiable pause that includes China, in a Dec 6 post on X. He opposes a pause by US labs alone.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "6 weeks",
+     "text": "is how long Anthropic delayed pretraining its next major model, from November to January, while moving more than 100 technical staff to security and alignment work.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "~300M",
+     "text": "insider shares can be sold from Dec 15, the first major unlock. Anthropic joins the Nasdaq-100 before the open on Dec 21.",
+     "s": [
+      4,
+      5
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who leaves the index",
+    "text": "Nasdaq names the company Anthropic replaces after the close on Dec 11. J.P. Morgan expects CoreWeave to be removed.",
+    "s": [
+     5,
+     6
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Dec 4 close",
+      126,
+      "$126.00",
+      "ctx"
+     ],
+     [
+      "Dec 7 midday",
+      115.42,
+      "$115.42",
+      "main"
+     ]
+    ],
+    "note": "The Dec 7 figure is a midday trade, not a close."
+   },
+   "sources": [
+    {
+     "name": "GuruFocus via Yahoo Finance",
+     "kind": "Press",
+     "desc": "Monday's share move and context",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-stocks-fall-6-31-173828200.html"
+    },
+    {
+     "name": "GuruFocus",
+     "kind": "Data",
+     "desc": "Midday price and options data",
+     "url": "https://www.gurufocus.com/news/9242763/anthropic-ant-shares-slip-1058-as-options-traders-tilt-defensive"
+    },
+    {
+     "name": "Fox Business",
+     "kind": "Press",
+     "desc": "Amodei's post and essay",
+     "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition"
+    },
+    {
+     "name": "The Motley Fool via Yahoo",
+     "kind": "Press",
+     "desc": "Why the stock fell, unlock date",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html"
+    },
+    {
+     "name": "Nasdaq",
+     "kind": "Company",
+     "desc": "Index announcement, Dec 3",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
+    },
+    {
+     "name": "Disruption Banking",
+     "kind": "Press",
+     "desc": "Dec 3 close, J.P. Morgan estimate",
+     "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
+    }
+   ],
+   "correction": {
+    "date": "Dec 5",
+    "text": "Yesterday we gave ANT's Dec 3 close as $119.31, up 6.74%. It closed at $121.04, up about 8%."
+   },
+   "url": "https://receiptswire.com/e/2026-12-08/anthropic-ipo/"
+  },
   {
    "id": "crypto-flaws",
    "topic": "Models",
@@ -89,7 +395,7 @@
      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-07/crypto-flaws/"
+   "url": "https://receiptswire.com/e/2026-12-08/crypto-flaws/"
   },
   {
    "id": "openai-revenue",
@@ -192,7 +498,353 @@
      "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-07/openai-revenue/"
+   "url": "https://receiptswire.com/e/2026-12-08/openai-revenue/"
+  },
+  {
+   "id": "tesla-spacex",
+   "topic": "Money",
+   "date": "Dec 7",
+   "tier": "ok",
+   "evidence": "Filing, via press",
+   "headline": "Tesla ends merger talks with SpaceX, owner of xAI; shares set to open about 9% lower",
+   "dek": "A deal would have put Musk's AI, rocket and car businesses in one company worth trillions.",
+   "facts": [
+    {
+     "stat": "Dec 7",
+     "text": "Tesla said in a regulatory filing that the two companies' special committees could not agree on terms, including valuation. It is dissolving its committee, formed in October.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~9%",
+     "text": "was the drop Tesla shares were expected to open with on Monday. SpaceX shares were up slightly before the bell.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Feb 2026",
+     "text": "is when xAI merged into SpaceX, which went public in June.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No figures",
+    "text": "Neither company gave the valuations discussed. The Wall Street Journal reported a merger would have forced Tesla to sell its China operations.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Musk companies",
+    "nodes": [
+     "SpaceX (with xAI)",
+     "Tesla"
+    ],
+    "target": "Merger",
+    "target_sub": "called off"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "kind": "Press",
+     "desc": "Report on Tesla's filing",
+     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-08/tesla-spacex/"
+  },
+  {
+   "id": "nvidia-mellanox",
+   "topic": "Chips",
+   "date": "Dec 7",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "China set 7 conditions on Nvidia's Mellanox deal and kept 2 secret, CBS News reports",
+   "dek": "Huang told senators it was a non-public agreement, not a secret one, as Congress weighs new China chip curbs.",
+   "facts": [
+    {
+     "stat": "7",
+     "text": "conditions were attached by China's market regulator to Nvidia's 2020 Mellanox purchase. Two were marked confidential, per CBS News.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Israel",
+     "text": "is where Nvidia agreed to keep Mellanox engineers, and it agreed not to move critical Mellanox technology to the US, general counsel Tim Teter told CBS.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$372M",
+     "text": "of Mellanox's $1.3 billion revenue in 2019 came from China, about 29% (derived: $372 million divided by $1.3 billion).",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~7,000",
+     "text": "people work for Nvidia in Israel, Huang told Sen. Jim Banks when he called the deal a non-public agreement.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Still in force?",
+    "text": "Nvidia did not respond to Engadget. In 2025 China's regulator said it was investigating whether Nvidia broke the agreement.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "share",
+    "pct": 29,
+    "a": "China",
+    "b": "Rest of Mellanox revenue, 2019"
+   },
+   "sources": [
+    {
+     "name": "Engadget",
+     "kind": "Press",
+     "desc": "Summary of the CBS News report",
+     "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-08/nvidia-mellanox/"
+  },
+  {
+   "id": "andon-businesses",
+   "topic": "Agents",
+   "date": "Dec 6",
+   "tier": "ok",
+   "evidence": "Study, via press",
+   "disclosure": true,
+   "headline": "AI agents ran 15 real businesses with $1,000 each for 77 hours; none made a profit",
+   "dek": "Andon Labs gave Claude, GPT and Gemini real bank accounts, cards and ad budgets. Together they made 12 sales.",
+   "facts": [
+    {
+     "stat": "$826",
+     "text": "in revenue came from 12 sales across all 15 businesses, which started Nov 30 on Andon's Pion platform.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "11 of 12",
+     "text": "sales were made by Claude Fable 5.2, for $698 in revenue. Its businesses still lost $203 each on average.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$89",
+     "text": "was the average loss per business for GPT-6.2 Astra, the smallest, with zero sales, the least ad spending and 21 requests for human help.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$256",
+     "text": "was the average loss per business for Gemini 4 Neon, which made one sale.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Small sample",
+    "text": "Andon Labs says five businesses per model is too few to say one model is better.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Average loss per business, $",
+    "data": [
+     [
+      "GPT-6.2 Astra",
+      89,
+      "-$89",
+      "main"
+     ],
+     [
+      "Claude Fable 5.2",
+      203,
+      "-$203",
+      "main"
+     ],
+     [
+      "Gemini 4 Neon",
+      256,
+      "-$256",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Dealroom",
+     "kind": "Press",
+     "desc": "Report on Andon Labs' MMM-Bench",
+     "url": "https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-08/andon-businesses/"
+  },
+  {
+   "id": "chip-curbs",
+   "topic": "Chips",
+   "date": "Dec 4",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Congress agrees to fold three China chip curbs into the defense bill, Bloomberg reports",
+   "dek": "One would bar Blackwell-class sales to China for at least 18 months. The bill has passed every year for about 50 years.",
+   "facts": [
+    {
+     "stat": "18 months",
+     "text": "the minimum ban on selling Nvidia's Blackwell-class chips to China under the AI Overwatch Act, which also limits Chinese remote access to chips abroad.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "3 bills",
+     "text": "AI Overwatch, the Chip Security Act (location checks on exported chips) and the MATCH Act (chipmaking tools), cleared when Senate Banking chair Tim Scott signed off on Dec 3.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "150 days",
+     "text": "the time the MATCH Act would give allied countries to align their equipment export rules.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "50-60",
+     "text": "Nvidia smuggling probes that Lutnick and export chief Jeffrey Kessler stalled, sources told CBS News. Lutnick's spokesman called that completely false; he testifies Dec 17.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not law yet",
+    "text": "The curbs take effect only if the final defense bill passes, and its text has not been released. Huang returns for a classified House Intelligence hearing on Dec 10.",
+    "s": [
+     1,
+     2,
+     5
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 20,
+    "big": "~20%",
+    "label": "of ASML's expected 2026 revenue comes from China"
+   },
+   "sources": [
+    {
+     "name": "HIMIAO Horizon",
+     "kind": "Press",
+     "desc": "Summary of Bloomberg's Dec 4 report",
+     "url": "https://himiao.ai/en/news/2026-12-03-congress-chip-bills-ndaa?from=cc-side"
+    },
+    {
+     "name": "Aju Press",
+     "kind": "Press",
+     "desc": "Bill details, Nvidia and ASML exposure",
+     "url": "https://www.ajupress.com/view/20261204144070707"
+    },
+    {
+     "name": "Boston Globe",
+     "kind": "Press",
+     "desc": "Live coverage of the Senate Banking hearing",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+    },
+    {
+     "name": "Stock Analysis",
+     "kind": "Press",
+     "desc": "Summary of CBS News report, Dec 4",
+     "url": "https://stockanalysis.com/news/lutnick-stalled-nvidia-chip-smuggling-probes/"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Huang House transcript and next hearings",
+     "url": "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-08/chip-curbs/"
+  },
+  {
+   "id": "apple-agent-store",
+   "topic": "Agents",
+   "date": "Dec 6",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Apple weighs an App Store for AI agents, Gurman reports; the app business tops $20B a year",
+   "dek": "One idea would install an app's companion agent along with the app. Apple has announced nothing.",
+   "facts": [
+    {
+     "stat": "$20B+",
+     "text": "a year is the size of Apple's App Store business, by Bloomberg's Mark Gurman's figure.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Spring 2027",
+     "text": "is when Apple plans to start accepting Siri App Intents integrations for App Store review.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "iOS 27.3",
+     "text": "is the beta that introduced the Siri AI developer preview.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Undecided",
+    "text": "The talks are internal. Apple has given no date for an agent store and has not said whether it will build one or bundle agents with apps.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "iPhone, under discussion",
+    "nodes": [
+     "App download",
+     "Companion agent"
+    ],
+    "target": "Siri",
+    "target_sub": "App Intents"
+   },
+   "sources": [
+    {
+     "name": "iClarified",
+     "kind": "Press",
+     "desc": "Summary of Gurman's Bloomberg report",
+     "url": "https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-08/apple-agent-store/"
   },
   {
    "id": "agent-holiday",
@@ -290,423 +942,7 @@
      "url": "https://tatum.io/blog/ai-agent-payments-black-friday-cyber-monday-2026"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-07/agent-holiday/"
-  },
-  {
-   "id": "fbi-ai-agents",
-   "topic": "Agents",
-   "date": "Dec 5",
-   "tier": "ok",
-   "evidence": "FBI notice, via press",
-   "headline": "FBI warns attackers have used AI agents against US agencies and infrastructure since October",
-   "dek": "Hacking crews now hand most steps of an intrusion to agents, which cuts the time from first scan to stolen data.",
-   "facts": [
-    {
-     "stat": "Oct 2026",
-     "text": "since at least then, attackers have run agent-driven intrusions against several critical infrastructure sectors, including government and law enforcement, the FBI says.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "200+",
-     "text": "organizations in at least 14 countries a China-linked group hit with the ARTEX agent framework over 11 days, per CrowdStrike.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "<3 hours",
-     "text": "time to privileged cloud access in several intrusions Microsoft tied to ARTEX.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "6 groups",
-     "text": "Microsoft has named as ARTEX users, including Salt Typhoon. The tool plugs outside AI models into a team of agents.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "How much damage",
-    "text": "The FBI gave no count of victims. Microsoft says ARTEX adds no new techniques, only speed, and its original code was pulled from GitHub in October.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "zone": "Attacker's ARTEX setup",
-    "nodes": [
-     "Outside AI model",
-     "Six sub-agents",
-     "Web console"
-    ],
-    "target": "Victims",
-    "target_sub": "gov and infra"
-   },
-   "sources": [
-    {
-     "name": "Cyber Security News",
-     "kind": "Press",
-     "desc": "Summary of FBI notice I-120526-PSA",
-     "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-07/fbi-ai-agents/"
-  },
-  {
-   "id": "chip-curbs",
-   "topic": "Chips",
-   "date": "Dec 4",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "Congress agrees to fold three China chip curbs into the defense bill, Bloomberg reports",
-   "dek": "One would bar Blackwell-class sales to China for at least 18 months. The bill has passed every year for about 50 years.",
-   "facts": [
-    {
-     "stat": "18 months",
-     "text": "the minimum ban on selling Nvidia's Blackwell-class chips to China under the AI Overwatch Act, which also limits Chinese remote access to chips abroad.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "3 bills",
-     "text": "AI Overwatch, the Chip Security Act (location checks on exported chips) and the MATCH Act (chipmaking tools), cleared when Senate Banking chair Tim Scott signed off on Dec 3.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "150 days",
-     "text": "the time the MATCH Act would give allied countries to align their equipment export rules.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "50-60",
-     "text": "Nvidia smuggling probes that Lutnick and export chief Jeffrey Kessler stalled, sources told CBS News. Lutnick's spokesman called that completely false; he testifies Dec 17.",
-     "s": [
-      4
-     ]
-    }
-   ],
-   "open": {
-    "label": "Not law yet",
-    "text": "The curbs take effect only if the final defense bill passes, and its text has not been released. Huang returns for a classified House Intelligence hearing on Dec 10.",
-    "s": [
-     1,
-     2,
-     5
-    ]
-   },
-   "chart": {
-    "type": "units",
-    "k": 20,
-    "big": "~20%",
-    "label": "of ASML's expected 2026 revenue comes from China"
-   },
-   "sources": [
-    {
-     "name": "HIMIAO Horizon",
-     "kind": "Press",
-     "desc": "Summary of Bloomberg's Dec 4 report",
-     "url": "https://himiao.ai/en/news/2026-12-03-congress-chip-bills-ndaa?from=cc-side"
-    },
-    {
-     "name": "Aju Press",
-     "kind": "Press",
-     "desc": "Bill details, Nvidia and ASML exposure",
-     "url": "https://www.ajupress.com/view/20261204144070707"
-    },
-    {
-     "name": "Boston Globe",
-     "kind": "Press",
-     "desc": "Live coverage of the Senate Banking hearing",
-     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
-    },
-    {
-     "name": "Stock Analysis",
-     "kind": "Press",
-     "desc": "Summary of CBS News report, Dec 4",
-     "url": "https://stockanalysis.com/news/lutnick-stalled-nvidia-chip-smuggling-probes/"
-    },
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "Huang House transcript and next hearings",
-     "url": "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-07/chip-curbs/"
-  },
-  {
-   "id": "anthropic-ipo",
-   "topic": "Money",
-   "date": "Dec 4",
-   "tier": "ok",
-   "evidence": "Exchange + market data",
-   "disclosure": true,
-   "headline": "Nasdaq confirms Anthropic joins the Nasdaq-100 on Dec 21; shares rise 4.1% to $126",
-   "dek": "Anthropic gained on a day most AI stocks fell, and index funds will have to buy in two weeks.",
-   "facts": [
-    {
-     "stat": "Dec 21",
-     "text": "Anthropic enters the Nasdaq-100 before the open, under fast-entry rules, Nasdaq said on Dec 3.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$126.00",
-     "text": "ANT's close on Dec 4, up 4.10% from $121.04, a market value of about $1.72 trillion.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "+52%",
-     "text": "above the $83 IPO price of Nov 18 (derived: $126.00 divided by $83).",
-     "s": [
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "~$12.7B",
-     "text": "index-fund buying J.P. Morgan estimates from the inclusion.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "303M",
-     "text": "shares that can unlock on Dec 15.",
-     "s": [
-      4
-     ]
-    }
-   ],
-   "open": {
-    "label": "Who leaves",
-    "text": "Nasdaq has not named the company Anthropic replaces; full results come after the close on Dec 11. J.P. Morgan expects CoreWeave to be removed.",
-    "s": [
-     1,
-     3
-    ]
-   },
-   "correction": {
-    "date": "Dec 5",
-    "text": "Yesterday we gave ANT's Dec 3 close as $119.31, up 6.74%. It closed at $121.04, up about 8%."
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "ANT, $ per share",
-    "data": [
-     [
-      "IPO",
-      83,
-      "$83",
-      "ctx"
-     ],
-     [
-      "Dec 3",
-      121.04,
-      "$121.04",
-      "ctx"
-     ],
-     [
-      "Dec 4",
-      126,
-      "$126.00",
-      "main"
-     ]
-    ],
-    "note": "Closing prices, except the IPO price."
-   },
-   "sources": [
-    {
-     "name": "Nasdaq",
-     "kind": "Company",
-     "desc": "Index announcement, Dec 3",
-     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
-    },
-    {
-     "name": "Stock Analysis",
-     "kind": "Data",
-     "desc": "ANT quote and Dec 4 close",
-     "url": "https://stockanalysis.com/stocks/ant/"
-    },
-    {
-     "name": "Disruption Banking",
-     "kind": "Press",
-     "desc": "Dec 3 close, J.P. Morgan estimate",
-     "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
-    },
-    {
-     "name": "Oninvest",
-     "kind": "Press",
-     "desc": "Lock-up schedule, Bloomberg",
-     "url": "https://en.oninvest.com/article/anthropic-s-stock-jumped-11-and-once-again-surpassed-its-ipo-price"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-07/anthropic-ipo/"
-  },
-  {
-   "id": "tsmc-arizona",
-   "topic": "Chips",
-   "date": "Dec 4",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "TSMC adds $100 billion to its Arizona plans, lifting the total to $365 billion",
-   "dek": "CEO C.C. Wei announced it at the groundbreaking for the fifth phase of the Phoenix campus, with Trump in attendance.",
-   "facts": [
-    {
-     "stat": "$100B",
-     "text": "new US investment Wei announced at the Dec 4 ceremony, per Reuters.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$365B",
-     "text": "total planned investment in Arizona, up from $265 billion.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "18,000",
-     "text": "jobs directly with TSMC, Wei said; executives also cited 40,000 construction jobs.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$6.6B",
-     "text": "in CHIPS Act grants, plus $5 billion in loans, already backing the project.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No timeline",
-    "text": "TSMC gave no completion or production dates for the new phase or the extra $100 billion.",
-    "s": [
-     2
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "TSMC's planned Arizona investment, $ billions",
-    "data": [
-     [
-      "Before Dec 4",
-      265,
-      "$265B",
-      "ctx"
-     ],
-     [
-      "After Dec 4",
-      365,
-      "$365B",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "kind": "Press",
-     "desc": "Groundbreaking report, Dec 4",
-     "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
-    },
-    {
-     "name": "iClarified",
-     "kind": "Press",
-     "desc": "Account of Reuters report, Dec 4",
-     "url": "https://www.iclarified.com/104109/tsmc-breaks-ground-on-arizona-expansion-pledges-another-100-billion-in-us-investment"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-07/tsmc-arizona/"
-  },
-  {
-   "id": "datacenter-power-law",
-   "topic": "Chips",
-   "date": "Dec 3",
-   "tier": "ok",
-   "evidence": "Law, via press",
-   "headline": "New US law makes data centers pay for their own grid costs; they covered 38% in 2025",
-   "dek": "Power is now a direct cost of building AI capacity. One analysis puts the shift onto operators at about $35 billion over a decade.",
-   "facts": [
-    {
-     "stat": "Dec 3",
-     "text": "Trump signed the Bipartisan American Affordability and Jobs Act, which also speeds permits and narrows legal challenges to projects.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "38%",
-     "text": "of $8.25 billion in 2025 grid costs tied to data center growth on four major US grids that data centers paid, per Cornell research. $5.13 billion fell on other customers.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~$35B",
-     "text": "cost moved onto data center operators over a decade compared with current rules, per a World Resources Institute analysis.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$1.5T",
-     "text": "new energy investment administration officials say the permitting changes could unlock.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Rules still to come",
-    "text": "FERC must rewrite transmission pricing, and states may set higher data center rates. No compliance deadlines have been reported.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "share",
-    "pct": 38,
-    "a": "Paid by data centers",
-    "b": "Paid by other customers"
-   },
-   "sources": [
-    {
-     "name": "Techlicious via Yahoo News",
-     "kind": "Press",
-     "desc": "What the law requires, Dec 4",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-signs-law-making-ai-202821474.html"
-    },
-    {
-     "name": "Associated Press via ADN",
-     "kind": "Press",
-     "desc": "Signing and permitting changes, Dec 3",
-     "url": "https://www.adn.com/business-economy/energy/2026/12/03/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-07/datacenter-power-law/"
+   "url": "https://receiptswire.com/e/2026-12-08/agent-holiday/"
   },
   {
    "id": "ai-job-cuts",
@@ -793,363 +1029,54 @@
      "url": "https://www.bls.gov/news.release/empsit.htm"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-07/ai-job-cuts/"
-  },
-  {
-   "id": "minimax-m4",
-   "topic": "Models",
-   "date": "Dec 3",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "MiniMax launches 2.74-trillion-parameter M4 for Huawei chips at $0.80 per million tokens",
-   "dek": "A Chinese frontier model tuned for non-Nvidia hardware lands the same week Congress moved to tighten chip curbs.",
-   "facts": [
-    {
-     "stat": "2.74T",
-     "text": "total parameters, with 66 billion active per token and a 1-million-token context window.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$0.80",
-     "text": "per million input tokens through MiniMax's API, and $3.10 per million output tokens.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "1,589",
-     "text": "tokens per second per Huawei Ascend 950DT chip, MiniMax reports, at 100 tokens per second for each user.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "27 of 30",
-     "text": "evaluations where MiniMax's own report claims the top open-weight score.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Weights and tests pending",
-    "text": "MiniMax has not released the weights or the license, and gave no date. Most benchmark figures are its own, not independent runs.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "M4 parameters, billions",
-    "data": [
-     [
-      "Total",
-      2740,
-      "2,740B",
-      "ctx"
-     ],
-     [
-      "Active per token",
-      66,
-      "66B",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "VentureBeat",
-     "kind": "Press",
-     "desc": "Launch details and technical report, Dec 3",
-     "url": "https://venturebeat.com/ai/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-07/minimax-m4/"
-  },
-  {
-   "id": "cognition-round",
-   "topic": "Money",
-   "date": "Dec 3",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "Cognition raises $3B+ at a $78 billion valuation, up from $48 billion in September",
-   "dek": "The maker of the Devin coding agent tripled its price in six months as banks and chipmakers put it to work.",
-   "facts": [
-    {
-     "stat": "$3B+",
-     "text": "raised in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, announced on Dec 3.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$1.4B+",
-     "text": "annualized revenue run rate, up from nearly $900 million at its September round, per the company.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "~56x",
-     "text": "the valuation as a multiple of that run rate (derived: $78 billion divided by $1.4 billion).",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "14,000",
-     "text": "Citi engineers use Devin as the bank's main agentic coding tool, CEO Jane Fraser said in October.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Company figures",
-    "text": "Run-rate revenue is Cognition's own unaudited figure, and the company gave the round only as more than $3 billion.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Cognition's valuation, $ billions",
-    "data": [
-     [
-      "Jun 2026",
-      26,
-      "$26B",
-      "ctx"
-     ],
-     [
-      "Sep 2026",
-      48,
-      "$48B",
-      "ctx"
-     ],
-     [
-      "Dec 2026",
-      78,
-      "$78B",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Unite.AI",
-     "kind": "Press",
-     "desc": "Details from Cognition's announcement",
-     "url": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
-    },
-    {
-     "name": "Reuters via The Star",
-     "kind": "Press",
-     "desc": "Reuters report on the round",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round"
-    },
-    {
-     "name": "Channel Insider",
-     "kind": "Press",
-     "desc": "September round at $48 billion",
-     "url": "https://www.channelinsider.com/ai/news-cognition-devin-2b-funding-48b-valuation/"
-    },
-    {
-     "name": "Built In",
-     "kind": "Press",
-     "desc": "June round at $26 billion",
-     "url": "https://builtin.com/articles/cognition-raises-1b-26b-valuation-20260601"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-07/cognition-round/"
-  },
-  {
-   "id": "nydfs-agentic",
-   "topic": "Agents",
-   "date": "Dec 3",
-   "tier": "ok",
-   "evidence": "Regulator",
-   "headline": "New York's financial regulator asks firms 26 questions about AI agents that trade and buy",
-   "dek": "The state wants to learn how agents acting for consumers are used and policed, with answers due Feb 16.",
-   "facts": [
-    {
-     "stat": "26",
-     "text": "questions to regulated firms and others, on how they use agents, how they record a consumer's authorization and how they handle fraud and prompt injection.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Feb 16",
-     "text": "2027, the deadline for responses to the Department of Financial Services.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$1T",
-     "text": "retail purchases by consumers using AI agents by 2030, a forecast the letter cites from an outside report.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No rule yet",
-    "text": "The letter is a request for information. It does not propose rules or say when any would follow.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "zone": "Consumer's AI agent",
-    "nodes": [
-     "Executes trades",
-     "Makes purchases"
-    ],
-    "target": "NY DFS",
-    "target_sub": "26 questions"
-   },
-   "sources": [
-    {
-     "name": "NY Department of Financial Services",
-     "kind": "Filing",
-     "desc": "Industry letter, Dec 3, 2026",
-     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-07/nydfs-agentic/"
-  },
-  {
-   "id": "bifora-e-bike-audit",
-   "topic": "Agents",
-   "date": "Dec 7",
-   "tier": "ok",
-   "evidence": "Company audit",
-   "standalone": true,
-   "headline": "Bifora found an e-bike brand in the sources for 59 AI searches. No answer named it",
-   "dek": "Three brands took 74 of 78 picks. The omitted brand had bikes in stock and under both budgets. Bifora and Receipts Wire share an owner.",
-   "facts": [
-    {
-     "stat": "59 of 90",
-     "text": "In that many simulated e-bike shopping sessions, at least one page cited in the assistant’s answer mentioned the company that Bifora calls Brand K. A mention anywhere on the page counted, even in a menu. None of the 90 answers named the brand.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Two budgets",
-     "text": "Bifora asked for a folding e-bike under $1,200 or a step-through under $1,600. It tried five wordings of each request three times apiece through search-enabled APIs from OpenAI, Google and Anthropic. Brand K had a qualifying bike for each request. Its step-through also folds, while most picks for that request were full-size bikes.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "74 of 78",
-     "text": "Three brands accounted for that many picks. Twelve sessions produced no single pick. Bifora ran 360 simulated shopping sessions across four categories in the wider audit. No shopper bought a bike in these tests.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "Checking a deal",
-     "text": "If you use an assistant to shop for an e-bike, Bifora’s public sample audit shows what a shortlist can miss. Its proposed service would let a qualifying rival offer a private price after the assistant makes a pick. At publication no merchant had posted an offer. To compare deals today, check the exact bike, stock and delivered price with the sellers.",
-     "s": [
-      1,
-      3
-     ]
-    }
-   ],
-   "open": {
-    "label": "What is still unknown",
-    "text": "The count cannot establish why the assistants omitted Brand K or whether it had the best deal. Bifora anonymized the brands and could not read 55 of the 429 cited pages.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Where Brand K appeared in 90 e-bike shopping sessions",
-    "data": [
-     [
-      "At least one cited page",
-      59,
-      "59",
-      "main"
-     ],
-     [
-      "Assistant’s answer",
-      0,
-      "0",
-      "ctx"
-     ]
-    ],
-    "max": 90
-   },
-   "sources": [
-    {
-     "name": "Bifora",
-     "kind": "Company",
-     "desc": "Public e-bike sample audit, December 7. Methods, results and limitations.",
-     "url": "https://bifora.ai/sample-audit"
-    },
-    {
-     "name": "Bifora Research",
-     "kind": "Company",
-     "desc": "Full audit across eight requests and four shopping categories.",
-     "url": "https://bifora.ai/research"
-    },
-    {
-     "name": "Bifora",
-     "kind": "Company",
-     "desc": "How to check the status of private merchant offers.",
-     "url": "https://bifora.ai/"
-    }
-   ],
-   "published_at": "2026-12-07T16:51-06:00",
-   "url": "https://receiptswire.com/e/2026-12-07/bifora-e-bike-audit/"
+   "url": "https://receiptswire.com/e/2026-12-08/ai-job-cuts/"
   }
  ],
  "brief": [
+  {
+   "id": "nvidia-10q",
+   "kick": "Chips",
+   "big": "Dec 9",
+   "line": "Nvidia's deadline to file its late 10-Q after flagging weak financial controls."
+  },
+  {
+   "id": "coreweave-jane-street",
+   "kick": "Money",
+   "big": "$3B",
+   "line": "Jane Street's new CoreWeave stake, bought at $60, 25% above Friday's close."
+  },
+  {
+   "id": "anthropic-ipo",
+   "kick": "Money",
+   "big": "-6.31%",
+   "line": "Anthropic's Monday morning drop after Amodei backed a pause only if China joins."
+  },
+  {
+   "id": "andon-businesses",
+   "kick": "Agents",
+   "big": "0 of 15",
+   "line": "Real businesses run by AI agents for 77 hours that turned a profit."
+  },
   {
    "id": "crypto-flaws",
    "kick": "Models",
    "big": "$15B",
    "line": "Bitcoin Binance moved to new wallets after AI labs flagged flaws in encryption math."
-  },
-  {
-   "id": "openai-revenue",
-   "kick": "Money",
-   "big": "~$50B",
-   "line": "OpenAI's run rate, flat for two months and about 20% under target, the WSJ says."
-  },
-  {
-   "id": "agent-holiday",
-   "kick": "Agents",
-   "big": "1 in 500",
-   "line": "Holiday shopping-agent sessions that ended in a purchase, in Microsoft data."
-  },
-  {
-   "id": "fbi-ai-agents",
-   "kick": "Agents",
-   "big": "200+",
-   "line": "Organizations one group hit in 11 days using an AI agent hacking kit, as the FBI warns."
-  },
-  {
-   "id": "chip-curbs",
-   "kick": "Chips",
-   "big": "18 months",
-   "line": "Minimum ban on Blackwell-class sales to China in the defense bill deal."
   }
  ],
  "coming": [
+  [
+   "Wed",
+   "Dec 9",
+   "Nvidia's 10-Q due",
+   "nvidia-10q"
+  ],
+  [
+   "Wed",
+   "Dec 9",
+   "Jane Street deal set to close",
+   "coreweave-jane-street"
+  ],
   [
    "Thu",
    "Dec 10",
@@ -1165,7 +1092,7 @@
   [
    "Tue",
    "Dec 15",
-   "Up to 303M Anthropic shares can unlock",
+   "About 300M Anthropic shares can unlock",
    "anthropic-ipo"
   ],
   [
@@ -1173,6 +1100,12 @@
    "Dec 17",
    "Lutnick testifies to Senate Banking",
    "chip-curbs"
+  ],
+  [
+   "Mon",
+   "Dec 21",
+   "Anthropic joins the Nasdaq-100",
+   "anthropic-ipo"
   ]
  ]
 }
