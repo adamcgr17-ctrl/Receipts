@@ -1,28 +1,20 @@
 {
- "date": "2026-12-08",
- "published_at": "2026-12-08T05:57-06:00",
- "url": "https://receiptswire.com/e/2026-12-08/",
+ "date": "2026-12-09",
+ "published_at": "2026-12-09T05:52-06:00",
+ "url": "https://receiptswire.com/e/2026-12-09/",
  "stories": [
   {
    "id": "nvidia-10q",
    "topic": "Chips",
-   "date": "Dec 7",
+   "date": "Dec 8",
    "tier": "ok",
    "evidence": "SEC filing, via press",
-   "headline": "Nvidia misses its quarterly filing deadline and flags weak controls; it has until Dec 9",
-   "dek": "Its first late quarterly report since 2006 follows a board probe of CEO Jensen Huang. Shares fell 7.8% on Friday.",
+   "headline": "Nvidia's late 10-Q is due today; its shares closed at $130.87 Monday, down 5.7% since Friday",
+   "dek": "The filing follows a board probe of CEO Jensen Huang and weak controls. Semafor reports some directors want more time.",
    "facts": [
     {
      "stat": "Dec 9",
-     "text": "is the last day Nvidia can file its fiscal third-quarter 10-Q under the five-day extension in its Dec 4 late-filing notice. It says it expects to file by then.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "Nov 8",
-     "text": "is when the board opened an independent investigation of Huang, covering his relationship with a former executive of customer Megaspeed International and possible export-control breaches.",
+     "text": "is the last day of the five-day extension in Nvidia's Dec 4 late-filing notice for its fiscal third-quarter 10-Q. It said it expected to file by then.",
      "s": [
       1,
       2
@@ -37,17 +29,23 @@
      ]
     },
     {
-     "stat": "-7.8%",
-     "text": "was the stock's fall on Dec 4, to $138.81, before the notice came out. It slipped another 2.7% after hours.",
+     "stat": "$130.87",
+     "text": "was the Dec 7 close, 5.7% below the $138.81 close on Dec 4 (derived) and 10% below Nov 19.",
      "s": [
-      2,
-      3
+      5
+     ]
+    },
+    {
+     "stat": "$150B",
+     "text": "is the recently expanded buyback authorization; staying current with SEC filings matters for repurchases, Yahoo Finance notes.",
+     "s": [
+      4
      ]
     }
    ],
    "open": {
-    "label": "Probe not finished",
-    "text": "Filing the 10-Q will not close the investigation or the control weaknesses already disclosed. Nvidia has not said when the probe will end.",
+    "label": "Second delay possible",
+    "text": "Semafor reported that some directors would rather take more time, so the filing could slip again. Nvidia has not said when the Huang probe will end.",
     "s": [
      4
     ]
@@ -66,6 +64,12 @@
       "Dec 4 close",
       138.81,
       "$138.81",
+      "ctx"
+     ],
+     [
+      "Dec 7 close",
+      130.87,
+      "$130.87",
       "main"
      ]
     ],
@@ -91,239 +95,50 @@
      "url": "https://news.bloombergtax.com/financial-accounting/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety-1"
     },
     {
-     "name": "The Motley Fool",
+     "name": "Yahoo Finance",
      "kind": "Press",
-     "desc": "Explainer on the late 10-Q",
-     "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"
+     "desc": "Filing risks and second-delay report, Dec 8",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "ANT and peer prices to Dec 8",
+     "url": "https://247wallst.com/investing/2026/12/08/anthropic-has-jumped-20-since-its-first-close-in-november-giving-it-a-market-value-near-905-billion-can-ant-stock-reach-150-by-2027/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-08/nvidia-10q/"
-  },
-  {
-   "id": "coreweave-jane-street",
-   "topic": "Money",
-   "date": "Dec 7",
-   "tier": "ok",
-   "evidence": "SEC filing, via press",
-   "headline": "Jane Street buys $3B more of CoreWeave at $60 a unit, 25% above Friday's close",
-   "dek": "The AI cloud gets cash for its $132.5 billion backlog, but new warrants could add up to 17.6% to its share count.",
-   "facts": [
-    {
-     "stat": "$60",
-     "text": "per unit of one share or pre-funded warrant plus one extra warrant, 50 million units in all, about $2.96 billion after fees. The deal is set to close Dec 9.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$95",
-     "text": "is the exercise price of the 50 million warrants, good until Dec 19, 2031. Exercising all of them would bring in $4.75 billion more.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "17.6%",
-     "text": "would be added to about 567.5 million shares outstanding if every warrant is exercised, against 8.8% from the units alone.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$109",
-     "text": "a share is what Jane Street paid for $1 billion of stock in April, when it also committed about $6 billion to use CoreWeave's cloud.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Unnamed customer",
-    "text": "The prospectus says CoreWeave is arranging a loan of up to about $4.3 billion to buy equipment for one large customer it does not name.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "CoreWeave, $ per share",
-    "data": [
-     [
-      "Jane Street, April",
-      109,
-      "$109",
-      "ctx"
-     ],
-     [
-      "New warrant price",
-      95,
-      "$95",
-      "ctx"
-     ],
-     [
-      "Jane Street, December",
-      60,
-      "$60",
-      "main"
-     ],
-     [
-      "Dec 4 close",
-      47.94,
-      "$47.94",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Stock Analysis",
-     "kind": "Press",
-     "desc": "Summary of the prospectus and shelf filing",
-     "url": "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/"
-    },
-    {
-     "name": "Dealroom",
-     "kind": "Press",
-     "desc": "Deal report with backlog figures",
-     "url": "https://dealroom.co/news/179569-jane-street-doubles-down-on-coreweave-with-3b-equity-deal/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-08/coreweave-jane-street/"
-  },
-  {
-   "id": "anthropic-ipo",
-   "topic": "Money",
-   "date": "Dec 7",
-   "tier": "ok",
-   "evidence": "Company + market data",
-   "disclosure": true,
-   "headline": "Anthropic shares fall over 6% after Amodei backs an AI pause only if China joins",
-   "dek": "The stock gave back part of its rally ahead of a Dec 15 share unlock and its Dec 21 entry into the Nasdaq-100.",
-   "facts": [
-    {
-     "stat": "-6.31%",
-     "text": "was ANT's fall to $118.05 by 9:45 a.m. ET on Dec 7, from a $126.00 close on Dec 4. It traded near $115.42 later in the morning.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "Very low",
-     "text": "is how Amodei rated the chances of a truly global, verifiable pause that includes China, in a Dec 6 post on X. He opposes a pause by US labs alone.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "6 weeks",
-     "text": "is how long Anthropic delayed pretraining its next major model, from November to January, while moving more than 100 technical staff to security and alignment work.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "~300M",
-     "text": "insider shares can be sold from Dec 15, the first major unlock. Anthropic joins the Nasdaq-100 before the open on Dec 21.",
-     "s": [
-      4,
-      5
-     ]
-    }
-   ],
-   "open": {
-    "label": "Who leaves the index",
-    "text": "Nasdaq names the company Anthropic replaces after the close on Dec 11. J.P. Morgan expects CoreWeave to be removed.",
-    "s": [
-     5,
-     6
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "ANT, $ per share",
-    "data": [
-     [
-      "IPO",
-      83,
-      "$83",
-      "ctx"
-     ],
-     [
-      "Dec 4 close",
-      126,
-      "$126.00",
-      "ctx"
-     ],
-     [
-      "Dec 7 midday",
-      115.42,
-      "$115.42",
-      "main"
-     ]
-    ],
-    "note": "The Dec 7 figure is a midday trade, not a close."
-   },
-   "sources": [
-    {
-     "name": "GuruFocus via Yahoo Finance",
-     "kind": "Press",
-     "desc": "Monday's share move and context",
-     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-stocks-fall-6-31-173828200.html"
-    },
-    {
-     "name": "GuruFocus",
-     "kind": "Data",
-     "desc": "Midday price and options data",
-     "url": "https://www.gurufocus.com/news/9242763/anthropic-ant-shares-slip-1058-as-options-traders-tilt-defensive"
-    },
-    {
-     "name": "Fox Business",
-     "kind": "Press",
-     "desc": "Amodei's post and essay",
-     "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition"
-    },
-    {
-     "name": "The Motley Fool via Yahoo",
-     "kind": "Press",
-     "desc": "Why the stock fell, unlock date",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html"
-    },
-    {
-     "name": "Nasdaq",
-     "kind": "Company",
-     "desc": "Index announcement, Dec 3",
-     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
-    },
-    {
-     "name": "Disruption Banking",
-     "kind": "Press",
-     "desc": "Dec 3 close, J.P. Morgan estimate",
-     "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
-    }
-   ],
-   "correction": {
-    "date": "Dec 5",
-    "text": "Yesterday we gave ANT's Dec 3 close as $119.31, up 6.74%. It closed at $121.04, up about 8%."
-   },
-   "url": "https://receiptswire.com/e/2026-12-08/anthropic-ipo/"
+   "url": "https://receiptswire.com/e/2026-12-09/nvidia-10q/"
   },
   {
    "id": "crypto-flaws",
    "topic": "Models",
    "date": "Dec 6",
-   "tier": "ok",
-   "evidence": "Company + press",
+   "tier": "warn",
+   "evidence": "Press report + company",
    "disclosure": true,
-   "headline": "Binance moves about $15 billion in bitcoin after AI labs flag flaws in encryption math",
-   "dek": "OpenAI and Anthropic pulled their post-quantum deadline to early 2027. Bitcoin lost about a quarter of its value in a week.",
+   "headline": "NSA weighs curbs on AI code-breaking research after three labs paused it, Reuters says",
+   "dek": "The labs flagged weaker encryption math a week ago. Bitcoin fell more than 20% and Binance moved about $15 billion in coins.",
    "facts": [
     {
-     "stat": "H1 2027",
-     "text": "when both labs now aim to finish moving their own systems to post-quantum cryptography, with critical systems earlier.",
+     "stat": "3 options",
+     "text": "the NSA is weighing, per two Reuters sources: security clearances for lab researchers, limits on models finding encryption flaws, and a first look at new discoveries.",
      "s": [
-      1
+      4
+     ]
+    },
+    {
+     "stat": "Oct, Nov",
+     "text": "Anthropic paused AI-enabled cryptography research in October and Google and OpenAI in November, after an NSA request, Reuters reports.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "stat": "H1 2027",
+     "text": "when OpenAI and Anthropic now aim to finish moving their own systems to post-quantum cryptography. They say slowing legitimate research will not stop rivals.",
+     "s": [
+      1,
+      4
      ]
     },
     {
@@ -332,28 +147,14 @@
      "s": [
       2
      ]
-    },
-    {
-     "stat": "~25%",
-     "text": "bitcoin's fall over the week, to a low near $41,400 before a rebound to $44,600 on Dec 5.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "$60,000",
-     "text": "Standard Chartered's new year-end bitcoin target, cut from $100,000.",
-     "s": [
-      3
-     ]
     }
    ],
    "open": {
-    "label": "Which systems",
-    "text": "The labs have not named the affected schemes or published methods, and say the flaws are not an immediate public threat. OpenAI researchers denied a claim by Martin Shkreli that it had briefed intelligence agencies on a deeper break.",
+    "label": "No NSA comment",
+    "text": "The NSA has not commented publicly, and it is unclear how clearances could apply to theoretical research by global teams. The labs have not named the affected schemes.",
     "s": [
      1,
-     3
+     4
     ]
    },
    "chart": {
@@ -393,9 +194,126 @@
      "kind": "Press",
      "desc": "Bitcoin prices and lab statements, Dec 5-6",
      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+    },
+    {
+     "name": "SiliconANGLE",
+     "kind": "Press",
+     "desc": "Account of Reuters' Dec 6 NSA report",
+     "url": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-08/crypto-flaws/"
+   "url": "https://receiptswire.com/e/2026-12-09/crypto-flaws/"
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 8",
+   "tier": "ok",
+   "evidence": "Company + market data",
+   "disclosure": true,
+   "headline": "Anthropic closed down 8.19% Monday at $115.68, after Amodei backed a pause only if China joins",
+   "dek": "The stock steadied Tuesday, a week before about 300 million insider shares can be sold and two weeks before it joins the Nasdaq-100.",
+   "facts": [
+    {
+     "stat": "-8.19%",
+     "text": "was ANT's fall on Dec 7, to a $115.68 close. It traded at $117.05 at midday on Dec 8, up 1%.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "~$905B",
+     "text": "was Anthropic's market value at midday on Dec 8, when the share price stood about 20% above its first close of $97.17 on Nov 19.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "Very low",
+     "text": "is how Amodei rated the chances of a truly global, verifiable pause that includes China, in a Dec 6 post on X. He opposes a pause by US labs alone.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "~300M",
+     "text": "insider shares can be sold from Dec 15, the first major unlock. Anthropic joins the Nasdaq-100 before the open on Dec 21.",
+     "s": [
+      4,
+      5
+     ]
+    }
+   ],
+   "open": {
+    "label": "Index pushback",
+    "text": "Reuters reported on Dec 8 that five US state leaders want Anthropic's entry into a major index delayed, citing volatility. Nasdaq names who leaves the Nasdaq-100 after the close on Dec 11.",
+    "s": [
+     2,
+     5
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Nov 19 close",
+      97.17,
+      "$97.17",
+      "ctx"
+     ],
+     [
+      "Dec 7 close",
+      115.68,
+      "$115.68",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "TickerSpark",
+     "kind": "Data",
+     "desc": "Dec 7 close",
+     "url": "https://tickerspark.ai/market/anthropic-pbc-ant-drops-8-2-on-nasdaq-100-news-1796738784158"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "ANT and peer prices to Dec 8",
+     "url": "https://247wallst.com/investing/2026/12/08/anthropic-has-jumped-20-since-its-first-close-in-november-giving-it-a-market-value-near-905-billion-can-ant-stock-reach-150-by-2027/"
+    },
+    {
+     "name": "Fox Business",
+     "kind": "Press",
+     "desc": "Amodei's post and essay",
+     "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition"
+    },
+    {
+     "name": "The Motley Fool via Yahoo",
+     "kind": "Press",
+     "desc": "Why the stock fell, unlock date",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html"
+    },
+    {
+     "name": "Nasdaq",
+     "kind": "Company",
+     "desc": "Index announcement, Dec 3",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
+    }
+   ],
+   "correction": {
+    "date": "Dec 5",
+    "text": "Yesterday we gave ANT's Dec 3 close as $119.31, up 6.74%. It closed at $121.04, up about 8%."
+   },
+   "url": "https://receiptswire.com/e/2026-12-09/anthropic-ipo/"
   },
   {
    "id": "openai-revenue",
@@ -498,206 +416,165 @@
      "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-08/openai-revenue/"
+   "url": "https://receiptswire.com/e/2026-12-09/openai-revenue/"
   },
   {
-   "id": "tesla-spacex",
+   "id": "coreweave-jane-street",
    "topic": "Money",
    "date": "Dec 7",
    "tier": "ok",
-   "evidence": "Filing, via press",
-   "headline": "Tesla ends merger talks with SpaceX, owner of xAI; shares set to open about 9% lower",
-   "dek": "A deal would have put Musk's AI, rocket and car businesses in one company worth trillions.",
+   "evidence": "SEC filing, via press",
+   "headline": "Jane Street's $3B CoreWeave deal closes today at $60 a unit; the stock closed at $45.23",
+   "dek": "The deal closes today. CoreWeave gets cash for a $132.5 billion backlog; warrants could add up to 17.6% to its share count.",
    "facts": [
     {
-     "stat": "Dec 7",
-     "text": "Tesla said in a regulatory filing that the two companies' special committees could not agree on terms, including valuation. It is dissolving its committee, formed in October.",
+     "stat": "$60",
+     "text": "per unit of one share or pre-funded warrant plus one extra warrant, 50 million units in all, about $2.96 billion after fees. The deal is set to close Dec 9.",
      "s": [
       1
      ]
     },
     {
-     "stat": "~9%",
-     "text": "was the drop Tesla shares were expected to open with on Monday. SpaceX shares were up slightly before the bell.",
+     "stat": "$95",
+     "text": "is the exercise price of the 50 million warrants, good until Dec 19, 2031. Exercising all of them would bring in $4.75 billion more.",
      "s": [
       1
      ]
     },
     {
-     "stat": "Feb 2026",
-     "text": "is when xAI merged into SpaceX, which went public in June.",
+     "stat": "17.6%",
+     "text": "would be added to about 567.5 million shares outstanding if every warrant is exercised, against 8.8% from the units alone.",
      "s": [
       1
+     ]
+    },
+    {
+     "stat": "$45.23",
+     "text": "was CoreWeave's Dec 7 close, below the $47.94 on Dec 4 and about 25% under Jane Street's $60 price (derived).",
+     "s": [
+      3
      ]
     }
    ],
    "open": {
-    "label": "No figures",
-    "text": "Neither company gave the valuations discussed. The Wall Street Journal reported a merger would have forced Tesla to sell its China operations.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "zone": "Musk companies",
-    "nodes": [
-     "SpaceX (with xAI)",
-     "Tesla"
-    ],
-    "target": "Merger",
-    "target_sub": "called off"
-   },
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "kind": "Press",
-     "desc": "Report on Tesla's filing",
-     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-08/tesla-spacex/"
-  },
-  {
-   "id": "nvidia-mellanox",
-   "topic": "Chips",
-   "date": "Dec 7",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "China set 7 conditions on Nvidia's Mellanox deal and kept 2 secret, CBS News reports",
-   "dek": "Huang told senators it was a non-public agreement, not a secret one, as Congress weighs new China chip curbs.",
-   "facts": [
-    {
-     "stat": "7",
-     "text": "conditions were attached by China's market regulator to Nvidia's 2020 Mellanox purchase. Two were marked confidential, per CBS News.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Israel",
-     "text": "is where Nvidia agreed to keep Mellanox engineers, and it agreed not to move critical Mellanox technology to the US, general counsel Tim Teter told CBS.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$372M",
-     "text": "of Mellanox's $1.3 billion revenue in 2019 came from China, about 29% (derived: $372 million divided by $1.3 billion).",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~7,000",
-     "text": "people work for Nvidia in Israel, Huang told Sen. Jim Banks when he called the deal a non-public agreement.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Still in force?",
-    "text": "Nvidia did not respond to Engadget. In 2025 China's regulator said it was investigating whether Nvidia broke the agreement.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "share",
-    "pct": 29,
-    "a": "China",
-    "b": "Rest of Mellanox revenue, 2019"
-   },
-   "sources": [
-    {
-     "name": "Engadget",
-     "kind": "Press",
-     "desc": "Summary of the CBS News report",
-     "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-08/nvidia-mellanox/"
-  },
-  {
-   "id": "andon-businesses",
-   "topic": "Agents",
-   "date": "Dec 6",
-   "tier": "ok",
-   "evidence": "Study, via press",
-   "disclosure": true,
-   "headline": "AI agents ran 15 real businesses with $1,000 each for 77 hours; none made a profit",
-   "dek": "Andon Labs gave Claude, GPT and Gemini real bank accounts, cards and ad budgets. Together they made 12 sales.",
-   "facts": [
-    {
-     "stat": "$826",
-     "text": "in revenue came from 12 sales across all 15 businesses, which started Nov 30 on Andon's Pion platform.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "11 of 12",
-     "text": "sales were made by Claude Fable 5.2, for $698 in revenue. Its businesses still lost $203 each on average.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$89",
-     "text": "was the average loss per business for GPT-6.2 Astra, the smallest, with zero sales, the least ad spending and 21 requests for human help.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$256",
-     "text": "was the average loss per business for Gemini 4 Neon, which made one sale.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Small sample",
-    "text": "Andon Labs says five businesses per model is too few to say one model is better.",
+    "label": "Unnamed customer",
+    "text": "The prospectus says CoreWeave is arranging a loan of up to about $4.3 billion to buy equipment for one large customer it does not name.",
     "s": [
      1
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "Average loss per business, $",
+    "title": "CoreWeave, $ per share",
     "data": [
      [
-      "GPT-6.2 Astra",
-      89,
-      "-$89",
+      "Jane Street, April",
+      109,
+      "$109",
+      "ctx"
+     ],
+     [
+      "New warrant price",
+      95,
+      "$95",
+      "ctx"
+     ],
+     [
+      "Jane Street, December",
+      60,
+      "$60",
       "main"
      ],
      [
-      "Claude Fable 5.2",
-      203,
-      "-$203",
-      "main"
-     ],
-     [
-      "Gemini 4 Neon",
-      256,
-      "-$256",
-      "main"
+      "Dec 7 close",
+      45.23,
+      "$45.23",
+      "ctx"
      ]
     ]
    },
    "sources": [
     {
+     "name": "Stock Analysis",
+     "kind": "Press",
+     "desc": "Summary of the prospectus and shelf filing",
+     "url": "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/"
+    },
+    {
      "name": "Dealroom",
      "kind": "Press",
-     "desc": "Report on Andon Labs' MMM-Bench",
-     "url": "https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/"
+     "desc": "Deal report with backlog figures",
+     "url": "https://dealroom.co/news/179569-jane-street-doubles-down-on-coreweave-with-3b-equity-deal/"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "ANT and peer prices to Dec 8",
+     "url": "https://247wallst.com/investing/2026/12/08/anthropic-has-jumped-20-since-its-first-close-in-november-giving-it-a-market-value-near-905-billion-can-ant-stock-reach-150-by-2027/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-08/andon-businesses/"
+   "url": "https://receiptswire.com/e/2026-12-09/coreweave-jane-street/"
+  },
+  {
+   "id": "microsoft-hyenas",
+   "topic": "Agents",
+   "date": "Dec 8",
+   "tier": "ok",
+   "evidence": "Study, via press",
+   "headline": "Microsoft's AI agents found 266 software flaws, 196 rated critical or high",
+   "dek": "The agents caught most known bugs in a test, but fewer than a quarter of their reports matched a real one.",
+   "facts": [
+    {
+     "stat": "225",
+     "text": "previously unknown Windows vulnerabilities found by the system, called Hyenas, all now with CVE numbers and patched.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "266",
+     "text": "CVEs in all across Windows, the Linux kernel and open-source projects; 196, or 73.7%, rated critical or high.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "60.7%",
+     "text": "of 294 vulnerabilities disclosed after its model's training cutoff were caught, but only 22.9% of its reports matched a real one.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2 bugs",
+     "text": "in tcpip.sys and ikeext.dll could have allowed unauthenticated remote code execution on Windows.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Cost unclear",
+    "text": "The report gives $4,718 as benchmark cost, about $26 per verified flaw, but also calls it a per-run average. Reviewing 59 Linux reports took over four person-months.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 74,
+    "big": "73.7%",
+    "label": "of 266 CVEs found were rated critical or high"
+   },
+   "sources": [
+    {
+     "name": "AI Weekly",
+     "kind": "Press",
+     "desc": "Summary of the Hyenas paper, Dec 8",
+     "url": "https://aiweekly.co/alerts/microsoft-hyenas-agents-log-225-new-windows-cves-in-build-pipeline"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-09/microsoft-hyenas/"
   },
   {
    "id": "chip-curbs",
@@ -786,65 +663,210 @@
      "url": "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-08/chip-curbs/"
+   "url": "https://receiptswire.com/e/2026-12-09/chip-curbs/"
   },
   {
-   "id": "apple-agent-store",
-   "topic": "Agents",
-   "date": "Dec 6",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "Apple weighs an App Store for AI agents, Gurman reports; the app business tops $20B a year",
-   "dek": "One idea would install an app's companion agent along with the app. Apple has announced nothing.",
+   "id": "tesla-spacex",
+   "topic": "Money",
+   "date": "Dec 7",
+   "tier": "ok",
+   "evidence": "Filing, via press",
+   "headline": "Tesla ends merger talks with SpaceX, owner of xAI; shares set to open about 9% lower",
+   "dek": "A deal would have put Musk's AI, rocket and car businesses in one company worth trillions.",
    "facts": [
     {
-     "stat": "$20B+",
-     "text": "a year is the size of Apple's App Store business, by Bloomberg's Mark Gurman's figure.",
+     "stat": "Dec 7",
+     "text": "Tesla said in a regulatory filing that the two companies' special committees could not agree on terms, including valuation. It is dissolving its committee, formed in October.",
      "s": [
       1
      ]
     },
     {
-     "stat": "Spring 2027",
-     "text": "is when Apple plans to start accepting Siri App Intents integrations for App Store review.",
+     "stat": "~9%",
+     "text": "was the drop Tesla shares were expected to open with on Monday. SpaceX shares were up slightly before the bell.",
      "s": [
       1
      ]
     },
     {
-     "stat": "iOS 27.3",
-     "text": "is the beta that introduced the Siri AI developer preview.",
+     "stat": "Feb 2026",
+     "text": "is when xAI merged into SpaceX, which went public in June.",
      "s": [
       1
      ]
     }
    ],
    "open": {
-    "label": "Undecided",
-    "text": "The talks are internal. Apple has given no date for an agent store and has not said whether it will build one or bundle agents with apps.",
+    "label": "No figures",
+    "text": "Neither company gave the valuations discussed. The Wall Street Journal reported a merger would have forced Tesla to sell its China operations.",
     "s": [
      1
     ]
    },
    "chart": {
     "type": "diagram",
-    "zone": "iPhone, under discussion",
+    "zone": "Musk companies",
     "nodes": [
-     "App download",
-     "Companion agent"
+     "SpaceX (with xAI)",
+     "Tesla"
     ],
-    "target": "Siri",
-    "target_sub": "App Intents"
+    "target": "Merger",
+    "target_sub": "called off"
    },
    "sources": [
     {
-     "name": "iClarified",
+     "name": "TechCrunch",
      "kind": "Press",
-     "desc": "Summary of Gurman's Bloomberg report",
-     "url": "https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman"
+     "desc": "Report on Tesla's filing",
+     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-08/apple-agent-store/"
+   "url": "https://receiptswire.com/e/2026-12-09/tesla-spacex/"
+  },
+  {
+   "id": "meta-muse-eu",
+   "topic": "Agents",
+   "date": "Dec 7",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "Meta launches its Muse agent, which books travel and sends email, for adults across the EU",
+   "dek": "It is free with paid tiers for heavy use, and Meta says Muse data stays out of its ad systems.",
+   "facts": [
+    {
+     "stat": "18+",
+     "text": "is the age limit for Muse in the EU, on iOS, Android and the web.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Sep 8",
+     "text": "is when Meta first launched Muse; it has drawn millions of downloads since.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$299",
+     "text": "is the price of the Muse Charm, a pocket device for the agent that went on sale last week in a limited run.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No prices",
+    "text": "Meta has not published subscription prices for heavier use, and Muse reaches its AI glasses in the EU only in the months ahead.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "EU, adults only",
+    "nodes": [
+     "iOS and Android",
+     "Web"
+    ],
+    "target": "Muse",
+    "target_sub": "Free + paid"
+   },
+   "sources": [
+    {
+     "name": "Reuters via The Star",
+     "kind": "Press",
+     "desc": "Launch report, Dec 7",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/meta-launches-muse-ai-agent-in-eu"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-09/meta-muse-eu/"
+  },
+  {
+   "id": "ai-job-cuts",
+   "topic": "Jobs",
+   "date": "Dec 4",
+   "tier": "ok",
+   "evidence": "Challenger data, via press",
+   "headline": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
+   "dek": "AI-linked cuts this year are 2.6 times last year's. Government data out Dec 4 showed payrolls slipping by 6,000.",
+   "facts": [
+    {
+     "stat": "75,321",
+     "text": "announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray & Christmas.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "20,992",
+     "text": "of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "142,393",
+     "text": "AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "-6,000",
+     "text": "US payroll change in November in the government's count, with unemployment at 4.0%; September and October were revised down by 78,000 combined.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Plans, not losses",
+    "text": "Challenger counts layoffs employers announce and the reasons they give. It does not track whether the jobs were actually lost or whether AI was the real cause.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "AI-cited US job cuts, January to November",
+    "data": [
+     [
+      "2025",
+      54694,
+      "54,694",
+      "ctx"
+     ],
+     [
+      "2026",
+      142393,
+      "142,393",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "TheStreet Pro",
+     "kind": "Press",
+     "desc": "Summary of Challenger's November report",
+     "url": "https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return"
+    },
+    {
+     "name": "Trend and Ticker",
+     "kind": "Press",
+     "desc": "Challenger November figures, by sector",
+     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs"
+    },
+    {
+     "name": "Bureau of Labor Statistics",
+     "kind": "Data",
+     "desc": "November employment report, Dec 4",
+     "url": "https://www.bls.gov/news.release/empsit.htm"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-09/ai-job-cuts/"
   },
   {
    "id": "agent-holiday",
@@ -942,94 +964,87 @@
      "url": "https://tatum.io/blog/ai-agent-payments-black-friday-cyber-monday-2026"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-08/agent-holiday/"
+   "url": "https://receiptswire.com/e/2026-12-09/agent-holiday/"
   },
   {
-   "id": "ai-job-cuts",
-   "topic": "Jobs",
-   "date": "Dec 4",
+   "id": "andon-businesses",
+   "topic": "Agents",
+   "date": "Dec 6",
    "tier": "ok",
-   "evidence": "Challenger data, via press",
-   "headline": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
-   "dek": "AI-linked cuts this year are 2.6 times last year's. Government data out Dec 4 showed payrolls slipping by 6,000.",
+   "evidence": "Study, via press",
+   "disclosure": true,
+   "headline": "AI agents ran 15 real businesses with $1,000 each for 77 hours; none made a profit",
+   "dek": "Andon Labs gave Claude, GPT and Gemini real bank accounts, cards and ad budgets. Together they made 12 sales.",
    "facts": [
     {
-     "stat": "75,321",
-     "text": "announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray & Christmas.",
+     "stat": "$826",
+     "text": "in revenue came from 12 sales across all 15 businesses, which started Nov 30 on Andon's Pion platform.",
      "s": [
       1
      ]
     },
     {
-     "stat": "20,992",
-     "text": "of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.",
+     "stat": "11 of 12",
+     "text": "sales were made by Claude Fable 5.2, for $698 in revenue. Its businesses still lost $203 each on average.",
      "s": [
-      1,
-      2
+      1
      ]
     },
     {
-     "stat": "142,393",
-     "text": "AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.",
+     "stat": "$89",
+     "text": "was the average loss per business for GPT-6.2 Astra, the smallest, with zero sales, the least ad spending and 21 requests for human help.",
      "s": [
-      1,
-      2
+      1
      ]
     },
     {
-     "stat": "-6,000",
-     "text": "US payroll change in November in the government's count, with unemployment at 4.0%; September and October were revised down by 78,000 combined.",
+     "stat": "$256",
+     "text": "was the average loss per business for Gemini 4 Neon, which made one sale.",
      "s": [
-      3
+      1
      ]
     }
    ],
    "open": {
-    "label": "Plans, not losses",
-    "text": "Challenger counts layoffs employers announce and the reasons they give. It does not track whether the jobs were actually lost or whether AI was the real cause.",
+    "label": "Small sample",
+    "text": "Andon Labs says five businesses per model is too few to say one model is better.",
     "s": [
      1
     ]
    },
    "chart": {
-    "type": "vbars",
-    "title": "AI-cited US job cuts, January to November",
+    "type": "hbars",
+    "title": "Average loss per business, $",
     "data": [
      [
-      "2025",
-      54694,
-      "54,694",
-      "ctx"
+      "GPT-6.2 Astra",
+      89,
+      "-$89",
+      "main"
      ],
      [
-      "2026",
-      142393,
-      "142,393",
+      "Claude Fable 5.2",
+      203,
+      "-$203",
+      "main"
+     ],
+     [
+      "Gemini 4 Neon",
+      256,
+      "-$256",
       "main"
      ]
     ]
    },
    "sources": [
     {
-     "name": "TheStreet Pro",
+     "name": "Dealroom",
      "kind": "Press",
-     "desc": "Summary of Challenger's November report",
-     "url": "https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return"
-    },
-    {
-     "name": "Trend and Ticker",
-     "kind": "Press",
-     "desc": "Challenger November figures, by sector",
-     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs"
-    },
-    {
-     "name": "Bureau of Labor Statistics",
-     "kind": "Data",
-     "desc": "November employment report, Dec 4",
-     "url": "https://www.bls.gov/news.release/empsit.htm"
+     "desc": "Report on Andon Labs' MMM-Bench",
+     "url": "https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-08/ai-job-cuts/"
+   "url": "https://receiptswire.com/e/2026-12-09/andon-businesses/"
   }
  ],
  "brief": [
@@ -1037,31 +1052,31 @@
    "id": "nvidia-10q",
    "kick": "Chips",
    "big": "Dec 9",
-   "line": "Nvidia's deadline to file its late 10-Q after flagging weak financial controls."
-  },
-  {
-   "id": "coreweave-jane-street",
-   "kick": "Money",
-   "big": "$3B",
-   "line": "Jane Street's new CoreWeave stake, bought at $60, 25% above Friday's close."
-  },
-  {
-   "id": "anthropic-ipo",
-   "kick": "Money",
-   "big": "-6.31%",
-   "line": "Anthropic's Monday morning drop after Amodei backed a pause only if China joins."
-  },
-  {
-   "id": "andon-businesses",
-   "kick": "Agents",
-   "big": "0 of 15",
-   "line": "Real businesses run by AI agents for 77 hours that turned a profit."
+   "line": "Nvidia's last day to file its late 10-Q; shares are down 5.7% since Friday."
   },
   {
    "id": "crypto-flaws",
    "kick": "Models",
-   "big": "$15B",
-   "line": "Bitcoin Binance moved to new wallets after AI labs flagged flaws in encryption math."
+   "big": "3 labs",
+   "line": "Google, OpenAI and Anthropic paused AI code-breaking research at the NSA's request."
+  },
+  {
+   "id": "anthropic-ipo",
+   "kick": "Money",
+   "big": "-8.19%",
+   "line": "Anthropic's Monday fall, to $115.68, a week before its first big share unlock."
+  },
+  {
+   "id": "microsoft-hyenas",
+   "kick": "Agents",
+   "big": "266",
+   "line": "Software flaws Microsoft's AI agents found; 196 were rated critical or high."
+  },
+  {
+   "id": "meta-muse-eu",
+   "kick": "Agents",
+   "big": "EU",
+   "line": "Meta's Muse agent, which books travel and sends email, now covers adults across the EU."
   }
  ],
  "coming": [
@@ -1088,6 +1103,12 @@
    "Dec 11",
    "Nasdaq-100 full results due",
    "anthropic-ipo"
+  ],
+  [
+   "Mon",
+   "Dec 14",
+   "Oracle reports quarterly results",
+   "openai-revenue"
   ],
   [
    "Tue",
