@@ -1,0 +1,998 @@
+{
+ "published_at": "2026-12-11T05:54-06:00",
+ "stories": [
+  {
+   "id": "broadcom-q4",
+   "topic": "Chips",
+   "date": "Dec 9",
+   "tier": "ok",
+   "evidence": "Company + SEC",
+   "headline": "Broadcom's quarterly revenue nearly doubles to $35.4B as AI chip sales reach $22.3B",
+   "dek": "It guides to $38.7B next quarter, double a year earlier, with $26.0B of that from AI chips.",
+   "facts": [
+    {
+     "stat": "$35.4B",
+     "text": "was revenue in the quarter ended Nov 1, up 97% from $18.0B a year earlier.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$22.3B",
+     "text": "came from AI semiconductors, up 245% from a year earlier, according to CEO Hock Tan.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$38.7B",
+     "text": "is the revenue guide for the current quarter, double a year earlier, including $26.0B of AI chip sales.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$106.5B",
+     "text": "was revenue for fiscal 2026, up 67%. The quarterly dividend rises 11% to $0.72 a share.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who is buying",
+    "text": "The release does not break AI revenue down by customer, so it does not show how much depends on a few large buyers.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Broadcom quarterly revenue, $B",
+    "data": [
+     [
+      "Q4 FY25",
+      18.0,
+      "$18.0B",
+      "ctx"
+     ],
+     [
+      "Q4 FY26",
+      35.4,
+      "$35.4B",
+      "main"
+     ],
+     [
+      "Q1 FY27 guide",
+      38.7,
+      "$38.7B",
+      "guide"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Broadcom",
+     "kind": "Company",
+     "desc": "Q4 and fiscal 2026 results, Dec 9",
+     "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+    },
+    {
+     "name": "Broadcom 8-K",
+     "kind": "Filing",
+     "desc": "Results exhibit filed with the SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+   ]
+  },
+  {
+   "id": "nscale-pause",
+   "topic": "Money",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Company + press",
+   "disclosure": true,
+   "headline": "Nscale pauses work on the West Virginia campus behind a $45B Anthropic compute deal",
+   "dek": "The neocloud says financing is not yet secured and expects to restart in Q1 2027. It also dropped a $1.65B acquisition.",
+   "facts": [
+    {
+     "stat": "$45B",
+     "text": "is Anthropic's six-year contract for compute from the first part of the Monarch campus; Bloomberg reports Anthropic can walk away if delivery is late.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Q1 2027",
+     "text": "is when Nscale expects to close financing and resume building. It is winding down work in stages and keeping essential crews.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$30B+",
+     "text": "is what Nscale expects to spend to finish the campus, per IPO paperwork cited by Bloomberg. Its debt is $5.5B.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "-5.6%",
+     "text": "was Nebius's move Thursday morning; CoreWeave fell over 3% and Applied Digital 4%.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Financing deadline",
+    "text": "The FT reports Nscale has until February to secure construction and GPU financing and is talking to Nvidia about a credit backstop. Neither report includes a comment from Anthropic.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Nscale's Monarch campus, $B",
+    "data": [
+     [
+      "Anthropic contract",
+      45,
+      "$45B",
+      "main"
+     ],
+     [
+      "Cost to finish (min.)",
+      30,
+      "$30B+",
+      "ctx"
+     ],
+     [
+      "Nscale debt",
+      5.5,
+      "$5.5B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "kind": "Press",
+     "desc": "Pause, statement, stock moves, Dec 10",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Deal terms and Anyscale exit, Dec 10",
+     "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-10q",
+   "topic": "Chips",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Company + SEC",
+   "headline": "Nvidia will keep ownership of systems it supplies to regional clouds, Huang tells lawmakers",
+   "dek": "The change follows a 10-Q that found controls not effective. Nvidia says it wants to see where every system is and who uses it.",
+   "facts": [
+    {
+     "stat": "Lifetime",
+     "text": "ownership: Nvidia will supply complete systems to non-US regional cloud providers and keep them for their useful life, per remarks it shared.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "$115.8B",
+     "text": "was revenue in the quarter ended Oct 25, up from $57.0B a year earlier, in the 10-Q filed Dec 9.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2",
+     "text": "material weaknesses, including senior managers not reporting relationships as policy requires.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "4",
+     "text": "agencies are investigating, per the filing as reported: the SEC, Justice, Commerce and state authorities.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Size of fines unknown",
+    "text": "Nvidia says export fines are reasonably possible and could be material but gives no estimate. It has not said how many systems or customers the new model covers.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Regional cloud data center",
+    "nodes": [
+     "Owned by Nvidia",
+     "Tracked for life"
+    ],
+    "target": "Users",
+    "target_sub": "seen by Nvidia"
+   },
+   "sources": [
+    {
+     "name": "Nvidia 10-Q",
+     "kind": "Filing",
+     "desc": "Quarterly report, filed Dec 9",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "name": "Investing.com",
+     "kind": "Press",
+     "desc": "Filing summary, Dec 9",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+    },
+    {
+     "name": "OPB / NPR",
+     "kind": "Press",
+     "desc": "Huang's House testimony, Dec 10",
+     "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
+    }
+   ]
+  },
+  {
+   "id": "chip-curbs",
+   "topic": "Chips",
+   "date": "Dec 10",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "House rejects defense bill rule 197-224, stalling three China chip curbs",
+   "dek": "The curbs, including an 18-month Blackwell ban, are not law. Leaders plan another try before Democrats take the House Jan 3.",
+   "facts": [
+    {
+     "stat": "197-224",
+     "text": "was the Dec 10 vote on the rule to bring the NDAA and a Section 702 renewal to the floor.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "14",
+     "text": "Republicans joined Democrats against it, mostly over renewing Section 702 surveillance without a warrant rule.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "18 months",
+     "text": "is the minimum Blackwell-class ban for China in the AI Overwatch Act, one of three chip bills folded into the NDAA.",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "Jan 3",
+     "text": "is when the new Congress starts; bills that fail this year start over.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Next step unclear",
+    "text": "Aides say the House will try the NDAA again before leaving, and the Senate is advancing its own version as a fallback. No new vote date is set.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "House rule vote, Dec 10",
+    "data": [
+     [
+      "Against",
+      224,
+      "224",
+      "main"
+     ],
+     [
+      "For",
+      197,
+      "197",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Political.org",
+     "kind": "Press",
+     "desc": "Vote report, Dec 10",
+     "url": "https://political.org/2026/12/10/house-rule-vote-fails-197-224-stalling-defense-bill-and-fisa-section-702-renewal-as-gop-control-winds-down/"
+    },
+    {
+     "name": "Chip Dispatch",
+     "kind": "Press",
+     "desc": "What the vote means for chip curbs",
+     "url": "https://chipdispatch.com/articles/house-vote-197-224-leaves-china-chip-curbs-stranded-in-ndaa"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "kind": "Press",
+     "desc": "Details of the final text, Dec 9",
+     "url": "https://en.sedaily.com/world/2026/12/09/us-congress-advances-chip-3-bills-with-5-year-exemption-for"
+    }
+   ]
+  },
+  {
+   "id": "deepseek-ipo",
+   "topic": "Money",
+   "date": "Dec 10",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "DeepSeek weighs a Shanghai IPO at about $250B, nearly triple its October value, Reuters says",
+   "dek": "The Chinese lab would file by early February and list around mid-2027, people familiar told Reuters.",
+   "facts": [
+    {
+     "stat": "~$250B",
+     "text": "is the valuation DeepSeek is discussing for a STAR Market listing, according to two people cited by Reuters.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$90B+",
+     "text": "was its valuation in an October round that raised over 100 billion yuan, about $15B.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$52B",
+     "text": "was its valuation in June, when it raised $7.4B in its first outside funding.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "Feb 6",
+     "text": "is the target date for the IPO filing, with a debut possible around mid-2027.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "No financials",
+    "text": "DeepSeek has not disclosed revenue or profit, and the people cited say the figures may change before a filing.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "DeepSeek valuation, $B",
+    "data": [
+     [
+      "Jun round",
+      52,
+      "$52B",
+      "ctx"
+     ],
+     [
+      "Oct round",
+      90,
+      "$90B+",
+      "ctx"
+     ],
+     [
+      "IPO target",
+      250,
+      "~$250B",
+      "guide"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Quartz",
+     "kind": "Press",
+     "desc": "Summary of Reuters report, Dec 10",
+     "url": "https://qz.com/deepseek-shanghai-ipo-250-billion-valuation-121026"
+    },
+    {
+     "name": "Yahoo Finance",
+     "kind": "Press",
+     "desc": "Prior rounds and timing, Dec 10",
+     "url": "https://finance.yahoo.com/technology/ai/articles/deepseek-reportedly-targets-250b-valuation-120213782.html"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Company + press",
+   "disclosure": true,
+   "headline": "Anthropic fell 1.92% to $116.20 Thursday as a key data center partner paused construction",
+   "dek": "About 300 million insider shares can be sold from Dec 15, and the stock joins the Nasdaq-100 on Dec 21.",
+   "facts": [
+    {
+     "stat": "$116.20",
+     "text": "was ANT's Dec 10 close, down 1.92%, after Nscale paused its Anthropic campus; it fell further in overnight trading.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$116.80",
+     "text": "was the Dec 8 close, about 20% above the first close of $97.17 on Nov 19.",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "~300M",
+     "text": "insider shares can be sold from Dec 15, the first major unlock. Anthropic joins the Nasdaq-100 before the open on Dec 21.",
+     "s": [
+      4,
+      5
+     ]
+    }
+   ],
+   "open": {
+    "label": "Index pushback",
+    "text": "Reuters reported on Dec 8 that five US state leaders want Anthropic's entry into a major index delayed, citing volatility. Nasdaq names who leaves the Nasdaq-100 after the close on Dec 11.",
+    "s": [
+     3,
+     5
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Nov 19",
+      97.17,
+      "$97.17",
+      "ctx"
+     ],
+     [
+      "Dec 8",
+      116.8,
+      "$116.80",
+      "ctx"
+     ],
+     [
+      "Dec 10",
+      116.2,
+      "$116.20",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Benzinga",
+     "kind": "Press",
+     "desc": "Dec 10 close and overnight move",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause"
+    },
+    {
+     "name": "Stock Analysis",
+     "kind": "Data",
+     "desc": "ANT daily closes",
+     "url": "https://stockanalysis.com/stocks/ant/history/"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "ANT and peer prices to Dec 8",
+     "url": "https://247wallst.com/investing/2026/12/08/anthropic-has-jumped-20-since-its-first-close-in-november-giving-it-a-market-value-near-905-billion-can-ant-stock-reach-150-by-2027/"
+    },
+    {
+     "name": "The Motley Fool via Yahoo",
+     "kind": "Press",
+     "desc": "Why the stock fell, unlock date",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html"
+    },
+    {
+     "name": "Nasdaq",
+     "kind": "Company",
+     "desc": "Index announcement, Dec 3",
+     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
+    }
+   ]
+  },
+  {
+   "id": "samsung-modexus",
+   "topic": "Money",
+   "date": "Dec 8",
+   "tier": "ok",
+   "evidence": "SEC filing",
+   "headline": "Samsung agrees to buy data center cooling firm Modexus for $14.5B, or $267.35 a share in cash",
+   "dek": "A memory chipmaker is buying into the cooling gear that dense AI data centers need. The deal is expected to close in mid-2027.",
+   "facts": [
+    {
+     "stat": "$14.5B",
+     "text": "is the approximate equity value of the deal, announced Dec 8.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$267.35",
+     "text": "per Modexus share, paid in cash.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Mid-2027",
+     "text": "is when the companies expect the deal to close.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Missing figures",
+    "text": "The announcement gives no premium, debt or Modexus revenue figures, so the price cannot yet be judged against sales. Regulatory approvals are still ahead.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Samsung after the deal",
+    "nodes": [
+     "Memory chips",
+     "Modexus cooling"
+    ],
+    "target": "AI data",
+    "target_sub": "centers"
+   },
+   "sources": [
+    {
+     "name": "Modexus 8-K",
+     "kind": "Filing",
+     "desc": "Merger announcement, Dec 8",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "gemini-minis",
+   "topic": "Agents",
+   "date": "Dec 9",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "Google rolls out its Gemini agent in Workspace; each team mini gets its own email account",
+   "dek": "Google's office agents act across Gmail, Docs and Drive, putting it up against Microsoft and Anthropic for workplace agents.",
+   "facts": [
+    {
+     "stat": "4 plans",
+     "text": "get it: Business Standard and Plus, Enterprise Standard and Plus. An admin must switch on Gemini Beta; personal and education accounts are left out.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Claude 5.5",
+     "text": "Opus and Sonnet can be switched on by admins alongside Gemini 4 models; OpenAI models were expected in preview a week later.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "0 seats",
+     "text": "Minis do not count as extra paid seats. Each gets its own company email, calendar and storage, with access set by the business.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "Jan 31",
+     "text": "is when higher launch usage limits end. The beta has no service-level agreement.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Price and timing",
+    "text": "Google publishes no separate price for the agent, and reports differ on when the beta began rolling out and how long it will take to reach everyone.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Google Workspace",
+    "nodes": [
+     "Gmail, Docs, Drive",
+     "Team minis",
+     "Admin console"
+    ],
+    "target": "Gemini 4",
+    "target_sub": "or Claude 5.5"
+   },
+   "sources": [
+    {
+     "name": "Pasquale Pillitteri",
+     "kind": "Press",
+     "desc": "Launch details from Google's posts",
+     "url": "https://pasqualepillitteri.it/en/news/41164/gemini-agent-minis-workspace-launch"
+    },
+    {
+     "name": "GuruFocus",
+     "kind": "Press",
+     "desc": "Launch report, Dec 9",
+     "url": "https://www.gurufocus.com/news/9248173/alphabet-googl-launches-gemini-ai-agents-and-minis-for-enterprise-teams"
+    }
+   ]
+  },
+  {
+   "id": "kimi-aisi",
+   "topic": "Models",
+   "date": "Dec 8",
+   "tier": "ok",
+   "evidence": "Government test",
+   "disclosure": true,
+   "headline": "UK tests: open-weight Kimi K3.1 Pro solved 3 of 10 cyber-range runs; Claude Mythos 5 solved 2",
+   "dek": "A Chinese model anyone can download now does about as well as a top US model at simulated network attacks, and refused no tasks.",
+   "facts": [
+    {
+     "stat": "3 of 10",
+     "text": "full solves of the 23-step Doing Life range for Kimi K3.1 Pro, against 2 of 10 for Mythos 5 with its safeguards off. Neither solved the harder Zero Energy range.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~$42",
+     "text": "was the average API cost of each of Kimi's four successful runs.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "4-7 months",
+     "text": "was AISI's July estimate of how far open models trail closed ones, down from 6 to 10 months through most of 2025.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Small samples",
+    "text": "With 10 to 12 attempts per range, modest differences cannot be ruled out. The ranges have no active defenders, and exploit writing was not tested.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Doing Life range, full solves out of 10",
+    "max": 10,
+    "data": [
+     [
+      "Kimi K3.1 Pro",
+      3,
+      "3",
+      "main"
+     ],
+     [
+      "Claude Mythos 5",
+      2,
+      "2",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "UK AI Security Institute",
+     "kind": "Data",
+     "desc": "Cyber range results, Dec 8",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    }
+   ]
+  },
+  {
+   "id": "exa-series-d",
+   "topic": "Money",
+   "date": "Dec 9",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Exa, a search engine built for AI agents, raises $500M at a $7B valuation, Fortune reports",
+   "dek": "Its valuation more than tripled in about seven months, a sign of what investors will pay for tools agents use.",
+   "facts": [
+    {
+     "stat": "$7B",
+     "text": "valuation, up from $2.2B at its $250M Series C seven months earlier.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$500M",
+     "text": "Series D led by Menlo Ventures, with TCV, Tiger Global, Madrona and Sapphire Ventures.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "7,000+",
+     "text": "customers, including Amazon Web Services, Cognition, Vercel and Mercor.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No revenue",
+    "text": "Exa did not disclose revenue or how many queries agents send it.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Exa valuation, $B",
+    "data": [
+     [
+      "Series C",
+      2.2,
+      "$2.2B",
+      "ctx"
+     ],
+     [
+      "Series D",
+      7,
+      "$7B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Fortune",
+     "kind": "Press",
+     "desc": "Exclusive on the round, Dec 9",
+     "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d"
+    }
+   ]
+  },
+  {
+   "id": "spotify-cuts",
+   "topic": "Jobs",
+   "date": "Dec 9",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "Spotify cuts about 400 jobs, 5% of staff, as its co-CEOs point to AI",
+   "dek": "About 250 more roles may be affected in 2027, and the company expects further cuts next year.",
+   "facts": [
+    {
+     "stat": "~400",
+     "text": "jobs, about 5% of the workforce, the co-CEOs told staff on Dec 9.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~250",
+     "text": "roles may be affected in 2027 by proposed changes in some countries.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$5.4B",
+     "text": "was third-quarter revenue, up 16%, with premium subscribers up 9% to 306 million: the cuts come during growth.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much is AI",
+    "text": "The co-CEOs called AI the biggest shift since piracy and the move to mobile, but did not say how many roles AI replaces.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 5,
+    "big": "5%",
+    "label": "of Spotify's workforce, about 400 people"
+   },
+   "sources": [
+    {
+     "name": "UPI via Yahoo Finance",
+     "kind": "Press",
+     "desc": "Report on the staff memo, Dec 9",
+     "url": "https://finance.yahoo.com/media-advertising/articles/spotify-cut-5-workforce-150603654.html"
+    }
+   ]
+  },
+  {
+   "id": "ai-job-cuts",
+   "topic": "Jobs",
+   "date": "Dec 4",
+   "tier": "ok",
+   "evidence": "Challenger data, via press",
+   "headline": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
+   "dek": "AI-linked cuts this year are 2.6 times last year's. Government data out Dec 4 showed payrolls slipping by 6,000.",
+   "facts": [
+    {
+     "stat": "75,321",
+     "text": "announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray & Christmas.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "20,992",
+     "text": "of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "142,393",
+     "text": "AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "-6,000",
+     "text": "US payroll change in November in the government's count, with unemployment at 4.0%; September and October were revised down by 78,000 combined.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Plans, not losses",
+    "text": "Challenger counts layoffs employers announce and the reasons they give. It does not track whether the jobs were actually lost or whether AI was the real cause.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "AI-cited US job cuts, January to November",
+    "data": [
+     [
+      "2025",
+      54694,
+      "54,694",
+      "ctx"
+     ],
+     [
+      "2026",
+      142393,
+      "142,393",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "TheStreet Pro",
+     "kind": "Press",
+     "desc": "Summary of Challenger's November report",
+     "url": "https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return"
+    },
+    {
+     "name": "Trend and Ticker",
+     "kind": "Press",
+     "desc": "Challenger November figures, by sector",
+     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs"
+    },
+    {
+     "name": "Bureau of Labor Statistics",
+     "kind": "Data",
+     "desc": "November employment report, Dec 4",
+     "url": "https://www.bls.gov/news.release/empsit.htm"
+    }
+   ]
+  }
+ ],
+ "brief": [
+  {
+   "id": "broadcom-q4",
+   "kick": "Chips",
+   "big": "$22.3B",
+   "line": "Broadcom's AI chip sales last quarter, up 245%, with $26B guided next."
+  },
+  {
+   "id": "nscale-pause",
+   "kick": "Money",
+   "big": "$45B",
+   "line": "Anthropic's compute deal behind the West Virginia campus Nscale just paused."
+  },
+  {
+   "id": "nvidia-10q",
+   "kick": "Chips",
+   "big": "Lifetime",
+   "line": "Nvidia will keep ownership of systems it supplies to regional clouds abroad."
+  },
+  {
+   "id": "chip-curbs",
+   "kick": "Chips",
+   "big": "197-224",
+   "line": "House vote that stalled the defense bill and its three China chip curbs."
+  },
+  {
+   "id": "deepseek-ipo",
+   "kick": "Money",
+   "big": "~$250B",
+   "line": "DeepSeek's reported target value for a Shanghai IPO, nearly triple October's."
+  }
+ ],
+ "coming": [
+  [
+   "Fri",
+   "Dec 11",
+   "Nasdaq names Nasdaq-100 changes",
+   "anthropic-ipo"
+  ],
+  [
+   "Mon",
+   "Dec 14",
+   "Oracle reports quarterly results",
+   "broadcom-q4"
+  ],
+  [
+   "Tue",
+   "Dec 15",
+   "About 300M Anthropic shares can unlock",
+   "anthropic-ipo"
+  ],
+  [
+   "Thu",
+   "Dec 17",
+   "Lutnick testifies to Senate Banking",
+   "nvidia-10q"
+  ],
+  [
+   "Mon",
+   "Dec 21",
+   "Anthropic joins the Nasdaq-100",
+   "anthropic-ipo"
+  ]
+ ]
+}
