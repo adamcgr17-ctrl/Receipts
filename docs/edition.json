@@ -1,8 +1,183 @@
 {
- "date": "2026-12-11",
- "published_at": "2026-12-11T05:54-06:00",
- "url": "https://receiptswire.com/e/2026-12-11/",
+ "date": "2026-12-12",
+ "published_at": "2026-12-12T06:00-06:00",
+ "url": "https://receiptswire.com/e/2026-12-12/",
  "stories": [
+  {
+   "id": "gpt-63-astra",
+   "topic": "Models",
+   "date": "Dec 11",
+   "tier": "ok",
+   "evidence": "Company",
+   "disclosure": true,
+   "headline": "OpenAI releases GPT-6.3 Astra at unchanged prices of $8 in and $40 out per million tokens",
+   "dek": "OpenAI's own tests put it ahead on agentic coding at a fraction of rivals' cost per task. Independent results are not in yet.",
+   "facts": [
+    {
+     "stat": "67.3%",
+     "text": "on Terminal-Bench 4.1 in OpenAI's table, against 65.8% for Claude Opus 5.5 and Claude Fable 5.2 and 61.2% for Gemini 4 Neon.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$4.40",
+     "text": "per Terminal-Bench task for Astra, against $49.98 for Fable 5.2 and $14.30 for Opus 5.5, per OpenAI.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "3x",
+     "text": "the usage of GPT-6.2 Astra for ChatGPT Plus, Pro and Business users; API speeds rise 25%.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "24 hours",
+     "text": "is the longest OpenAI let a new persistent mode in Codex and the API work on one problem in its tests.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Vendor numbers only",
+    "text": "Every score is from OpenAI's launch page. It does not win every test: Fable 5.2 scores higher on the AA Intelligence Index and FrontierCode-AA in OpenAI's own table.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Terminal-Bench 4.1, cost per task, per OpenAI",
+    "data": [
+     [
+      "GPT-6.3 Astra",
+      4.4,
+      "$4.40",
+      "main"
+     ],
+     [
+      "Gemini 4 Neon",
+      5.82,
+      "$5.82",
+      "ctx"
+     ],
+     [
+      "Claude Opus 5.5",
+      14.3,
+      "$14.30",
+      "ctx"
+     ],
+     [
+      "Claude Fable 5.2",
+      49.98,
+      "$49.98",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "OpenAI",
+     "kind": "Company",
+     "desc": "GPT-6.3 Astra launch post, Dec 11",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "name": "9to5Mac",
+     "kind": "Press",
+     "desc": "Launch report, Dec 11",
+     "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-12/gpt-63-astra/"
+  },
+  {
+   "id": "anthropic-risk",
+   "topic": "Models",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Company",
+   "disclosure": true,
+   "headline": "Anthropic raises its misalignment risk rating and delays its next pretraining run to January",
+   "dek": "The lab says its internal Model 7 is more capable than expected, and it now calls the risk from automated AI research uncertain.",
+   "facts": [
+    {
+     "stat": "Low",
+     "text": "is the new rating for catastrophic misalignment risk, up from very low in the August Risk Report; Anthropic says no specific incident caused it.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Uncertain",
+     "text": "is the new rating for risk from automated AI research, up from low. Anthropic says it no longer can confidently call it low but does not think medium is warranted.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "January",
+     "text": "is the earliest date for pretraining the next frontier model, and it could slip further. Smaller research runs and post-training continue.",
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "stat": "14 days",
+     "text": "is a waiting period Anthropic is testing before new frontier models are used for capabilities research. It did not apply to Model 7.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "What Model 7 can do",
+    "text": "Model 7 is not released, and the update does not publish the evaluation results behind the new ratings. Anthropic says a full Risk Report will follow in the coming months.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Before a bigger run",
+    "nodes": [
+     "Risk assessment",
+     "RSO sign-off",
+     "Secure clusters"
+    ],
+    "target": "Pretrain",
+    "target_sub": "from January"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Risk Report updates, Dec 10",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "name": "Quartz",
+     "kind": "Press",
+     "desc": "Report on the update, Dec 11",
+     "url": "https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126"
+    },
+    {
+     "name": "Interesting Engineering",
+     "kind": "Press",
+     "desc": "Report on the update, Dec 10",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-12/anthropic-risk/"
+  },
   {
    "id": "broadcom-q4",
    "topic": "Chips",
@@ -88,7 +263,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-11/broadcom-q4/"
+   "url": "https://receiptswire.com/e/2026-12-12/broadcom-q4/"
   },
   {
    "id": "nscale-pause",
@@ -124,10 +299,10 @@
      ]
     },
     {
-     "stat": "-5.6%",
-     "text": "was Nebius's move Thursday morning; CoreWeave fell over 3% and Applied Digital 4%.",
+     "stat": "-40%",
+     "text": "is how much Bloomberg Intelligence cut its 2027 to 2030 neocloud spending forecast on Dec 7, to $754.8B from $1.27T, citing financing and permits.",
      "s": [
-      1
+      3
      ]
     }
    ],
@@ -174,9 +349,201 @@
      "kind": "Press",
      "desc": "Deal terms and Anyscale exit, Dec 10",
      "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+    },
+    {
+     "name": "Data Center Dynamics",
+     "kind": "Press",
+     "desc": "Bloomberg Intelligence forecast cut, Dec 7",
+     "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-11/nscale-pause/"
+   "url": "https://receiptswire.com/e/2026-12-12/nscale-pause/"
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 11",
+   "tier": "ok",
+   "evidence": "Company + press",
+   "disclosure": true,
+   "headline": "Nasdaq drops CoreWeave and four others from the Nasdaq-100 as Anthropic and four join",
+   "dek": "The changes take effect Dec 21. Index funds tracking it hold over $800B, and about 300M Anthropic insider shares can sell from Dec 15.",
+   "facts": [
+    {
+     "stat": "5 in, 5 out",
+     "text": "Anthropic, GM, Hilton, Kimberly-Clark and Medline join; Alnylam, CoreWeave, DexCom, Microchip and Old Dominion leave, Nasdaq said Dec 11.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$800B+",
+     "text": "is held in more than 200 products that track the index, per Nasdaq. J.P. Morgan estimated about $12.7B of buying in Anthropic.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$116.20",
+     "text": "was ANT's Dec 10 close, down 1.92%, after Nscale paused its Anthropic campus.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "~300M",
+     "text": "insider shares can be sold from Dec 15, the first major unlock.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Index pushback",
+    "text": "Reuters reported on Dec 8 that five US state leaders want Anthropic's entry into a major index delayed, citing volatility. Nasdaq went ahead under its Fast Entry rule.",
+    "s": [
+     1,
+     5
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Nov 19",
+      97.17,
+      "$97.17",
+      "ctx"
+     ],
+     [
+      "Dec 8",
+      116.8,
+      "$116.80",
+      "ctx"
+     ],
+     [
+      "Dec 10",
+      116.2,
+      "$116.20",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Nasdaq",
+     "kind": "Company",
+     "desc": "Annual reconstitution, Dec 11",
+     "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+    },
+    {
+     "name": "BeInCrypto",
+     "kind": "Press",
+     "desc": "J.P. Morgan buying estimate, Dec 4",
+     "url": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/"
+    },
+    {
+     "name": "Benzinga",
+     "kind": "Press",
+     "desc": "Dec 10 close and overnight move",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause"
+    },
+    {
+     "name": "The Motley Fool via Yahoo",
+     "kind": "Press",
+     "desc": "Why the stock fell, unlock date",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "ANT and peer prices to Dec 8",
+     "url": "https://247wallst.com/investing/2026/12/08/anthropic-has-jumped-20-since-its-first-close-in-november-giving-it-a-market-value-near-905-billion-can-ant-stock-reach-150-by-2027/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-12/anthropic-ipo/"
+  },
+  {
+   "id": "delloro-capex",
+   "topic": "Chips",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Data",
+   "headline": "Data center spending rose 95% in the third quarter from a year earlier, Dell'Oro says",
+   "dek": "The four largest US clouds raised their data center capex 85%, and Dell'Oro expects strong growth to continue into 2027.",
+   "facts": [
+    {
+     "stat": "95%",
+     "text": "was the year-over-year rise in worldwide data center capex in the third quarter of 2026.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "85%",
+     "text": "was the rise for the top four US cloud providers, with spending going to Nvidia Blackwell Ultra, early Vera Rubin systems and custom chips.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "30 GW",
+     "text": "is the worldwide data center IT load Dell'Oro expects demand to exceed in 2026.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who pays next",
+    "text": "Dell'Oro's release gives no dollar total. Separately, Bloomberg Intelligence cut its forecast for neocloud spending through 2030 by about 40%, citing financing and permits.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Data center capex growth, Q3 2026 vs Q3 2025",
+    "max": 100,
+    "data": [
+     [
+      "Worldwide",
+      95,
+      "95%",
+      "main"
+     ],
+     [
+      "Top 4 US clouds",
+      85,
+      "85%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Dell'Oro Group",
+     "kind": "Data",
+     "desc": "Q3 data center capex release, Dec 10",
+     "url": "https://www.delloro.com/newsroom/data-center-capex-surges-ai-infrastructure-investments/"
+    },
+    {
+     "name": "Data Center Dynamics",
+     "kind": "Press",
+     "desc": "Bloomberg Intelligence forecast cut, Dec 7",
+     "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-12/delloro-capex/"
   },
   {
    "id": "nvidia-10q",
@@ -254,7 +621,138 @@
      "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-11/nvidia-10q/"
+   "url": "https://receiptswire.com/e/2026-12-12/nvidia-10q/"
+  },
+  {
+   "id": "aws-agent-checkout",
+   "topic": "Agents",
+   "date": "Dec 9",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "AWS lets shopping agents complete checkout in chat through Stripe, PayPal and Amazon Pay",
+   "dek": "The biggest cloud now sells merchants the plumbing for agents to take payment, with the buyer approving each charge.",
+   "facts": [
+    {
+     "stat": "3",
+     "text": "payment providers at launch: Stripe, PayPal and Amazon Pay, including PayPal Pay Later.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5",
+     "text": "AWS regions offer it: three in the US, plus Ireland and Paris.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Each charge",
+     "text": "needs the buyer's approval. Merchants can charge at checkout, at shipment, or later within a pre-approved amount, which only Stripe supports at launch.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Price and volume",
+    "text": "AWS does not list a price for the checkout feature or say how many merchants use it. The usage figures in the post come from partners, not from AWS.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Chat window",
+    "nodes": [
+     "Shopping agent",
+     "Buyer approves",
+     "AgentCore payments"
+    ],
+    "target": "Payment",
+    "target_sub": "3 providers"
+   },
+   "sources": [
+    {
+     "name": "AWS",
+     "kind": "Company",
+     "desc": "AgentCore payments checkout post, Dec 9",
+     "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-12/aws-agent-checkout/"
+  },
+  {
+   "id": "spacex-arizona",
+   "topic": "Chips",
+   "date": "Dec 10",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Arizona county panel votes 7-2 for SpaceX's $50B, 6-gigawatt AI campus",
+   "dek": "It is a first step. The campus would draw about a fifth of the state's current generating capacity.",
+   "facts": [
+    {
+     "stat": "7-2",
+     "text": "was the Cochise County Planning and Zoning Commission vote on Dec 10 for a land-use permit, after about four hours of public comment.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "6 GW",
+     "text": "of power for the Colossus 3 campus, enough for about 4.5 million homes, or roughly 20% of Arizona's current generating capacity.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$430M",
+     "text": "a year in extra fees SpaceX says it will pay on top of its power costs, about $300M of it to the local electric co-op.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not approved yet",
+    "text": "The county still needs a binding deal with SpaceX and a building permit. SpaceX hopes to break ground in April 2027; the state attorney general wants a slower process.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Annual money for the local co-op, $M",
+    "data": [
+     [
+      "SpaceX extra fees, total",
+      430,
+      "$430M",
+      "main"
+     ],
+     [
+      "To the co-op",
+      300,
+      "~$300M",
+      "ctx"
+     ],
+     [
+      "Co-op member costs",
+      130,
+      "$130M",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "AZFamily",
+     "kind": "Press",
+     "desc": "Vote report, Dec 10",
+     "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-12/spacex-arizona/"
   },
   {
    "id": "chip-curbs",
@@ -343,7 +841,7 @@
      "url": "https://en.sedaily.com/world/2026/12/09/us-congress-advances-chip-3-bills-with-5-year-exemption-for"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-11/chip-curbs/"
+   "url": "https://receiptswire.com/e/2026-12-12/chip-curbs/"
   },
   {
    "id": "deepseek-ipo",
@@ -430,378 +928,7 @@
      "url": "https://finance.yahoo.com/technology/ai/articles/deepseek-reportedly-targets-250b-valuation-120213782.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-11/deepseek-ipo/"
-  },
-  {
-   "id": "anthropic-ipo",
-   "topic": "Money",
-   "date": "Dec 10",
-   "tier": "ok",
-   "evidence": "Company + press",
-   "disclosure": true,
-   "headline": "Anthropic fell 1.92% to $116.20 Thursday as a key data center partner paused construction",
-   "dek": "About 300 million insider shares can be sold from Dec 15, and the stock joins the Nasdaq-100 on Dec 21.",
-   "facts": [
-    {
-     "stat": "$116.20",
-     "text": "was ANT's Dec 10 close, down 1.92%, after Nscale paused its Anthropic campus; it fell further in overnight trading.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$116.80",
-     "text": "was the Dec 8 close, about 20% above the first close of $97.17 on Nov 19.",
-     "s": [
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "~300M",
-     "text": "insider shares can be sold from Dec 15, the first major unlock. Anthropic joins the Nasdaq-100 before the open on Dec 21.",
-     "s": [
-      4,
-      5
-     ]
-    }
-   ],
-   "open": {
-    "label": "Index pushback",
-    "text": "Reuters reported on Dec 8 that five US state leaders want Anthropic's entry into a major index delayed, citing volatility. Nasdaq names who leaves the Nasdaq-100 after the close on Dec 11.",
-    "s": [
-     3,
-     5
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "ANT, $ per share",
-    "data": [
-     [
-      "IPO",
-      83,
-      "$83",
-      "ctx"
-     ],
-     [
-      "Nov 19",
-      97.17,
-      "$97.17",
-      "ctx"
-     ],
-     [
-      "Dec 8",
-      116.8,
-      "$116.80",
-      "ctx"
-     ],
-     [
-      "Dec 10",
-      116.2,
-      "$116.20",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Benzinga",
-     "kind": "Press",
-     "desc": "Dec 10 close and overnight move",
-     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause"
-    },
-    {
-     "name": "Stock Analysis",
-     "kind": "Data",
-     "desc": "ANT daily closes",
-     "url": "https://stockanalysis.com/stocks/ant/history/"
-    },
-    {
-     "name": "24/7 Wall St.",
-     "kind": "Press",
-     "desc": "ANT and peer prices to Dec 8",
-     "url": "https://247wallst.com/investing/2026/12/08/anthropic-has-jumped-20-since-its-first-close-in-november-giving-it-a-market-value-near-905-billion-can-ant-stock-reach-150-by-2027/"
-    },
-    {
-     "name": "The Motley Fool via Yahoo",
-     "kind": "Press",
-     "desc": "Why the stock fell, unlock date",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html"
-    },
-    {
-     "name": "Nasdaq",
-     "kind": "Company",
-     "desc": "Index announcement, Dec 3",
-     "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-11/anthropic-ipo/"
-  },
-  {
-   "id": "samsung-modexus",
-   "topic": "Money",
-   "date": "Dec 8",
-   "tier": "ok",
-   "evidence": "SEC filing",
-   "headline": "Samsung agrees to buy data center cooling firm Modexus for $14.5B, or $267.35 a share in cash",
-   "dek": "A memory chipmaker is buying into the cooling gear that dense AI data centers need. The deal is expected to close in mid-2027.",
-   "facts": [
-    {
-     "stat": "$14.5B",
-     "text": "is the approximate equity value of the deal, announced Dec 8.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$267.35",
-     "text": "per Modexus share, paid in cash.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Mid-2027",
-     "text": "is when the companies expect the deal to close.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Missing figures",
-    "text": "The announcement gives no premium, debt or Modexus revenue figures, so the price cannot yet be judged against sales. Regulatory approvals are still ahead.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "zone": "Samsung after the deal",
-    "nodes": [
-     "Memory chips",
-     "Modexus cooling"
-    ],
-    "target": "AI data",
-    "target_sub": "centers"
-   },
-   "sources": [
-    {
-     "name": "Modexus 8-K",
-     "kind": "Filing",
-     "desc": "Merger announcement, Dec 8",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-11/samsung-modexus/"
-  },
-  {
-   "id": "gemini-minis",
-   "topic": "Agents",
-   "date": "Dec 9",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "Google rolls out its Gemini agent in Workspace; each team mini gets its own email account",
-   "dek": "Google's office agents act across Gmail, Docs and Drive, putting it up against Microsoft and Anthropic for workplace agents.",
-   "facts": [
-    {
-     "stat": "4 plans",
-     "text": "get it: Business Standard and Plus, Enterprise Standard and Plus. An admin must switch on Gemini Beta; personal and education accounts are left out.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Claude 5.5",
-     "text": "Opus and Sonnet can be switched on by admins alongside Gemini 4 models; OpenAI models were expected in preview a week later.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "0 seats",
-     "text": "Minis do not count as extra paid seats. Each gets its own company email, calendar and storage, with access set by the business.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "Jan 31",
-     "text": "is when higher launch usage limits end. The beta has no service-level agreement.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Price and timing",
-    "text": "Google publishes no separate price for the agent, and reports differ on when the beta began rolling out and how long it will take to reach everyone.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "zone": "Google Workspace",
-    "nodes": [
-     "Gmail, Docs, Drive",
-     "Team minis",
-     "Admin console"
-    ],
-    "target": "Gemini 4",
-    "target_sub": "or Claude 5.5"
-   },
-   "sources": [
-    {
-     "name": "Pasquale Pillitteri",
-     "kind": "Press",
-     "desc": "Launch details from Google's posts",
-     "url": "https://pasqualepillitteri.it/en/news/41164/gemini-agent-minis-workspace-launch"
-    },
-    {
-     "name": "GuruFocus",
-     "kind": "Press",
-     "desc": "Launch report, Dec 9",
-     "url": "https://www.gurufocus.com/news/9248173/alphabet-googl-launches-gemini-ai-agents-and-minis-for-enterprise-teams"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-11/gemini-minis/"
-  },
-  {
-   "id": "kimi-aisi",
-   "topic": "Models",
-   "date": "Dec 8",
-   "tier": "ok",
-   "evidence": "Government test",
-   "disclosure": true,
-   "headline": "UK tests: open-weight Kimi K3.1 Pro solved 3 of 10 cyber-range runs; Claude Mythos 5 solved 2",
-   "dek": "A Chinese model anyone can download now does about as well as a top US model at simulated network attacks, and refused no tasks.",
-   "facts": [
-    {
-     "stat": "3 of 10",
-     "text": "full solves of the 23-step Doing Life range for Kimi K3.1 Pro, against 2 of 10 for Mythos 5 with its safeguards off. Neither solved the harder Zero Energy range.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~$42",
-     "text": "was the average API cost of each of Kimi's four successful runs.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "4-7 months",
-     "text": "was AISI's July estimate of how far open models trail closed ones, down from 6 to 10 months through most of 2025.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Small samples",
-    "text": "With 10 to 12 attempts per range, modest differences cannot be ruled out. The ranges have no active defenders, and exploit writing was not tested.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Doing Life range, full solves out of 10",
-    "max": 10,
-    "data": [
-     [
-      "Kimi K3.1 Pro",
-      3,
-      "3",
-      "main"
-     ],
-     [
-      "Claude Mythos 5",
-      2,
-      "2",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "UK AI Security Institute",
-     "kind": "Data",
-     "desc": "Cyber range results, Dec 8",
-     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-11/kimi-aisi/"
-  },
-  {
-   "id": "exa-series-d",
-   "topic": "Money",
-   "date": "Dec 9",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "Exa, a search engine built for AI agents, raises $500M at a $7B valuation, Fortune reports",
-   "dek": "Its valuation more than tripled in about seven months, a sign of what investors will pay for tools agents use.",
-   "facts": [
-    {
-     "stat": "$7B",
-     "text": "valuation, up from $2.2B at its $250M Series C seven months earlier.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$500M",
-     "text": "Series D led by Menlo Ventures, with TCV, Tiger Global, Madrona and Sapphire Ventures.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "7,000+",
-     "text": "customers, including Amazon Web Services, Cognition, Vercel and Mercor.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No revenue",
-    "text": "Exa did not disclose revenue or how many queries agents send it.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Exa valuation, $B",
-    "data": [
-     [
-      "Series C",
-      2.2,
-      "$2.2B",
-      "ctx"
-     ],
-     [
-      "Series D",
-      7,
-      "$7B",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Fortune",
-     "kind": "Press",
-     "desc": "Exclusive on the round, Dec 9",
-     "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-11/exa-series-d/"
+   "url": "https://receiptswire.com/e/2026-12-12/deepseek-ipo/"
   },
   {
    "id": "spotify-cuts",
@@ -855,97 +982,22 @@
      "url": "https://finance.yahoo.com/media-advertising/articles/spotify-cut-5-workforce-150603654.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-11/spotify-cuts/"
-  },
-  {
-   "id": "ai-job-cuts",
-   "topic": "Jobs",
-   "date": "Dec 4",
-   "tier": "ok",
-   "evidence": "Challenger data, via press",
-   "headline": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
-   "dek": "AI-linked cuts this year are 2.6 times last year's. Government data out Dec 4 showed payrolls slipping by 6,000.",
-   "facts": [
-    {
-     "stat": "75,321",
-     "text": "announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray & Christmas.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "20,992",
-     "text": "of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "142,393",
-     "text": "AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "-6,000",
-     "text": "US payroll change in November in the government's count, with unemployment at 4.0%; September and October were revised down by 78,000 combined.",
-     "s": [
-      3
-     ]
-    }
-   ],
-   "open": {
-    "label": "Plans, not losses",
-    "text": "Challenger counts layoffs employers announce and the reasons they give. It does not track whether the jobs were actually lost or whether AI was the real cause.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "AI-cited US job cuts, January to November",
-    "data": [
-     [
-      "2025",
-      54694,
-      "54,694",
-      "ctx"
-     ],
-     [
-      "2026",
-      142393,
-      "142,393",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "TheStreet Pro",
-     "kind": "Press",
-     "desc": "Summary of Challenger's November report",
-     "url": "https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return"
-    },
-    {
-     "name": "Trend and Ticker",
-     "kind": "Press",
-     "desc": "Challenger November figures, by sector",
-     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs"
-    },
-    {
-     "name": "Bureau of Labor Statistics",
-     "kind": "Data",
-     "desc": "November employment report, Dec 4",
-     "url": "https://www.bls.gov/news.release/empsit.htm"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-11/ai-job-cuts/"
+   "url": "https://receiptswire.com/e/2026-12-12/spotify-cuts/"
   }
  ],
  "brief": [
+  {
+   "id": "gpt-63-astra",
+   "kick": "Models",
+   "big": "$4.40",
+   "line": "GPT-6.3 Astra's cost per agentic coding task in OpenAI's tests, vs $49.98 for Fable 5.2."
+  },
+  {
+   "id": "anthropic-risk",
+   "kick": "Models",
+   "big": "January",
+   "line": "Earliest start for Anthropic's next pretraining run, after it raised its own risk ratings."
+  },
   {
    "id": "broadcom-q4",
    "kick": "Chips",
@@ -955,35 +1007,17 @@
   {
    "id": "nscale-pause",
    "kick": "Money",
-   "big": "$45B",
-   "line": "Anthropic's compute deal behind the West Virginia campus Nscale just paused."
+   "big": "-40%",
+   "line": "Bloomberg Intelligence's cut to neocloud spending through 2030, as Nscale pauses."
   },
   {
-   "id": "nvidia-10q",
-   "kick": "Chips",
-   "big": "Lifetime",
-   "line": "Nvidia will keep ownership of systems it supplies to regional clouds abroad."
-  },
-  {
-   "id": "chip-curbs",
-   "kick": "Chips",
-   "big": "197-224",
-   "line": "House vote that stalled the defense bill and its three China chip curbs."
-  },
-  {
-   "id": "deepseek-ipo",
+   "id": "anthropic-ipo",
    "kick": "Money",
-   "big": "~$250B",
-   "line": "DeepSeek's reported target value for a Shanghai IPO, nearly triple October's."
+   "big": "5 in, 5 out",
+   "line": "Nasdaq-100 changes for Dec 21: Anthropic joins, CoreWeave leaves."
   }
  ],
  "coming": [
-  [
-   "Fri",
-   "Dec 11",
-   "Nasdaq names Nasdaq-100 changes",
-   "anthropic-ipo"
-  ],
   [
    "Mon",
    "Dec 14",
@@ -1005,7 +1039,7 @@
   [
    "Mon",
    "Dec 21",
-   "Anthropic joins the Nasdaq-100",
+   "Nasdaq-100 changes take effect",
    "anthropic-ipo"
   ]
  ]
