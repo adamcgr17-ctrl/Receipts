@@ -1,0 +1,1162 @@
+{
+ "date": "2026-12-14",
+ "published_at": "2026-12-14T05:47-06:00",
+ "url": "https://receiptswire.com/e/2026-12-14/",
+ "stories": [
+  {
+   "id": "ercot-audit",
+   "topic": "Chips",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Filing + press",
+   "headline": "Two-thirds of 429 planned Texas data center and crypto sites lack a customer, ERCOT finds",
+   "dek": "The projects asked for 177 GW, nearly double the Texas grid's record peak, so much of the AI power rush may never get built.",
+   "facts": [
+    {
+     "stat": "177 GW",
+     "text": "of grid capacity was requested by the 429 data center and crypto-mining projects that answered ERCOT's audit.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "91 GW",
+     "text": "is the Texas grid's all-time peak demand, set this summer, so the requests are nearly double it.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "35% vs 11%",
+     "text": "of large and medium loads, respectively, have an end user under contract; overall about two-thirds do not.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "18",
+     "text": "projects totaling 11,237 MW were disqualified in ERCOT's separate eligibility check, while 344 projects with 180,072 MW qualified.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "What gets built",
+    "text": "ERCOT says not every project will be built as planned. Texas regulators discuss the reports on Dec 17, and the interconnection study resumes in January.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Texas grid, GW",
+    "data": [
+     [
+      "Requested by audited projects",
+      177,
+      "177 GW",
+      "main"
+     ],
+     [
+      "Record peak demand",
+      91,
+      "91 GW",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Utility Dive",
+     "kind": "Press",
+     "desc": "Report on ERCOT's customer audit",
+     "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+    },
+    {
+     "name": "ERCOT",
+     "kind": "Filing",
+     "desc": "Cover letter to the PUC, Batch Zero audit",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/ercot-audit/"
+  },
+  {
+   "id": "openai-targets",
+   "topic": "Money",
+   "date": "Dec 11",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "OpenAI fell 42% short of its business revenue goal and stalled near $50B a year, WSJ reports",
+   "dek": "The company that anchors much of the AI compute buildout missed most of its November targets, according to figures the WSJ saw.",
+   "facts": [
+    {
+     "stat": "42%",
+     "text": "is how far OpenAI fell short of its fourth-quarter goal for business product revenue, per figures seen by the Wall Street Journal.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "~$50B",
+     "text": "was annualized revenue at the end of November, flat for two months and about 20% below OpenAI's internal goal.",
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "stat": "1% vs 6%",
+     "text": "was November's month-over-month growth in corporate sales versus consumer; spending by GitHub, Jane Street and OpenRouter fell sharply.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$750B",
+     "text": "of computing capacity is what OpenAI has committed to buy before the decade ends.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Can Astra turn it around",
+    "text": "OpenAI did not comment on the new figures in these reports. Sam Altman said people did not like parts of GPT-6.2, and the company is betting on GPT-6.3 Astra, released Dec 11.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Shortfall vs OpenAI's internal goals, per WSJ",
+    "max": 50,
+    "data": [
+     [
+      "Business product revenue, Q4",
+      42,
+      "42%",
+      "main"
+     ],
+     [
+      "Annualized revenue, Nov",
+      20,
+      "~20%",
+      "ctx"
+     ],
+     [
+      "Ad revenue",
+      20,
+      "~20%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Gizmodo",
+     "kind": "Press",
+     "desc": "Summary of the WSJ figures",
+     "url": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109"
+    },
+    {
+     "name": "TechCrunch",
+     "kind": "Press",
+     "desc": "November growth by segment, per WSJ",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "Dec 4 report on the $50B run rate",
+     "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/openai-targets/"
+  },
+  {
+   "id": "spacex-arizona",
+   "topic": "Chips",
+   "date": "Dec 9",
+   "tier": "ok",
+   "evidence": "County vote + press",
+   "headline": "Arizona county advances SpaceX's $50B, 6 GW Colossus 3 campus in a 7-2 vote",
+   "dek": "One AI campus would draw about a fifth of Arizona's current generating capacity, and the local fight over power and water is not over.",
+   "facts": [
+    {
+     "stat": "7-2",
+     "text": "was the Cochise County planning and zoning commission's vote for a land-use permit, after a meeting of nearly 10 hours.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "~20%",
+     "text": "of Arizona's current generating capacity is what the 6 GW campus would use, about the power for 4.5 million homes.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$430M+",
+     "text": "a year in fees is what SpaceX pledged, along with 1,000 jobs and a promise that local co-op members will not subsidize its costs.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "20,000 gal",
+     "text": "a day is the county's proposed water cap; a commissioner questioned whether the county has authority to enforce it under state law.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not final yet",
+    "text": "The county still needs a binding development agreement before a building permit, and state and federal reviews remain. Arizona's attorney general has pushed for more transparency.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "share",
+    "pct": 20,
+    "a": "Colossus 3, 6 GW",
+    "b": "Rest of Arizona's capacity"
+   },
+   "sources": [
+    {
+     "name": "Arizona's Family",
+     "kind": "Press",
+     "desc": "Vote, power, fees and jobs",
+     "url": "https://www.azfamily.com/2026/12/11/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"
+    },
+    {
+     "name": "KJZZ",
+     "kind": "Press",
+     "desc": "Meeting report, water cap, next steps",
+     "url": "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/spacex-arizona/"
+  },
+  {
+   "id": "gpt-63-astra",
+   "topic": "Models",
+   "date": "Dec 11",
+   "tier": "ok",
+   "evidence": "Company + data",
+   "disclosure": true,
+   "headline": "Independent tests put GPT-6.3 Astra a point behind Fable 5.2 at under a quarter of the cost",
+   "dek": "Artificial Analysis scores it 64 on its Intelligence Index against 65 for Fable 5.2. Prices stay at $8 in and $40 out per million tokens.",
+   "facts": [
+    {
+     "stat": "64 vs 65",
+     "text": "is GPT-6.3 Astra's Artificial Analysis Intelligence Index score at max effort against Claude Fable 5.2; Gemini 4 Neon scores 62 and Claude Opus 5.5 59.",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "$6.13",
+     "text": "per index task for Astra against $26.54 for Fable 5.2, under a quarter of the cost (derived from those two figures).",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "83%",
+     "text": "on Artificial Analysis's Terminal-Bench-Science, the top score, ahead of GPT-6.2 Astra at 78%.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "64%",
+     "text": "hallucination rate on AA-Omniscience, higher than Fable 5.2's 59%.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not ahead everywhere",
+    "text": "On Artificial Analysis's coding agent index, Codex with Astra scores 55, behind Claude Code with Fable 5.2 at 58 and Gemini's Antigravity CLI at 59.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Cost per Intelligence Index task, Artificial Analysis",
+    "data": [
+     [
+      "GPT-6.2 Astra",
+      4.0,
+      "$4.00",
+      "ctx"
+     ],
+     [
+      "GPT-6.3 Astra",
+      6.13,
+      "$6.13",
+      "main"
+     ],
+     [
+      "Claude Fable 5.2",
+      26.54,
+      "$26.54",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "OpenAI",
+     "kind": "Company",
+     "desc": "GPT-6.3 Astra launch post, Dec 11",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "name": "OfficeChai",
+     "kind": "Press",
+     "desc": "Artificial Analysis results, in detail",
+     "url": "https://officechai.com/ai/gpt-6-3-astra-places-second-behind-fable-5-2-on-artificial-analysis-intelligence-index/"
+    },
+    {
+     "name": "Trending Topics",
+     "kind": "Press",
+     "desc": "Index scores and cost per task",
+     "url": "https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/gpt-63-astra/"
+  },
+  {
+   "id": "broadcom-q4",
+   "topic": "Chips",
+   "date": "Dec 9",
+   "tier": "ok",
+   "evidence": "Company + SEC",
+   "headline": "Broadcom's quarterly revenue nearly doubles to $35.4B as AI chip sales reach $22.3B",
+   "dek": "It guides to $38.7B next quarter, double a year earlier, with $26.0B of that from AI chips.",
+   "facts": [
+    {
+     "stat": "$35.4B",
+     "text": "was revenue in the quarter ended Nov 1, up 97% from $18.0B a year earlier.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$22.3B",
+     "text": "came from AI semiconductors, up 245% from a year earlier, according to CEO Hock Tan.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$38.7B",
+     "text": "is the revenue guide for the current quarter, double a year earlier, including $26.0B of AI chip sales.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$106.5B",
+     "text": "was revenue for fiscal 2026, up 67%. The quarterly dividend rises 11% to $0.72 a share.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who is buying",
+    "text": "The release does not break AI revenue down by customer, so it does not show how much depends on a few large buyers.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Broadcom quarterly revenue, $B",
+    "data": [
+     [
+      "Q4 FY25",
+      18.0,
+      "$18.0B",
+      "ctx"
+     ],
+     [
+      "Q4 FY26",
+      35.4,
+      "$35.4B",
+      "main"
+     ],
+     [
+      "Q1 FY27 guide",
+      38.7,
+      "$38.7B",
+      "guide"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Broadcom",
+     "kind": "Company",
+     "desc": "Q4 and fiscal 2026 results, Dec 9",
+     "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+    },
+    {
+     "name": "Broadcom 8-K",
+     "kind": "Filing",
+     "desc": "Results exhibit filed with the SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/broadcom-q4/"
+  },
+  {
+   "id": "anthropic-ipo",
+   "topic": "Money",
+   "date": "Dec 11",
+   "tier": "ok",
+   "evidence": "Company + press",
+   "disclosure": true,
+   "headline": "Nasdaq drops CoreWeave and four others from the Nasdaq-100 as Anthropic and four join",
+   "dek": "The changes take effect Dec 21. Index funds tracking it hold over $800B, and about 300M Anthropic insider shares can sell from Dec 15.",
+   "facts": [
+    {
+     "stat": "5 in, 5 out",
+     "text": "Anthropic, GM, Hilton, Kimberly-Clark and Medline join; Alnylam, CoreWeave, DexCom, Microchip and Old Dominion leave, Nasdaq said Dec 11.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$800B+",
+     "text": "is held in more than 200 products that track the index, per Nasdaq. J.P. Morgan estimated about $12.7B of buying in Anthropic.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$121.64",
+     "text": "was ANT's Dec 11 close, up 4.68%, a day after it fell 1.92% when Nscale paused its Anthropic campus.",
+     "s": [
+      3,
+      6
+     ]
+    },
+    {
+     "stat": "~300M",
+     "text": "insider shares can be sold from Dec 15, the first major unlock.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Index pushback",
+    "text": "Reuters reported on Dec 8 that five US state leaders want Anthropic's entry into a major index delayed, citing volatility. Nasdaq went ahead under its Fast Entry rule.",
+    "s": [
+     1,
+     5
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "ANT, $ per share",
+    "data": [
+     [
+      "IPO",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Dec 8",
+      116.8,
+      "$116.80",
+      "ctx"
+     ],
+     [
+      "Dec 10",
+      116.2,
+      "$116.20",
+      "ctx"
+     ],
+     [
+      "Dec 11",
+      121.64,
+      "$121.64",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Nasdaq",
+     "kind": "Company",
+     "desc": "Annual reconstitution, Dec 11",
+     "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+    },
+    {
+     "name": "BeInCrypto",
+     "kind": "Press",
+     "desc": "J.P. Morgan buying estimate, Dec 4",
+     "url": "https://beincrypto.com/anthropic-nasdaq-100-ant-stock-falling/"
+    },
+    {
+     "name": "Benzinga",
+     "kind": "Press",
+     "desc": "Dec 10 close and overnight move",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause"
+    },
+    {
+     "name": "The Motley Fool via Yahoo",
+     "kind": "Press",
+     "desc": "Why the stock fell, unlock date",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "ANT and peer prices to Dec 8",
+     "url": "https://247wallst.com/investing/2026/12/08/anthropic-has-jumped-20-since-its-first-close-in-november-giving-it-a-market-value-near-905-billion-can-ant-stock-reach-150-by-2027/"
+    },
+    {
+     "name": "The Coin Republic",
+     "kind": "Press",
+     "desc": "ANT's Dec 11 close",
+     "url": "https://www.thecoinrepublic.com/2026/12/12/anthropic-stock-closes-at-12164-as-sacks-criticizes-ai-lobbying/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/anthropic-ipo/"
+  },
+  {
+   "id": "mercor-google",
+   "topic": "Money",
+   "date": "Dec 11",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Google pauses work with $20B data labeler Mercor, one of its biggest customers, Forbes reports",
+   "dek": "Labs depend on a few data vendors to train models, and a lost anchor customer tests how durable that business is.",
+   "facts": [
+    {
+     "stat": "$20B",
+     "text": "is Mercor's valuation; it has raised about $1.2 billion and reached a $3 billion revenue run rate in November.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2",
+     "text": "unnamed sources told Forbes about the pause; Google declined to comment and Mercor does not comment on customers.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "<1%",
+     "text": "of Mercor's revenue comes from China, its CEO said, as the company winds down work with Chinese customers.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Why Google stopped",
+    "text": "A source told Forbes the pause is not related to Mercor's China business, which rivals had accused of helping Chinese labs distill US models. Mercor called those claims false.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Mercor, $B, per Forbes",
+    "data": [
+     [
+      "Raised",
+      1.2,
+      "$1.2B",
+      "ctx"
+     ],
+     [
+      "Run rate",
+      3,
+      "$3B",
+      "ctx"
+     ],
+     [
+      "Valuation",
+      20,
+      "$20B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Forbes",
+     "kind": "Press",
+     "desc": "First report of the pause",
+     "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+    },
+    {
+     "name": "TechCrunch",
+     "kind": "Press",
+     "desc": "Follow-up with the China dispute",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/mercor-google/"
+  },
+  {
+   "id": "nscale-pause",
+   "topic": "Money",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Company + press",
+   "disclosure": true,
+   "headline": "Nscale pauses work on the West Virginia campus behind a $45B Anthropic compute deal",
+   "dek": "The neocloud says financing is not yet secured and expects to restart in Q1 2027. It also dropped a $1.65B acquisition.",
+   "facts": [
+    {
+     "stat": "$45B",
+     "text": "is Anthropic's six-year contract for compute from the first part of the Monarch campus; Bloomberg reports Anthropic can walk away if delivery is late.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Q1 2027",
+     "text": "is when Nscale expects to close financing and resume building. It is winding down work in stages and keeping essential crews.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$30B+",
+     "text": "is what Nscale expects to spend to finish the campus, per IPO paperwork cited by Bloomberg. Its debt is $5.5B.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "-40%",
+     "text": "is how much Bloomberg Intelligence cut its 2027 to 2030 neocloud spending forecast on Dec 7, to $754.8B from $1.27T, citing financing and permits.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Financing deadline",
+    "text": "The FT reports Nscale has until February to secure construction and GPU financing and is talking to Nvidia about a credit backstop. Neither report includes a comment from Anthropic.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Nscale's Monarch campus, $B",
+    "data": [
+     [
+      "Anthropic contract",
+      45,
+      "$45B",
+      "main"
+     ],
+     [
+      "Cost to finish (min.)",
+      30,
+      "$30B+",
+      "ctx"
+     ],
+     [
+      "Nscale debt",
+      5.5,
+      "$5.5B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "kind": "Press",
+     "desc": "Pause, statement, stock moves, Dec 10",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Deal terms and Anyscale exit, Dec 10",
+     "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+    },
+    {
+     "name": "Data Center Dynamics",
+     "kind": "Press",
+     "desc": "Bloomberg Intelligence forecast cut, Dec 7",
+     "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/nscale-pause/"
+  },
+  {
+   "id": "newsom-ai-order",
+   "topic": "Models",
+   "date": "Dec 11",
+   "tier": "ok",
+   "evidence": "Official order",
+   "headline": "Newsom orders California agencies to prepare AI shutdown rules and limits on self-improving AI",
+   "dek": "The order sets no binding limits yet. It readies agencies for bills that would make frontier developers test and slow down risky systems.",
+   "facts": [
+    {
+     "stat": "N-16-26",
+     "text": "was signed Dec 11. It tells Cal OES to issue guidance on containment protocols so the state could order an emergency shutdown of a large frontier developer's model.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "RSI",
+     "text": "metrics: GovOps must draft measures of automated AI research to inform debate on capping recursive self-improvement. The order sets no numeric cap.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "72 hours",
+     "text": "is the deadline for California's Department of Technology to tell state entities to retire weak encryption for AI- and quantum-resistant methods.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2 bills",
+     "text": "AB 1 and SB 27, introduced Dec 7, would require frontier developers to test powerful systems and accept independent oversight. Neither is law.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "No dates for the rules",
+    "text": "Apart from the encryption step, the order sets no deadlines, and it names no companies or model thresholds.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "California agencies",
+    "nodes": [
+     "RSI metrics",
+     "Shutdown protocols",
+     "Encryption upgrade"
+    ],
+    "target": "Bills",
+    "target_sub": "AB 1, SB 27"
+   },
+   "sources": [
+    {
+     "name": "State of California",
+     "kind": "Filing",
+     "desc": "Executive order N-16-26, signed",
+     "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+    },
+    {
+     "name": "StateScoop",
+     "kind": "Press",
+     "desc": "What the order does and the pending bills",
+     "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/newsom-ai-order/"
+  },
+  {
+   "id": "nvidia-10q",
+   "topic": "Chips",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Company + SEC",
+   "headline": "Nvidia will keep ownership of systems it supplies to regional clouds, Huang tells lawmakers",
+   "dek": "The change follows a 10-Q that found controls not effective. Nvidia says it wants to see where every system is and who uses it.",
+   "facts": [
+    {
+     "stat": "Lifetime",
+     "text": "ownership: Nvidia will supply complete systems to non-US regional cloud providers and keep them for their useful life, per remarks it shared.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "$115.8B",
+     "text": "was revenue in the quarter ended Oct 25, up from $57.0B a year earlier, in the 10-Q filed Dec 9.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2",
+     "text": "material weaknesses, including senior managers not reporting relationships as policy requires.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "4",
+     "text": "agencies are investigating, per the filing as reported: the SEC, Justice, Commerce and state authorities.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Size of fines unknown",
+    "text": "Nvidia says export fines are reasonably possible and could be material but gives no estimate. It has not said how many systems or customers the new model covers.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Regional cloud data center",
+    "nodes": [
+     "Owned by Nvidia",
+     "Tracked for life"
+    ],
+    "target": "Users",
+    "target_sub": "seen by Nvidia"
+   },
+   "sources": [
+    {
+     "name": "Nvidia 10-Q",
+     "kind": "Filing",
+     "desc": "Quarterly report, filed Dec 9",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "name": "Investing.com",
+     "kind": "Press",
+     "desc": "Filing summary, Dec 9",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+    },
+    {
+     "name": "OPB / NPR",
+     "kind": "Press",
+     "desc": "Huang's House testimony, Dec 10",
+     "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/nvidia-10q/"
+  },
+  {
+   "id": "anthropic-risk",
+   "topic": "Models",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Company",
+   "disclosure": true,
+   "headline": "Anthropic raises its misalignment risk rating and delays its next pretraining run to January",
+   "dek": "The lab says its internal Model 7 is more capable than expected, and it now calls the risk from automated AI research uncertain.",
+   "facts": [
+    {
+     "stat": "Low",
+     "text": "is the new rating for catastrophic misalignment risk, up from very low in the August Risk Report; Anthropic says no specific incident caused it.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Uncertain",
+     "text": "is the new rating for risk from automated AI research, up from low. Anthropic says it no longer can confidently call it low but does not think medium is warranted.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "January",
+     "text": "is the earliest date for pretraining the next frontier model, and it could slip further. Smaller research runs and post-training continue.",
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "stat": "14 days",
+     "text": "is a waiting period Anthropic is testing before new frontier models are used for capabilities research. It did not apply to Model 7.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "What Model 7 can do",
+    "text": "Model 7 is not released, and the update does not publish the evaluation results behind the new ratings. Anthropic says a full Risk Report will follow in the coming months.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Before a bigger run",
+    "nodes": [
+     "Risk assessment",
+     "RSO sign-off",
+     "Secure clusters"
+    ],
+    "target": "Pretrain",
+    "target_sub": "from January"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Risk Report updates, Dec 10",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "name": "Quartz",
+     "kind": "Press",
+     "desc": "Report on the update, Dec 11",
+     "url": "https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126"
+    },
+    {
+     "name": "Interesting Engineering",
+     "kind": "Press",
+     "desc": "Report on the update, Dec 10",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/anthropic-risk/"
+  },
+  {
+   "id": "agent-crypto-payments",
+   "topic": "Agents",
+   "date": "Dec 11",
+   "tier": "warn",
+   "evidence": "Press + data",
+   "headline": "AI agents made 68.3M crypto payments in Q3 worth $3.7M, about 5 cents each",
+   "dek": "Agent payments on blockchains are numerous but tiny, and much of the activity may not come from real agents.",
+   "facts": [
+    {
+     "stat": "68.3M",
+     "text": "blockchain payments by agents in the third quarter, worth $3.7M in total, about 5 cents on average.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$238K",
+     "text": "of x402 volume on Black Friday, per DefiLlama, inside the prior week's range of $123K to $247K a day.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "0.6-7.5%",
+     "text": "of screened x402 commerce came from actual AI agents, TRM Labs estimated in September.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "<1%",
+     "text": "of Black Friday purchases in an Accertify sample were made by bots, though agents placed orders at 55% of retailers.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much is real",
+    "text": "Estimates of genuine agent use range from 0.6% to 7.5%, and a Coinbase manager put gamed x402 transactions at 25% to 30% in August.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "x402 daily volume, $K, per DefiLlama",
+    "data": [
+     [
+      "Week low",
+      123,
+      "$123K",
+      "ctx"
+     ],
+     [
+      "Week high",
+      247,
+      "$247K",
+      "ctx"
+     ],
+     [
+      "Black Friday",
+      238,
+      "$238K",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "kind": "Press",
+     "desc": "Agent crypto payments in 2026, with data",
+     "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/agent-crypto-payments/"
+  },
+  {
+   "id": "spotify-cuts",
+   "topic": "Jobs",
+   "date": "Dec 9",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "Spotify cuts about 400 jobs, 5% of staff, as its co-CEOs point to AI",
+   "dek": "About 250 more roles may be affected in 2027, and the company expects further cuts next year.",
+   "facts": [
+    {
+     "stat": "~400",
+     "text": "jobs, about 5% of the workforce, the co-CEOs told staff on Dec 9.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~250",
+     "text": "roles may be affected in 2027 by proposed changes in some countries.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$5.4B",
+     "text": "was third-quarter revenue, up 16%, with premium subscribers up 9% to 306 million: the cuts come during growth.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much is AI",
+    "text": "The co-CEOs called AI the biggest shift since piracy and the move to mobile, but did not say how many roles AI replaces.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 5,
+    "big": "5%",
+    "label": "of Spotify's workforce, about 400 people"
+   },
+   "sources": [
+    {
+     "name": "UPI via Yahoo Finance",
+     "kind": "Press",
+     "desc": "Report on the staff memo, Dec 9",
+     "url": "https://finance.yahoo.com/media-advertising/articles/spotify-cut-5-workforce-150603654.html"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/spotify-cuts/"
+  }
+ ],
+ "brief": [
+  {
+   "id": "ercot-audit",
+   "kick": "Chips",
+   "big": "177 GW",
+   "line": "Requested by Texas data center projects, two-thirds of them with no customer signed."
+  },
+  {
+   "id": "openai-targets",
+   "kick": "Money",
+   "big": "-42%",
+   "line": "OpenAI's shortfall on its Q4 business revenue goal, per the WSJ."
+  },
+  {
+   "id": "spacex-arizona",
+   "kick": "Chips",
+   "big": "6 GW",
+   "line": "SpaceX's Arizona campus clears a county vote; it would use about a fifth of the state's capacity."
+  },
+  {
+   "id": "gpt-63-astra",
+   "kick": "Models",
+   "big": "64 vs 65",
+   "line": "GPT-6.3 Astra trails Fable 5.2 by a point in independent tests, at under a quarter of the cost."
+  },
+  {
+   "id": "anthropic-ipo",
+   "kick": "Money",
+   "big": "$121.64",
+   "line": "ANT's Friday close, before insider shares unlock Dec 15 and it joins the Nasdaq-100 Dec 21."
+  }
+ ],
+ "coming": [
+  [
+   "Mon",
+   "Dec 14",
+   "Oracle reports quarterly results",
+   "openai-targets"
+  ],
+  [
+   "Tue",
+   "Dec 15",
+   "About 300M Anthropic shares can unlock",
+   "anthropic-ipo"
+  ],
+  [
+   "Thu",
+   "Dec 17",
+   "Texas regulators discuss the ERCOT audit",
+   "ercot-audit"
+  ],
+  [
+   "Thu",
+   "Dec 17",
+   "Micron reports quarterly results",
+   "broadcom-q4"
+  ],
+  [
+   "Thu",
+   "Dec 17",
+   "Lutnick testifies to Senate Banking",
+   "nvidia-10q"
+  ],
+  [
+   "Mon",
+   "Dec 21",
+   "Nasdaq-100 changes take effect",
+   "anthropic-ipo"
+  ]
+ ]
+}

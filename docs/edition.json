@@ -1,8 +1,88 @@
 {
- "date": "2026-12-13",
- "published_at": "2026-12-13T05:54-06:00",
- "url": "https://receiptswire.com/e/2026-12-13/",
+ "date": "2026-12-14",
+ "published_at": "2026-12-14T05:47-06:00",
+ "url": "https://receiptswire.com/e/2026-12-14/",
  "stories": [
+  {
+   "id": "ercot-audit",
+   "topic": "Chips",
+   "date": "Dec 10",
+   "tier": "ok",
+   "evidence": "Filing + press",
+   "headline": "Two-thirds of 429 planned Texas data center and crypto sites lack a customer, ERCOT finds",
+   "dek": "The projects asked for 177 GW, nearly double the Texas grid's record peak, so much of the AI power rush may never get built.",
+   "facts": [
+    {
+     "stat": "177 GW",
+     "text": "of grid capacity was requested by the 429 data center and crypto-mining projects that answered ERCOT's audit.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "91 GW",
+     "text": "is the Texas grid's all-time peak demand, set this summer, so the requests are nearly double it.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "35% vs 11%",
+     "text": "of large and medium loads, respectively, have an end user under contract; overall about two-thirds do not.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "18",
+     "text": "projects totaling 11,237 MW were disqualified in ERCOT's separate eligibility check, while 344 projects with 180,072 MW qualified.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "What gets built",
+    "text": "ERCOT says not every project will be built as planned. Texas regulators discuss the reports on Dec 17, and the interconnection study resumes in January.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Texas grid, GW",
+    "data": [
+     [
+      "Requested by audited projects",
+      177,
+      "177 GW",
+      "main"
+     ],
+     [
+      "Record peak demand",
+      91,
+      "91 GW",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Utility Dive",
+     "kind": "Press",
+     "desc": "Report on ERCOT's customer audit",
+     "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+    },
+    {
+     "name": "ERCOT",
+     "kind": "Filing",
+     "desc": "Cover letter to the PUC, Batch Zero audit",
+     "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/ercot-audit/"
+  },
   {
    "id": "openai-targets",
    "topic": "Money",
@@ -96,7 +176,76 @@
      "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/openai-targets/"
+   "url": "https://receiptswire.com/e/2026-12-14/openai-targets/"
+  },
+  {
+   "id": "spacex-arizona",
+   "topic": "Chips",
+   "date": "Dec 9",
+   "tier": "ok",
+   "evidence": "County vote + press",
+   "headline": "Arizona county advances SpaceX's $50B, 6 GW Colossus 3 campus in a 7-2 vote",
+   "dek": "One AI campus would draw about a fifth of Arizona's current generating capacity, and the local fight over power and water is not over.",
+   "facts": [
+    {
+     "stat": "7-2",
+     "text": "was the Cochise County planning and zoning commission's vote for a land-use permit, after a meeting of nearly 10 hours.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "~20%",
+     "text": "of Arizona's current generating capacity is what the 6 GW campus would use, about the power for 4.5 million homes.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$430M+",
+     "text": "a year in fees is what SpaceX pledged, along with 1,000 jobs and a promise that local co-op members will not subsidize its costs.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "20,000 gal",
+     "text": "a day is the county's proposed water cap; a commissioner questioned whether the county has authority to enforce it under state law.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not final yet",
+    "text": "The county still needs a binding development agreement before a building permit, and state and federal reviews remain. Arizona's attorney general has pushed for more transparency.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "share",
+    "pct": 20,
+    "a": "Colossus 3, 6 GW",
+    "b": "Rest of Arizona's capacity"
+   },
+   "sources": [
+    {
+     "name": "Arizona's Family",
+     "kind": "Press",
+     "desc": "Vote, power, fees and jobs",
+     "url": "https://www.azfamily.com/2026/12/11/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"
+    },
+    {
+     "name": "KJZZ",
+     "kind": "Press",
+     "desc": "Meeting report, water cap, next steps",
+     "url": "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/spacex-arizona/"
   },
   {
    "id": "gpt-63-astra",
@@ -190,7 +339,7 @@
      "url": "https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/gpt-63-astra/"
+   "url": "https://receiptswire.com/e/2026-12-14/gpt-63-astra/"
   },
   {
    "id": "broadcom-q4",
@@ -277,7 +426,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/broadcom-q4/"
+   "url": "https://receiptswire.com/e/2026-12-14/broadcom-q4/"
   },
   {
    "id": "anthropic-ipo",
@@ -396,7 +545,88 @@
      "url": "https://www.thecoinrepublic.com/2026/12/12/anthropic-stock-closes-at-12164-as-sacks-criticizes-ai-lobbying/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/anthropic-ipo/"
+   "url": "https://receiptswire.com/e/2026-12-14/anthropic-ipo/"
+  },
+  {
+   "id": "mercor-google",
+   "topic": "Money",
+   "date": "Dec 11",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Google pauses work with $20B data labeler Mercor, one of its biggest customers, Forbes reports",
+   "dek": "Labs depend on a few data vendors to train models, and a lost anchor customer tests how durable that business is.",
+   "facts": [
+    {
+     "stat": "$20B",
+     "text": "is Mercor's valuation; it has raised about $1.2 billion and reached a $3 billion revenue run rate in November.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2",
+     "text": "unnamed sources told Forbes about the pause; Google declined to comment and Mercor does not comment on customers.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "<1%",
+     "text": "of Mercor's revenue comes from China, its CEO said, as the company winds down work with Chinese customers.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Why Google stopped",
+    "text": "A source told Forbes the pause is not related to Mercor's China business, which rivals had accused of helping Chinese labs distill US models. Mercor called those claims false.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Mercor, $B, per Forbes",
+    "data": [
+     [
+      "Raised",
+      1.2,
+      "$1.2B",
+      "ctx"
+     ],
+     [
+      "Run rate",
+      3,
+      "$3B",
+      "ctx"
+     ],
+     [
+      "Valuation",
+      20,
+      "$20B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Forbes",
+     "kind": "Press",
+     "desc": "First report of the pause",
+     "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+    },
+    {
+     "name": "TechCrunch",
+     "kind": "Press",
+     "desc": "Follow-up with the China dispute",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-14/mercor-google/"
   },
   {
    "id": "nscale-pause",
@@ -490,7 +720,7 @@
      "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/nscale-pause/"
+   "url": "https://receiptswire.com/e/2026-12-14/nscale-pause/"
   },
   {
    "id": "newsom-ai-order",
@@ -563,7 +793,7 @@
      "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/newsom-ai-order/"
+   "url": "https://receiptswire.com/e/2026-12-14/newsom-ai-order/"
   },
   {
    "id": "nvidia-10q",
@@ -641,153 +871,7 @@
      "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/nvidia-10q/"
-  },
-  {
-   "id": "cma-meta-agents",
-   "topic": "Agents",
-   "date": "Dec 9",
-   "tier": "ok",
-   "evidence": "Regulator",
-   "headline": "UK regulator opens probe into Meta limiting rival AI agents on WhatsApp",
-   "dek": "The CMA may order Meta to restore earlier terms for rival agents while it investigates whether Meta favors its own agent.",
-   "facts": [
-    {
-     "stat": "Dec 9",
-     "text": "the CMA opened a Competition Act case into whether Meta abuses a dominant position by restricting, and in some cases withdrawing, third-party AI agents' access to WhatsApp.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "Nov 23",
-     "text": "is when Meta's own agent, Muse, launched in the UK; the CMA is also concerned about its prominent placement in WhatsApp.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Interim",
-     "text": "measures are on the table: Meta would have to offer the earlier terms and let other agents run on WhatsApp during the probe.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No timetable",
-    "text": "Meta can respond before any interim order, and the CMA gives no date for a decision. It has made no finding.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "zone": "WhatsApp in the UK",
-    "nodes": [
-     "Meta's Muse",
-     "Rival AI agents"
-    ],
-    "target": "CMA",
-    "target_sub": "interim order?"
-   },
-   "sources": [
-    {
-     "name": "Competition and Markets Authority",
-     "kind": "Filing",
-     "desc": "Announcement of the investigation",
-     "url": "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
-    },
-    {
-     "name": "CMA case page",
-     "kind": "Filing",
-     "desc": "Case record and updates",
-     "url": "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-13/cma-meta-agents/"
-  },
-  {
-   "id": "exa-series-d",
-   "topic": "Money",
-   "date": "Dec 9",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "Exa raises $500M at a $7B valuation for search built for AI agents",
-   "dek": "The value of a search engine built for AI agents to call tripled in seven months.",
-   "facts": [
-    {
-     "stat": "$500M",
-     "text": "Series D led by Menlo Ventures, with TCV, Tiger Global, Evantic Capital and Sapphire Ventures.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$7B",
-     "text": "valuation, up from $2.2B in its $250M Series C in May.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "8,000",
-     "text": "companies and more than a million developers build on Exa, CEO Will Bryk said.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No revenue figure",
-    "text": "Exa has not disclosed revenue, so the valuation cannot be compared with sales.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Exa valuation, $B",
-    "data": [
-     [
-      "Sep 2025",
-      0.7,
-      "$0.7B",
-      "ctx"
-     ],
-     [
-      "May 2026",
-      2.2,
-      "$2.2B",
-      "ctx"
-     ],
-     [
-      "Dec 2026",
-      7,
-      "$7B",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "SiliconANGLE",
-     "kind": "Press",
-     "desc": "Round details and CEO interview",
-     "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/"
-    },
-    {
-     "name": "FourWeekMBA",
-     "kind": "Press",
-     "desc": "Round history",
-     "url": "https://fourweekmba.com/ai-exa-raises-500m-at-7b-3-2x-its-price-seven-months-ago/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-13/exa-series-d/"
+   "url": "https://receiptswire.com/e/2026-12-14/nvidia-10q/"
   },
   {
    "id": "anthropic-risk",
@@ -869,7 +953,7 @@
      "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/anthropic-risk/"
+   "url": "https://receiptswire.com/e/2026-12-14/anthropic-risk/"
   },
   {
    "id": "agent-crypto-payments",
@@ -948,7 +1032,7 @@
      "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/agent-crypto-payments/"
+   "url": "https://receiptswire.com/e/2026-12-14/agent-crypto-payments/"
   },
   {
    "id": "spotify-cuts",
@@ -1002,10 +1086,16 @@
      "url": "https://finance.yahoo.com/media-advertising/articles/spotify-cut-5-workforce-150603654.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-13/spotify-cuts/"
+   "url": "https://receiptswire.com/e/2026-12-14/spotify-cuts/"
   }
  ],
  "brief": [
+  {
+   "id": "ercot-audit",
+   "kick": "Chips",
+   "big": "177 GW",
+   "line": "Requested by Texas data center projects, two-thirds of them with no customer signed."
+  },
   {
    "id": "openai-targets",
    "kick": "Money",
@@ -1013,22 +1103,16 @@
    "line": "OpenAI's shortfall on its Q4 business revenue goal, per the WSJ."
   },
   {
+   "id": "spacex-arizona",
+   "kick": "Chips",
+   "big": "6 GW",
+   "line": "SpaceX's Arizona campus clears a county vote; it would use about a fifth of the state's capacity."
+  },
+  {
    "id": "gpt-63-astra",
    "kick": "Models",
    "big": "64 vs 65",
    "line": "GPT-6.3 Astra trails Fable 5.2 by a point in independent tests, at under a quarter of the cost."
-  },
-  {
-   "id": "broadcom-q4",
-   "kick": "Chips",
-   "big": "$22.3B",
-   "line": "Broadcom's AI chip sales last quarter, up 245%, with $26B guided next."
-  },
-  {
-   "id": "newsom-ai-order",
-   "kick": "Models",
-   "big": "72 hours",
-   "line": "California starts preparing AI shutdown rules; the encryption step is due first."
   },
   {
    "id": "anthropic-ipo",
@@ -1049,6 +1133,12 @@
    "Dec 15",
    "About 300M Anthropic shares can unlock",
    "anthropic-ipo"
+  ],
+  [
+   "Thu",
+   "Dec 17",
+   "Texas regulators discuss the ERCOT audit",
+   "ercot-audit"
   ],
   [
    "Thu",
