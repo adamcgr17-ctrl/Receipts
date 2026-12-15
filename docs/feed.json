@@ -8,6 +8,150 @@
  "favicon": "https://receiptswire.com/icon-32.png",
  "items": [
   {
+   "id": "https://receiptswire.com/e/2026-12-15/nvidia-china-halt/",
+   "url": "https://receiptswire.com/e/2026-12-15/nvidia-china-halt/",
+   "title": "Nvidia halts China shipments of four AI chips that US rules allow, Reuters reports",
+   "summary": "China and Hong Kong brought in $11.05B last quarter, nearly four times a year earlier. The reason for the halt is not known.",
+   "content_html": "<p>China and Hong Kong brought in $11.05B last quarter, nearly four times a year earlier. The reason for the halt is not known.</p><ul><li><b>4</b> products are covered, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to two unnamed people cited by Reuters.</li><li><b>$11.05B</b> was Nvidia&#x27;s revenue from customers in China and Hong Kong in the quarter ended Oct 25, up from $2.97B a year earlier.</li><li><b>$35B+</b> is the combined sticker price of the 3 million-plus RTX Pro 5500 cards ordered by ByteDance, Alibaba and Tencent, as Reuters reported in October.</li><li><b>Q1 2027</b> was when commercial deliveries of that card were due to begin. Small shipments planned for December were canceled, per the report.</li></ul><p>Sources:</p><ol><li><a href=\"https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html\">Reuters via Yahoo Finance</a>: Exclusive on the halt, Dec 15 (Press)</li><li><a href=\"https://techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html\">TechSpot</a>: Follow-up with context on the probes, Dec 15 (Press)</li></ol><p>Confidence: Press report</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/nvidia-china-halt.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/oracle-q2/",
+   "url": "https://receiptswire.com/e/2026-12-15/oracle-q2/",
+   "title": "Oracle's cloud revenue jumps 80% to $14.3B, but it burns $24.4B of cash in the quarter",
+   "summary": "It spent $30.8B on capital projects, more than its $22.1B of revenue, and its contract backlog shrank from the prior quarter.",
+   "content_html": "<p>It spent $30.8B on capital projects, more than its $22.1B of revenue, and its contract backlog shrank from the prior quarter.</p><ul><li><b>$10.0B</b> was cloud infrastructure revenue in the quarter ended Nov 30, up 146%. Total revenue rose 38% to $22.1B.</li><li><b>-$24.4B</b> was free cash flow: $6.4B of operating cash flow against $30.8B of capital spending.</li><li><b>$638B</b> is contracted revenue not yet recognized, up $115B from a year earlier but down from $664B in August, even with $42B of new cloud infrastructure contracts.</li><li><b>$134.9B</b> was debt at quarter end. Oracle kept its fiscal 2027 capital spending plan at $90B to $95B.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/\">Oracle</a>: Fiscal Q2 2027 results, Dec 14 (Company)</li><li><a href=\"https://finance.yahoo.com/markets/stocks/articles/oracle-announces-strong-q2-results-210500927.html\">Oracle via Yahoo Finance</a>: Release with capex and cash flow tables (Company)</li><li><a href=\"https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow\">StockTitan</a>: Capex, backlog and debt against prior quarters (Press)</li></ol><p>Confidence: Company</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/oracle-q2.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/cloudflare-deal/",
+   "url": "https://receiptswire.com/e/2026-12-15/cloudflare-deal/",
+   "title": "Cloudflare signs a seven-year, $8.6B deal to run CPU computing for an unnamed US AI company",
+   "summary": "The contract averages over $1.2B a year, about 40% of Cloudflare's expected 2026 revenue, and it is for CPUs, not AI chips.",
+   "content_html": "<p>The contract averages over $1.2B a year, about 40% of Cloudflare&#x27;s expected 2026 revenue, and it is for CPUs, not AI chips.</p><ul><li><b>$7.9B</b> of the total is for CPU compute infrastructure. More than $750M is for other Cloudflare cloud services.</li><li><b>~40%</b> of 2026 revenue is what the yearly average equals (derived: $1.2B divided by the $2.99B full-year forecast).</li><li><b>$2.3B</b> is the estimated extra capital spending, against $5.1B in cash and securities at the end of the third quarter.</li><li><b>45%</b> of the capacity is due by the end of Q2 2027 and the rest by year-end, so the deal adds almost nothing to 2026 results.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm\">Cloudflare 8-K</a>: Press release exhibit filed with the SEC, Dec 14 (Filing)</li><li><a href=\"https://convergedigest.com/cloudflare-8-billion-ai-cpu-infrastructure-agreement/\">Converge Digest</a>: Deal terms and what is undisclosed (Press)</li></ol><p>Confidence: Company + SEC</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/cloudflare-deal.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/openai-targets/",
+   "url": "https://receiptswire.com/e/2026-12-15/openai-targets/",
+   "title": "OpenAI fell 42% short of its business revenue goal and stalled near $50B a year, WSJ reports",
+   "summary": "The company that anchors much of the AI compute buildout missed most of its November targets, according to figures the WSJ saw.",
+   "content_html": "<p>The company that anchors much of the AI compute buildout missed most of its November targets, according to figures the WSJ saw.</p><ul><li><b>42%</b> is how far OpenAI fell short of its fourth-quarter goal for business product revenue, per figures seen by the Wall Street Journal.</li><li><b>~$50B</b> was annualized revenue at the end of November, flat for two months and about 20% below OpenAI&#x27;s internal goal.</li><li><b>1% vs 6%</b> was November&#x27;s month-over-month growth in corporate sales versus consumer; spending by GitHub, Jane Street and OpenRouter fell sharply.</li><li><b>$750B</b> of computing capacity is what OpenAI has committed to buy before the decade ends.</li></ul><p>Sources:</p><ol><li><a href=\"https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109\">Gizmodo</a>: Summary of the WSJ figures (Press)</li><li><a href=\"https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\">TechCrunch</a>: November growth by segment, per WSJ (Press)</li><li><a href=\"https://stockanalysis.com/news/openai-trails-q4-revenue-targets/\">StockAnalysis</a>: Dec 4 report on the $50B run rate (Press)</li></ol><p>Confidence: Press report</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/openai-targets.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/anthropic-ipo/",
+   "url": "https://receiptswire.com/e/2026-12-15/anthropic-ipo/",
+   "title": "Up to 303M Anthropic shares can be sold from today, a day after nine banks rate it a buy",
+   "summary": "It is the first large release of pre-IPO stock since the November listing. The shares closed Monday at $123.21, up 1.29%.",
+   "content_html": "<p>It is the first large release of pre-IPO stock since the November listing. The shares closed Monday at $123.21, up 1.29%.</p><ul><li><b>303M</b> shares at most become eligible for sale: 174M Class A and 129M Class N. That is about 2.2% of all shares.</li><li><b>~25%</b> of the 1.22 billion shares that trade freely is what the release equals, worth about $36.9B at Friday&#x27;s price.</li><li><b>$140-$185</b> is the range of targets from nine banks that began coverage Monday, all with buy-type ratings. They average about $163.</li><li><b>Jan 5</b> is the next release, of up to 303M more shares, followed by up to 353M on Jan 19.</li></ul><p>Sources:</p><ol><li><a href=\"https://financefeeds.com/anthropic-ant-stock-123-tuesday-303-million-share-unlock-day-bull-131-bear-110/\">FinanceFeeds</a>: Dec 14 close and unlock terms, Dec 15 (Press)</li><li><a href=\"https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/\">FinanceFeeds</a>: Float, value and later unlock dates (Press)</li><li><a href=\"https://aistockwire.com/blog/anthropic-ant-analyst-ratings-price-targets-ipo-banks-december-14-2026\">AI Stock Wire</a>: Bank ratings and targets, Dec 14 (Press)</li><li><a href=\"https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html\">Nasdaq</a>: ANT joins the Nasdaq-100 on Dec 21 (Company)</li></ol><p>Confidence: Prospectus, via press</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/anthropic-ipo.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/ercot-audit/",
+   "url": "https://receiptswire.com/e/2026-12-15/ercot-audit/",
+   "title": "Two-thirds of 429 planned Texas data center and crypto sites lack a customer, ERCOT finds",
+   "summary": "The projects asked for 177 GW, nearly double the Texas grid's record peak, so much of the AI power rush may never get built.",
+   "content_html": "<p>The projects asked for 177 GW, nearly double the Texas grid&#x27;s record peak, so much of the AI power rush may never get built.</p><ul><li><b>177 GW</b> of grid capacity was requested by the 429 data center and crypto-mining projects that answered ERCOT&#x27;s audit.</li><li><b>91 GW</b> is the Texas grid&#x27;s all-time peak demand, set this summer, so the requests are nearly double it.</li><li><b>35% vs 11%</b> of large and medium loads, respectively, have an end user under contract; overall about two-thirds do not.</li><li><b>18</b> projects totaling 11,237 MW were disqualified in ERCOT&#x27;s separate eligibility check, while 344 projects with 180,072 MW qualified.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/\">Utility Dive</a>: Report on ERCOT&#x27;s customer audit (Press)</li><li><a href=\"https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf\">ERCOT</a>: Cover letter to the PUC, Batch Zero audit (Filing)</li></ol><p>Confidence: Filing + press</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/ercot-audit.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/gemini-agent/",
+   "url": "https://receiptswire.com/e/2026-12-15/gemini-agent/",
+   "title": "Google's free Gemini agent, which can shop and phone businesses, launches in four countries",
+   "summary": "An app with 1 billion users now has a free agent that can spend money, though checkout works only in the US for now.",
+   "content_html": "<p>An app with 1 billion users now has a free agent that can spend money, though checkout works only in the US for now.</p><ul><li><b>4</b> countries get the free agent first: the US, Canada, Australia and South Korea. Users must be 18 or older.</li><li><b>1B</b> people use the Gemini app, where the agent has its own tab.</li><li><b>US only</b> is where it can check out with Google Pay. Users can set a spending limit, and it checks with them before acting.</li><li><b>$300B-$500B</b> of US purchases could be made by AI agents by 2030, or 15% to 25% of online sales, by Bain&#x27;s forecast.</li></ul><p>Sources:</p><ol><li><a href=\"https://gemini.google/release-notes/\">Google</a>: Gemini release notes, Dec 14 (Company)</li><li><a href=\"https://stockanalysis.com/news/google-gemini-agent-shops-calls-businesses/\">StockAnalysis</a>: Launch report with user count and budgets, Dec 14 (Press)</li><li><a href=\"https://en.oninvest.com/article/top-stories-this-morning-nvidia-s-turnaround-in-china-oracle-s-revenue-and-a-new-release-from-openai\">Oninvest</a>: Morning digest of CNBC and Bloomberg reports, Dec 15 (Press)</li><li><a href=\"https://chipdispatch.com/articles/google-s-free-gemini-agent-starts-calling-u-s-businesses\">Chip Dispatch</a>: Launch details by country and platform (Press)</li></ol><p>Confidence: Company + press</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/gemini-agent.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/cma-meta-agents/",
+   "url": "https://receiptswire.com/e/2026-12-15/cma-meta-agents/",
+   "title": "UK orders Meta to keep rival AI agents on WhatsApp, with fines of up to 5% of turnover",
+   "summary": "The regulator acted five days into its probe, saying Meta was about to remove agents that compete with its own, Muse.",
+   "content_html": "<p>The regulator acted five days into its probe, saying Meta was about to remove agents that compete with its own, Muse.</p><ul><li><b>Dec 8</b> terms are the benchmark: rivals must get fees and conditions no worse than other WhatsApp business users had that day.</li><li><b>5%</b> of worldwide turnover is the maximum fixed penalty for breaking the order, and daily penalties are possible too.</li><li><b>5 days</b> passed between the start of the investigation on Dec 9 and the order on Dec 14 (derived from the two dates).</li></ul><p>Sources:</p><ol><li><a href=\"https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk\">UK CMA</a>: Case page with the Dec 14 directions (Filing)</li><li><a href=\"https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp\">UK CMA</a>: Press release on the order, Dec 14 (Filing)</li><li><a href=\"https://en.oninvest.com/article/top-stories-this-morning-nvidia-s-turnaround-in-china-oracle-s-revenue-and-a-new-release-from-openai\">Oninvest</a>: Morning digest of CNBC and Bloomberg reports, Dec 15 (Press)</li></ol><p>Confidence: Regulator order</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/cma-meta-agents.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/gpt-63-astra/",
+   "url": "https://receiptswire.com/e/2026-12-15/gpt-63-astra/",
+   "title": "Independent tests put GPT-6.3 Astra a point behind Fable 5.2 at under a quarter of the cost",
+   "summary": "Artificial Analysis scores it 64 on its Intelligence Index against 65 for Fable 5.2. Prices stay at $8 in and $40 out per million tokens.",
+   "content_html": "<p>Artificial Analysis scores it 64 on its Intelligence Index against 65 for Fable 5.2. Prices stay at $8 in and $40 out per million tokens.</p><ul><li><b>64 vs 65</b> is GPT-6.3 Astra&#x27;s Artificial Analysis Intelligence Index score at max effort against Claude Fable 5.2; Gemini 4 Neon scores 62 and Claude Opus 5.5 59.</li><li><b>$6.13</b> per index task for Astra against $26.54 for Fable 5.2, under a quarter of the cost (derived from those two figures).</li><li><b>83%</b> on Artificial Analysis&#x27;s Terminal-Bench-Science, the top score, ahead of GPT-6.2 Astra at 78%.</li><li><b>64%</b> hallucination rate on AA-Omniscience, higher than Fable 5.2&#x27;s 59%.</li></ul><p>Sources:</p><ol><li><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">OpenAI</a>: GPT-6.3 Astra launch post, Dec 11 (Company)</li><li><a href=\"https://officechai.com/ai/gpt-6-3-astra-places-second-behind-fable-5-2-on-artificial-analysis-intelligence-index/\">OfficeChai</a>: Artificial Analysis results, in detail (Press)</li><li><a href=\"https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/\">Trending Topics</a>: Index scores and cost per task (Press)</li></ol><p>Confidence: Company + data</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/gpt-63-astra.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/nscale-pause/",
+   "url": "https://receiptswire.com/e/2026-12-15/nscale-pause/",
+   "title": "Nscale pauses work on the West Virginia campus behind a $45B Anthropic compute deal",
+   "summary": "The neocloud says financing is not yet secured and expects to restart in Q1 2027. It also dropped a $1.65B acquisition.",
+   "content_html": "<p>The neocloud says financing is not yet secured and expects to restart in Q1 2027. It also dropped a $1.65B acquisition.</p><ul><li><b>$45B</b> is Anthropic&#x27;s six-year contract for compute from the first part of the Monarch campus; Bloomberg reports Anthropic can walk away if delivery is late.</li><li><b>Q1 2027</b> is when Nscale expects to close financing and resume building. It is winding down work in stages and keeping essential crews.</li><li><b>$30B+</b> is what Nscale expects to spend to finish the campus, per IPO paperwork cited by Bloomberg. Its debt is $5.5B.</li><li><b>-40%</b> is how much Bloomberg Intelligence cut its 2027 to 2030 neocloud spending forecast on Dec 7, to $754.8B from $1.27T, citing financing and permits.</li></ul><p>Sources:</p><ol><li><a href=\"https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html\">Yahoo Finance</a>: Pause, statement, stock moves, Dec 10 (Press)</li><li><a href=\"https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends\">The Next Web</a>: Deal terms and Anyscale exit, Dec 10 (Press)</li><li><a href=\"https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/\">Data Center Dynamics</a>: Bloomberg Intelligence forecast cut, Dec 7 (Press)</li><li><a href=\"https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298\">Reuters via Investing.com</a>: Nscale&#x27;s later statement and market context, Dec 14 (Press)</li></ol><p>Confidence: Company + press</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/nscale-pause.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/deepseek-flash/",
+   "url": "https://receiptswire.com/e/2026-12-15/deepseek-flash/",
+   "title": "DeepSeek's free-to-download Flash update lifts its coding score to 61.1% from 39.2%",
+   "summary": "It costs $0.15 in and $0.60 out per million tokens off-peak. The scores are DeepSeek's own.",
+   "content_html": "<p>It costs $0.15 in and $0.60 out per million tokens off-peak. The scores are DeepSeek&#x27;s own.</p><ul><li><b>61.1%</b> on Terminal-Bench 4.1, up from 39.2% for the previous version. Kimi K3.1 Pro scores 68.2% and Claude Opus 5.5 66.4%.</li><li><b>83.3%</b> on OSWorld V2.1, a test of operating a computer, up from 74.9%.</li><li><b>$0.60</b> per million output tokens off-peak and $1.20 at peak hours, with input at $0.15 and $0.30.</li><li><b>MIT</b> is the license, so companies can download, change and sell it. The checkpoint is about 511 GB, beyond ordinary computers.</li></ul><p>Sources:</p><ol><li><a href=\"https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control\">VentureBeat</a>: Release, benchmarks and pricing, Dec 14 (Press)</li><li><a href=\"https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/\">MarkTechPost</a>: Old and new scores, license and size, Dec 14 (Press)</li></ol><p>Confidence: Vendor results</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/deepseek-flash.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-15/spotify-cuts/",
+   "url": "https://receiptswire.com/e/2026-12-15/spotify-cuts/",
+   "title": "Spotify cuts about 400 jobs, 5% of staff, as its co-CEOs point to AI",
+   "summary": "About 250 more roles may be affected in 2027, and the company expects further cuts next year.",
+   "content_html": "<p>About 250 more roles may be affected in 2027, and the company expects further cuts next year.</p><ul><li><b>~400</b> jobs, about 5% of the workforce, the co-CEOs told staff on Dec 9.</li><li><b>~250</b> roles may be affected in 2027 by proposed changes in some countries.</li><li><b>$5.4B</b> was third-quarter revenue, up 16%, with premium subscribers up 9% to 306 million: the cuts come during growth.</li></ul><p>Sources:</p><ol><li><a href=\"https://finance.yahoo.com/media-advertising/articles/spotify-cut-5-workforce-150603654.html\">UPI via Yahoo Finance</a>: Report on the staff memo, Dec 9 (Press)</li></ol><p>Confidence: Company, via press</p>",
+   "date_published": "2026-12-15T05:54-06:00",
+   "tags": [
+    "Jobs"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-15/spotify-cuts.png"
+  },
+  {
    "id": "https://receiptswire.com/e/2026-12-14/ercot-audit/",
    "url": "https://receiptswire.com/e/2026-12-14/ercot-audit/",
    "title": "Two-thirds of 429 planned Texas data center and crypto sites lack a customer, ERCOT finds",
@@ -882,150 +1026,6 @@
     "Agents"
    ],
    "image": "https://receiptswire.com/og/2026-12-09/andon-businesses.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/nvidia-10q/",
-   "url": "https://receiptswire.com/e/2026-12-08/nvidia-10q/",
-   "title": "Nvidia misses its quarterly filing deadline and flags weak controls; it has until Dec 9",
-   "summary": "Its first late quarterly report since 2006 follows a board probe of CEO Jensen Huang. Shares fell 7.8% on Friday.",
-   "content_html": "<p>Its first late quarterly report since 2006 follows a board probe of CEO Jensen Huang. Shares fell 7.8% on Friday.</p><ul><li><b>Dec 9</b> is the last day Nvidia can file its fiscal third-quarter 10-Q under the five-day extension in its Dec 4 late-filing notice. It says it expects to file by then.</li><li><b>Nov 8</b> is when the board opened an independent investigation of Huang, covering his relationship with a former executive of customer Megaspeed International and possible export-control breaches.</li><li><b>Dec 3</b> is when Nvidia decided its earlier finding that its financial controls worked, and PwC&#x27;s opinion on them, should no longer be relied on. It says no published financial statements were misstated.</li><li><b>-7.8%</b> was the stock&#x27;s fall on Dec 4, to $138.81, before the notice came out. It slipped another 2.7% after hours.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/\">CFO Dive</a>: Report on the late-filing notice (Press)</li><li><a href=\"https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/\">Stock Analysis</a>: Summary of the NT 10-Q filing (Press)</li><li><a href=\"https://news.bloombergtax.com/financial-accounting/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety-1\">Bloomberg via Bloomberg Tax</a>: Dec 4 share move (Press)</li><li><a href=\"https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/\">The Motley Fool</a>: Explainer on the late 10-Q (Press)</li></ol><p>Confidence: SEC filing, via press</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/nvidia-10q.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/coreweave-jane-street/",
-   "url": "https://receiptswire.com/e/2026-12-08/coreweave-jane-street/",
-   "title": "Jane Street buys $3B more of CoreWeave at $60 a unit, 25% above Friday's close",
-   "summary": "The AI cloud gets cash for its $132.5 billion backlog, but new warrants could add up to 17.6% to its share count.",
-   "content_html": "<p>The AI cloud gets cash for its $132.5 billion backlog, but new warrants could add up to 17.6% to its share count.</p><ul><li><b>$60</b> per unit of one share or pre-funded warrant plus one extra warrant, 50 million units in all, about $2.96 billion after fees. The deal is set to close Dec 9.</li><li><b>$95</b> is the exercise price of the 50 million warrants, good until Dec 19, 2031. Exercising all of them would bring in $4.75 billion more.</li><li><b>17.6%</b> would be added to about 567.5 million shares outstanding if every warrant is exercised, against 8.8% from the units alone.</li><li><b>$109</b> a share is what Jane Street paid for $1 billion of stock in April, when it also committed about $6 billion to use CoreWeave&#x27;s cloud.</li></ul><p>Sources:</p><ol><li><a href=\"https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/\">Stock Analysis</a>: Summary of the prospectus and shelf filing (Press)</li><li><a href=\"https://dealroom.co/news/179569-jane-street-doubles-down-on-coreweave-with-3b-equity-deal/\">Dealroom</a>: Deal report with backlog figures (Press)</li></ol><p>Confidence: SEC filing, via press</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/coreweave-jane-street.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/anthropic-ipo/",
-   "url": "https://receiptswire.com/e/2026-12-08/anthropic-ipo/",
-   "title": "Anthropic shares fall over 6% after Amodei backs an AI pause only if China joins",
-   "summary": "The stock gave back part of its rally ahead of a Dec 15 share unlock and its Dec 21 entry into the Nasdaq-100.",
-   "content_html": "<p>The stock gave back part of its rally ahead of a Dec 15 share unlock and its Dec 21 entry into the Nasdaq-100.</p><ul><li><b>-6.31%</b> was ANT&#x27;s fall to $118.05 by 9:45 a.m. ET on Dec 7, from a $126.00 close on Dec 4. It traded near $115.42 later in the morning.</li><li><b>Very low</b> is how Amodei rated the chances of a truly global, verifiable pause that includes China, in a Dec 6 post on X. He opposes a pause by US labs alone.</li><li><b>6 weeks</b> is how long Anthropic delayed pretraining its next major model, from November to January, while moving more than 100 technical staff to security and alignment work.</li><li><b>~300M</b> insider shares can be sold from Dec 15, the first major unlock. Anthropic joins the Nasdaq-100 before the open on Dec 21.</li></ul><p>Sources:</p><ol><li><a href=\"https://finance.yahoo.com/technology/ai/articles/anthropic-stocks-fall-6-31-173828200.html\">GuruFocus via Yahoo Finance</a>: Monday&#x27;s share move and context (Press)</li><li><a href=\"https://www.gurufocus.com/news/9242763/anthropic-ant-shares-slip-1058-as-options-traders-tilt-defensive\">GuruFocus</a>: Midday price and options data (Data)</li><li><a href=\"https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition\">Fox Business</a>: Amodei&#x27;s post and essay (Press)</li><li><a href=\"https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html\">The Motley Fool via Yahoo</a>: Why the stock fell, unlock date (Press)</li><li><a href=\"https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html\">Nasdaq</a>: Index announcement, Dec 3 (Company)</li><li><a href=\"https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/\">Disruption Banking</a>: Dec 3 close, J.P. Morgan estimate (Press)</li></ol><p>Confidence: Company + market data</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/anthropic-ipo.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/crypto-flaws/",
-   "url": "https://receiptswire.com/e/2026-12-08/crypto-flaws/",
-   "title": "Binance moves about $15 billion in bitcoin after AI labs flag flaws in encryption math",
-   "summary": "OpenAI and Anthropic pulled their post-quantum deadline to early 2027. Bitcoin lost about a quarter of its value in a week.",
-   "content_html": "<p>OpenAI and Anthropic pulled their post-quantum deadline to early 2027. Bitcoin lost about a quarter of its value in a week.</p><ul><li><b>H1 2027</b> when both labs now aim to finish moving their own systems to post-quantum cryptography, with critical systems earlier.</li><li><b>340,526 BTC</b> Binance moved into new cold-storage addresses by Dec 6, about $15 billion, per Galaxy Research. Binance calls it an internal custody move.</li><li><b>~25%</b> bitcoin&#x27;s fall over the week, to a low near $41,400 before a rebound to $44,600 on Dec 5.</li><li><b>$60,000</b> Standard Chartered&#x27;s new year-end bitcoin target, cut from $100,000.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">Anthropic</a>: Joint statement with OpenAI, Dec 5 (Company)</li><li><a href=\"https://en.cryptonomist.ch/2026/12/07/binance-bitcoin-quantum-migration/\">The Cryptonomist</a>: Binance and River migrations, Galaxy data (Press)</li><li><a href=\"https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat\">CoinDesk</a>: Bitcoin prices and lab statements, Dec 5-6 (Press)</li></ol><p>Confidence: Company + press</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Models"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/crypto-flaws.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/openai-revenue/",
-   "url": "https://receiptswire.com/e/2026-12-08/openai-revenue/",
-   "title": "OpenAI's revenue stalled near a $50B run rate, about 20% below its Q4 goal, WSJ says",
-   "summary": "The report set off a sell-off in AI stocks: CoreWeave fell 12%, Oracle 9% and Nvidia 8% on Friday.",
-   "content_html": "<p>The report set off a sell-off in AI stocks: CoreWeave fell 12%, Oracle 9% and Nvidia 8% on Friday.</p><ul><li><b>~$50B</b> OpenAI&#x27;s annualized revenue at the end of November, about the same as two months earlier, per the Wall Street Journal.</li><li><b>~20%</b> how far that run rate sits below OpenAI&#x27;s internal fourth-quarter target; the WSJ tied the stall partly to a lukewarm reception for GPT-6.2.</li><li><b>-7.81%</b> Nvidia&#x27;s fall on Dec 4, to $138.81. CoreWeave lost 12.23%, Oracle 9.44% and Microsoft 3.66%.</li><li><b>-2.37%</b> the Nasdaq Composite&#x27;s drop on the day, to 24,186.78. Anthropic&#x27;s shares rose 4.10%.</li></ul><p>Sources:</p><ol><li><a href=\"https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall\">The Next Web</a>: Account of the WSJ report, Dec 4 (Press)</li><li><a href=\"https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825\">Reuters via Investing.com</a>: Dec 4 market close (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/openai-revenue.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/tesla-spacex/",
-   "url": "https://receiptswire.com/e/2026-12-08/tesla-spacex/",
-   "title": "Tesla ends merger talks with SpaceX, owner of xAI; shares set to open about 9% lower",
-   "summary": "A deal would have put Musk's AI, rocket and car businesses in one company worth trillions.",
-   "content_html": "<p>A deal would have put Musk&#x27;s AI, rocket and car businesses in one company worth trillions.</p><ul><li><b>Dec 7</b> Tesla said in a regulatory filing that the two companies&#x27; special committees could not agree on terms, including valuation. It is dissolving its committee, formed in October.</li><li><b>~9%</b> was the drop Tesla shares were expected to open with on Monday. SpaceX shares were up slightly before the bell.</li><li><b>Feb 2026</b> is when xAI merged into SpaceX, which went public in June.</li></ul><p>Sources:</p><ol><li><a href=\"https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/\">TechCrunch</a>: Report on Tesla&#x27;s filing (Press)</li></ol><p>Confidence: Filing, via press</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/tesla-spacex.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/nvidia-mellanox/",
-   "url": "https://receiptswire.com/e/2026-12-08/nvidia-mellanox/",
-   "title": "China set 7 conditions on Nvidia's Mellanox deal and kept 2 secret, CBS News reports",
-   "summary": "Huang told senators it was a non-public agreement, not a secret one, as Congress weighs new China chip curbs.",
-   "content_html": "<p>Huang told senators it was a non-public agreement, not a secret one, as Congress weighs new China chip curbs.</p><ul><li><b>7</b> conditions were attached by China&#x27;s market regulator to Nvidia&#x27;s 2020 Mellanox purchase. Two were marked confidential, per CBS News.</li><li><b>Israel</b> is where Nvidia agreed to keep Mellanox engineers, and it agreed not to move critical Mellanox technology to the US, general counsel Tim Teter told CBS.</li><li><b>$372M</b> of Mellanox&#x27;s $1.3 billion revenue in 2019 came from China, about 29% (derived: $372 million divided by $1.3 billion).</li><li><b>~7,000</b> people work for Nvidia in Israel, Huang told Sen. Jim Banks when he called the deal a non-public agreement.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/\">Engadget</a>: Summary of the CBS News report (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/nvidia-mellanox.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/andon-businesses/",
-   "url": "https://receiptswire.com/e/2026-12-08/andon-businesses/",
-   "title": "AI agents ran 15 real businesses with $1,000 each for 77 hours; none made a profit",
-   "summary": "Andon Labs gave Claude, GPT and Gemini real bank accounts, cards and ad budgets. Together they made 12 sales.",
-   "content_html": "<p>Andon Labs gave Claude, GPT and Gemini real bank accounts, cards and ad budgets. Together they made 12 sales.</p><ul><li><b>$826</b> in revenue came from 12 sales across all 15 businesses, which started Nov 30 on Andon&#x27;s Pion platform.</li><li><b>11 of 12</b> sales were made by Claude Fable 5.2, for $698 in revenue. Its businesses still lost $203 each on average.</li><li><b>$89</b> was the average loss per business for GPT-6.2 Astra, the smallest, with zero sales, the least ad spending and 21 requests for human help.</li><li><b>$256</b> was the average loss per business for Gemini 4 Neon, which made one sale.</li></ul><p>Sources:</p><ol><li><a href=\"https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/\">Dealroom</a>: Report on Andon Labs&#x27; MMM-Bench (Press)</li></ol><p>Confidence: Study, via press</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Agents"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/andon-businesses.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/chip-curbs/",
-   "url": "https://receiptswire.com/e/2026-12-08/chip-curbs/",
-   "title": "Congress agrees to fold three China chip curbs into the defense bill, Bloomberg reports",
-   "summary": "One would bar Blackwell-class sales to China for at least 18 months. The bill has passed every year for about 50 years.",
-   "content_html": "<p>One would bar Blackwell-class sales to China for at least 18 months. The bill has passed every year for about 50 years.</p><ul><li><b>18 months</b> the minimum ban on selling Nvidia&#x27;s Blackwell-class chips to China under the AI Overwatch Act, which also limits Chinese remote access to chips abroad.</li><li><b>3 bills</b> AI Overwatch, the Chip Security Act (location checks on exported chips) and the MATCH Act (chipmaking tools), cleared when Senate Banking chair Tim Scott signed off on Dec 3.</li><li><b>150 days</b> the time the MATCH Act would give allied countries to align their equipment export rules.</li><li><b>50-60</b> Nvidia smuggling probes that Lutnick and export chief Jeffrey Kessler stalled, sources told CBS News. Lutnick&#x27;s spokesman called that completely false; he testifies Dec 17.</li></ul><p>Sources:</p><ol><li><a href=\"https://himiao.ai/en/news/2026-12-03-congress-chip-bills-ndaa?from=cc-side\">HIMIAO Horizon</a>: Summary of Bloomberg&#x27;s Dec 4 report (Press)</li><li><a href=\"https://www.ajupress.com/view/20261204144070707\">Aju Press</a>: Bill details, Nvidia and ASML exposure (Press)</li><li><a href=\"https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/\">Boston Globe</a>: Live coverage of the Senate Banking hearing (Press)</li><li><a href=\"https://stockanalysis.com/news/lutnick-stalled-nvidia-chip-smuggling-probes/\">Stock Analysis</a>: Summary of CBS News report, Dec 4 (Press)</li><li><a href=\"https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall\">The Next Web</a>: Huang House transcript and next hearings (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/chip-curbs.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/apple-agent-store/",
-   "url": "https://receiptswire.com/e/2026-12-08/apple-agent-store/",
-   "title": "Apple weighs an App Store for AI agents, Gurman reports; the app business tops $20B a year",
-   "summary": "One idea would install an app's companion agent along with the app. Apple has announced nothing.",
-   "content_html": "<p>One idea would install an app&#x27;s companion agent along with the app. Apple has announced nothing.</p><ul><li><b>$20B+</b> a year is the size of Apple&#x27;s App Store business, by Bloomberg&#x27;s Mark Gurman&#x27;s figure.</li><li><b>Spring 2027</b> is when Apple plans to start accepting Siri App Intents integrations for App Store review.</li><li><b>iOS 27.3</b> is the beta that introduced the Siri AI developer preview.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman\">iClarified</a>: Summary of Gurman&#x27;s Bloomberg report (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Agents"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/apple-agent-store.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/agent-holiday/",
-   "url": "https://receiptswire.com/e/2026-12-08/agent-holiday/",
-   "title": "Shopping agents made 5.1 million holiday store visits; 1 in 500 ended in a purchase",
-   "summary": "Holiday data shows plenty of agent browsing and very little agent buying, even as payment tools for agents roll out.",
-   "content_html": "<p>Holiday data shows plenty of agent browsing and very little agent buying, even as payment tools for agents roll out.</p><ul><li><b>5.1M</b> agent sessions on 1,047 shopping domains from Nov 18 to 30 in Microsoft Clarity data, about one for every 1,100 human sessions.</li><li><b>10,251</b> of those sessions included a detected purchase, about 0.2%. Microsoft says a human may have finished some of them.</li><li><b>&lt;0.5%</b> share of Adyen&#x27;s Black Friday to Cyber Monday transactions placed by agents, per CNBC.</li><li><b>$224</b> average agent order in Forter&#x27;s data, against $99 for orders placed by people.</li></ul><p>Sources:</p><ol><li><a href=\"https://ppc.land/black-friday-ai-agents-1-in-500-sessions-included-a-purchase-clarity-finds/\">PPC Land</a>: Microsoft Clarity holiday agent data (Press)</li><li><a href=\"https://tatum.io/blog/ai-agent-payments-black-friday-cyber-monday-2026\">Tatum</a>: Roundup of Adyen, Forter and others (Press)</li></ol><p>Confidence: Company data, via press</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Agents"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/agent-holiday.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-08/ai-job-cuts/",
-   "url": "https://receiptswire.com/e/2026-12-08/ai-job-cuts/",
-   "title": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
-   "summary": "AI-linked cuts this year are 2.6 times last year's. Government data out Dec 4 showed payrolls slipping by 6,000.",
-   "content_html": "<p>AI-linked cuts this year are 2.6 times last year&#x27;s. Government data out Dec 4 showed payrolls slipping by 6,000.</p><ul><li><b>75,321</b> announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray &amp; Christmas.</li><li><b>20,992</b> of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.</li><li><b>142,393</b> AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.</li><li><b>-6,000</b> US payroll change in November in the government&#x27;s count, with unemployment at 4.0%; September and October were revised down by 78,000 combined.</li></ul><p>Sources:</p><ol><li><a href=\"https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return\">TheStreet Pro</a>: Summary of Challenger&#x27;s November report (Press)</li><li><a href=\"https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs\">Trend and Ticker</a>: Challenger November figures, by sector (Press)</li><li><a href=\"https://www.bls.gov/news.release/empsit.htm\">Bureau of Labor Statistics</a>: November employment report, Dec 4 (Data)</li></ol><p>Confidence: Challenger data, via press</p>",
-   "date_published": "2026-12-08T05:57-06:00",
-   "tags": [
-    "Jobs"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-08/ai-job-cuts.png"
   }
  ]
 }
