@@ -1,15 +1,127 @@
 {
- "date": "2026-12-15",
- "published_at": "2026-12-15T05:54-06:00",
- "url": "https://receiptswire.com/e/2026-12-15/",
+ "date": "2026-12-16",
+ "published_at": "2026-12-16T06:02-06:00",
+ "url": "https://receiptswire.com/e/2026-12-16/",
  "stories": [
+  {
+   "id": "nvidia-payment-terms",
+   "topic": "Money",
+   "date": "Dec 15",
+   "tier": "warn",
+   "evidence": "Press + filing",
+   "headline": "Nvidia gives Amazon 364 days to pay for AI chips, FT reports, as customers owe it $81B",
+   "dek": "The chip buildout runs partly on Nvidia's own credit: sales can be booked now while the cash arrives up to a year later.",
+   "facts": [
+    {
+     "stat": "364 days",
+     "text": "is how long Amazon has to pay for deliveries under a contract covering tens of billions of dollars of Nvidia's most advanced chips.",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "90 days",
+     "text": "is the payment window Meta secured in a separate deal. Nvidia's payments are otherwise generally due shortly after delivery.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$81.0B",
+     "text": "was owed to Nvidia by customers on Oct 25, up from $38.5B on Jan 25, according to its quarterly filing.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "64 days",
+     "text": "is the average time Nvidia now takes to collect payment, up from 51 in January, by press calculations from its filings.",
+     "s": [
+      2,
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "How far the lending goes",
+    "text": "Oracle has a separate equipment loan of up to $15.7B at 5.5%. Semafor reports Nvidia is the lender; Oracle declined to comment and Reuters could not verify it.",
+    "s": [
+     5
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Owed to Nvidia by customers at quarter end, $B",
+    "data": [
+     [
+      "Jan",
+      38.5,
+      "$38.5B",
+      "ctx"
+     ],
+     [
+      "Apr",
+      40.7,
+      "$40.7B",
+      "ctx"
+     ],
+     [
+      "Jul",
+      63.1,
+      "$63.1B",
+      "ctx"
+     ],
+     [
+      "Oct",
+      81.0,
+      "$81.0B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Nvidia 10-Q",
+     "kind": "Filing",
+     "desc": "Receivables and payment terms, quarter ended Oct 25",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "name": "CoinDesk",
+     "kind": "Press",
+     "desc": "Summary of the FT report, Dec 15",
+     "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Amazon and Meta terms, per the FT",
+     "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"
+    },
+    {
+     "name": "AI Stock Wire",
+     "kind": "Press",
+     "desc": "Receivables and collection time by quarter",
+     "url": "https://aistockwire.com/blog/how-long-nvidia-nvda-customers-take-to-pay-amazon-364-days-december-2026"
+    },
+    {
+     "name": "Construction Review",
+     "kind": "Press",
+     "desc": "Oracle's equipment loan and the Semafor report, Dec 16",
+     "url": "https://constructionreviewonline.com/15-7bn-oracle-data-center-equipment-financing-nvidia-deal-supports-ai-infrastructure-expansion/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-16/nvidia-payment-terms/"
+  },
   {
    "id": "nvidia-china-halt",
    "topic": "Chips",
    "date": "Dec 15",
    "tier": "warn",
    "evidence": "Press report",
-   "headline": "Nvidia halts China shipments of four AI chips that US rules allow, Reuters reports",
+   "headline": "Nvidia halts four AI chips for China that US rules allow; shares fall to lowest since May 2025",
    "dek": "China and Hong Kong brought in $11.05B last quarter, nearly four times a year earlier. The reason for the halt is not known.",
    "facts": [
     {
@@ -17,7 +129,14 @@
      "text": "products are covered, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to two unnamed people cited by Reuters.",
      "s": [
       1,
-      2
+      3
+     ]
+    },
+    {
+     "stat": "-3.6%",
+     "text": "was Nvidia's move on Tuesday, to about $119, its lowest close since May 2025. Its record close was $239.24 on Oct 6.",
+     "s": [
+      3
      ]
     },
     {
@@ -30,14 +149,7 @@
     },
     {
      "stat": "$35B+",
-     "text": "is the combined sticker price of the 3 million-plus RTX Pro 5500 cards ordered by ByteDance, Alibaba and Tencent, as Reuters reported in October.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Q1 2027",
-     "text": "was when commercial deliveries of that card were due to begin. Small shipments planned for December were canceled, per the report.",
+     "text": "is the combined sticker price of the 3 million-plus RTX Pro 5500 cards ordered by ByteDance, Alibaba and Tencent. Small shipments due this month were canceled.",
      "s": [
       1,
       2
@@ -46,10 +158,10 @@
    ],
    "open": {
     "label": "Why, and for how long",
-    "text": "The sources did not say why Nvidia stopped or when shipments might resume, and Nvidia did not respond to Reuters. US agencies are already looking into its export compliance.",
+    "text": "The sources gave no reason or end date, and Nvidia did not respond to Reuters. Commerce Secretary Howard Lutnick testifies on chip export enforcement on Thursday.",
     "s": [
      1,
-     2
+     4
     ]
    },
    "chart": {
@@ -78,22 +190,34 @@
      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
     },
     {
-     "name": "TechSpot",
+     "name": "Reuters via Taipei Times",
      "kind": "Press",
-     "desc": "Follow-up with context on the probes, Dec 15",
-     "url": "https://techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html"
+     "desc": "Follow-up with the canceled RTX Pro 5500 rack, Dec 16",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+    },
+    {
+     "name": "Chip Dispatch",
+     "kind": "Press",
+     "desc": "Share price and prior halts, Dec 15",
+     "url": "https://chipdispatch.com/articles/nvidia-halts-four-us-approved-ai-chips-for-china-as-stock-sinks-to-119"
+    },
+    {
+     "name": "tl;dr daily news",
+     "kind": "Press",
+     "desc": "Preview of the Senate hearing, Dec 16",
+     "url": "https://tldrdailynews.com/news/nation/politics/lutnick-blames-treasury-as-senate-hearing-on-nvidia-scandal-looms-wesshluqgb"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-15/nvidia-china-halt/"
+   "url": "https://receiptswire.com/e/2026-12-16/nvidia-china-halt/"
   },
   {
    "id": "oracle-q2",
    "topic": "Chips",
-   "date": "Dec 14",
+   "date": "Dec 15",
    "tier": "ok",
    "evidence": "Company",
-   "headline": "Oracle's cloud revenue jumps 80% to $14.3B, but it burns $24.4B of cash in the quarter",
-   "dek": "It spent $30.8B on capital projects, more than its $22.1B of revenue, and its contract backlog shrank from the prior quarter.",
+   "headline": "Oracle burns $24.4B of cash in a quarter, yet shares jump 9.9% as cloud revenue grows 80%",
+   "dek": "It spent $30.8B on capital projects, more than its $22.1B of revenue. New US chip rules also removed contracts from its backlog.",
    "facts": [
     {
      "stat": "$10.0B",
@@ -112,27 +236,27 @@
      ]
     },
     {
-     "stat": "$638B",
-     "text": "is contracted revenue not yet recognized, up $115B from a year earlier but down from $664B in August, even with $42B of new cloud infrastructure contracts.",
+     "stat": "-$26B",
+     "text": "was the quarterly drop in contracted revenue, to $638B, despite $42B of new contracts. The finance chief cited new US rules on remote access to chips.",
      "s": [
-      1,
-      3
+      3,
+      4
      ]
     },
     {
-     "stat": "$134.9B",
-     "text": "was debt at quarter end. Oracle kept its fiscal 2027 capital spending plan at $90B to $95B.",
+     "stat": "+9.9%",
+     "text": "was the share move on Tuesday, to $108.35, after the results.",
      "s": [
-      1,
-      3
+      5
      ]
     }
    ],
    "open": {
-    "label": "When the cash turns positive",
-    "text": "Oracle targets positive free cash flow in the second half of fiscal 2028 and more than $30B in fiscal 2029. Those are company targets, not results.",
+    "label": "What was removed",
+    "text": "Oracle did not name the contracts or their value. It says deals signed in early December, after the quarter closed, made up the full difference.",
     "s": [
-     1
+     3,
+     4
     ]
    },
    "chart": {
@@ -173,100 +297,25 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-announces-strong-q2-results-210500927.html"
     },
     {
-     "name": "StockTitan",
+     "name": "Calcalist",
      "kind": "Press",
-     "desc": "Capex, backlog and debt against prior quarters",
-     "url": "https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-15/oracle-q2/"
-  },
-  {
-   "id": "cloudflare-deal",
-   "topic": "Chips",
-   "date": "Dec 14",
-   "tier": "ok",
-   "evidence": "Company + SEC",
-   "headline": "Cloudflare signs a seven-year, $8.6B deal to run CPU computing for an unnamed US AI company",
-   "dek": "The contract averages over $1.2B a year, about 40% of Cloudflare's expected 2026 revenue, and it is for CPUs, not AI chips.",
-   "facts": [
-    {
-     "stat": "$7.9B",
-     "text": "of the total is for CPU compute infrastructure. More than $750M is for other Cloudflare cloud services.",
-     "s": [
-      1
-     ]
+     "desc": "Finance chief on the backlog, cash flow and funding",
+     "url": "https://www.calcalistech.com/ctechnews/article/ywwsozvv3"
     },
     {
-     "stat": "~40%",
-     "text": "of 2026 revenue is what the yearly average equals (derived: $1.2B divided by the $2.99B full-year forecast).",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$2.3B",
-     "text": "is the estimated extra capital spending, against $5.1B in cash and securities at the end of the third quarter.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "45%",
-     "text": "of the capacity is due by the end of Q2 2027 and the rest by year-end, so the deal adds almost nothing to 2026 results.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Who the customer is",
-    "text": "Cloudflare calls it a leading US-based AI company and gives no name. The CPU supplier, power needs and data center locations are also undisclosed.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Cloudflare, $B",
-    "data": [
-     [
-      "2026 revenue forecast",
-      2.99,
-      "$2.99B",
-      "ctx"
-     ],
-     [
-      "Extra capital spending for the deal",
-      2.3,
-      "$2.3B",
-      "ctx"
-     ],
-     [
-      "Deal, average per year",
-      1.2,
-      "$1.2B+",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Cloudflare 8-K",
-     "kind": "Filing",
-     "desc": "Press release exhibit filed with the SEC, Dec 14",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
-    },
-    {
-     "name": "Converge Digest",
+     "name": "Tech Times",
      "kind": "Press",
-     "desc": "Deal terms and what is undisclosed",
-     "url": "https://convergedigest.com/cloudflare-8-billion-ai-cpu-infrastructure-agreement/"
+     "desc": "The export rule and the backlog drop, Dec 15",
+     "url": "https://www.techtimes.com/articles/332586/20261215/oracle-backlog-falls-26b-despite-42b-new-deals-cfo-cites-commerce-chip-rule-removals.htm"
+    },
+    {
+     "name": "BBN Times",
+     "kind": "Press",
+     "desc": "Dec 15 closing prices",
+     "url": "https://www.bbntimes.com/technology/nasdaq-falls-0-87-to-23-106-43-as-nvidia-slides-to-a-2026-low-despite-oracle-s-10-jump"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-15/cloudflare-deal/"
+   "url": "https://receiptswire.com/e/2026-12-16/oracle-q2/"
   },
   {
    "id": "openai-targets",
@@ -361,81 +410,82 @@
      "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-15/openai-targets/"
+   "url": "https://receiptswire.com/e/2026-12-16/openai-targets/"
   },
   {
    "id": "anthropic-ipo",
    "topic": "Money",
    "date": "Dec 15",
    "tier": "ok",
-   "evidence": "Prospectus, via press",
+   "evidence": "Market data, via press",
    "disclosure": true,
-   "headline": "Up to 303M Anthropic shares can be sold from today, a day after nine banks rate it a buy",
-   "dek": "It is the first large release of pre-IPO stock since the November listing. The shares closed Monday at $123.21, up 1.29%.",
+   "headline": "Anthropic closes at a record $129.22 on the day up to 303M more shares could be sold",
+   "dek": "The stock rose 4.9% as the S&P 500 fell 1.3%. The next release, of up to 303M shares, comes on Jan 5.",
    "facts": [
     {
-     "stat": "303M",
-     "text": "shares at most become eligible for sale: 174M Class A and 129M Class N. That is about 2.2% of all shares.",
+     "stat": "$129.22",
+     "text": "was Tuesday's close, above the previous record of $126.00 set on Dec 4 and 56% above the $83 offer price.",
      "s": [
       1
      ]
     },
     {
-     "stat": "~25%",
-     "text": "of the 1.22 billion shares that trade freely is what the release equals, worth about $36.9B at Friday's price.",
+     "stat": "172M",
+     "text": "shares traded, against an average of about 134M over the previous 10 sessions.",
      "s": [
-      2
+      1
      ]
     },
     {
-     "stat": "$140-$185",
-     "text": "is the range of targets from nine banks that began coverage Monday, all with buy-type ratings. They average about $163.",
+     "stat": "$12.7B",
+     "text": "of Anthropic stock is what index funds need to buy when it joins the Nasdaq-100 on Dec 21, by JPMorgan's estimate.",
      "s": [
+      1,
       3
      ]
     },
     {
-     "stat": "Jan 5",
-     "text": "is the next release, of up to 303M more shares, followed by up to 353M on Jan 19.",
+     "stat": "303M",
+     "text": "shares became eligible for sale at most: 174M Class A and 129M Class N.",
      "s": [
-      1
+      2
      ]
     }
    ],
    "open": {
-    "label": "Will holders sell",
-    "text": "Eligible does not mean sold. Venture investors hold most of the Class A shares and partners such as Amazon and Google most of the Class N; neither group has signaled plans to sell.",
+    "label": "Who sold",
+    "text": "The volume does not show whether early holders sold. JPMorgan's analyst does not expect Amazon or Google to sell in size soon, and calls the releases a temporary overhang until November 2027.",
     "s": [
      1
     ]
    },
    "chart": {
     "type": "vbars",
-    "title": "ANT, $ per share",
+    "title": "ANT closing price, $ per share",
     "data": [
      [
-      "IPO",
+      "IPO price",
       83,
       "$83",
       "ctx"
      ],
      [
-      "Dec 11",
-      121.64,
-      "$121.64",
+      "Dec 4",
+      126,
+      "$126.00",
       "ctx"
      ],
      [
       "Dec 14",
       123.21,
       "$123.21",
-      "main"
+      "ctx"
      ],
      [
-      "Avg target",
-      163,
-      "~$163",
-      "guide"
+      "Dec 15",
+      129.22,
+      "$129.22",
+      "main"
      ]
     ]
    },
@@ -443,20 +493,14 @@
     {
      "name": "FinanceFeeds",
      "kind": "Press",
-     "desc": "Dec 14 close and unlock terms, Dec 15",
-     "url": "https://financefeeds.com/anthropic-ant-stock-123-tuesday-303-million-share-unlock-day-bull-131-bear-110/"
+     "desc": "Dec 15 close, volume and later releases",
+     "url": "https://financefeeds.com/anthropic-ant-stock-129-wednesday-record-close-after-share-unlock-bull-148-bear-117/"
     },
     {
      "name": "FinanceFeeds",
      "kind": "Press",
-     "desc": "Float, value and later unlock dates",
-     "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
-    },
-    {
-     "name": "AI Stock Wire",
-     "kind": "Press",
-     "desc": "Bank ratings and targets, Dec 14",
-     "url": "https://aistockwire.com/blog/anthropic-ant-analyst-ratings-price-targets-ipo-banks-december-14-2026"
+     "desc": "Dec 14 close and unlock terms",
+     "url": "https://financefeeds.com/anthropic-ant-stock-123-tuesday-303-million-share-unlock-day-bull-131-bear-110/"
     },
     {
      "name": "Nasdaq",
@@ -465,7 +509,184 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-15/anthropic-ipo/"
+   "url": "https://receiptswire.com/e/2026-12-16/anthropic-ipo/"
+  },
+  {
+   "id": "westpac-agents",
+   "topic": "Jobs",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Westpac plans to move work from its 12,000 offshore contractors to AI agents, AFR reports",
+   "dek": "The Australian bank's finance chief told staff that three people can now cover tasks that took teams of 10 to 12.",
+   "facts": [
+    {
+     "stat": "12,000",
+     "text": "offshore contractors work for Westpac, plus about 5,000 contractors in Australia.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "10-12 to 3",
+     "text": "is the drop in people needed for some tasks now that agents help, Chief Financial Officer Nathan Goonan said at a private staff briefing.",
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "stat": "3",
+     "text": "suppliers, Infosys, Genpact and TCS, are the ones the bank wants to rely on less.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "23,000",
+     "text": "people work in offshore hubs run by rivals Commonwealth Bank, NAB, ANZ and Macquarie in India, Vietnam and the Philippines.",
+     "s": [
+      1,
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "How many jobs",
+    "text": "No number or timetable for cuts has been given, and Westpac had issued no release. The AFR, citing a recording, says the bank does not intend to use AI to cut local staff.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Westpac contractors",
+    "data": [
+     [
+      "Offshore",
+      12000,
+      "12,000",
+      "main"
+     ],
+     [
+      "In Australia",
+      5000,
+      "~5,000",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Elets CIO",
+     "kind": "Press",
+     "desc": "Summary of the AFR report, Dec 16",
+     "url": "https://cio.eletsonline.com/artificial-intelligence/westpac-ai-agents-offshore-contractors/77300/"
+    },
+    {
+     "name": "Grafa",
+     "kind": "Press",
+     "desc": "Plan, contractors and rival banks, Dec 16",
+     "url": "https://grafa.com/en/news/australia/westpac-plans-12-000-offshore-contractor-cuts-with-ai"
+    },
+    {
+     "name": "Sulat",
+     "kind": "Press",
+     "desc": "What Westpac has and has not said, Dec 16",
+     "url": "https://news.sulat.com/2026/12/16/westpac-ai-agents/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-16/westpac-agents/"
+  },
+  {
+   "id": "cloudflare-deal",
+   "topic": "Chips",
+   "date": "Dec 14",
+   "tier": "ok",
+   "evidence": "Company + SEC",
+   "headline": "Cloudflare signs a seven-year, $8.6B deal to run CPU computing for an unnamed US AI company",
+   "dek": "The contract averages over $1.2B a year, about 40% of Cloudflare's expected 2026 revenue, and it is for CPUs, not AI chips.",
+   "facts": [
+    {
+     "stat": "$7.9B",
+     "text": "of the total is for CPU compute infrastructure. More than $750M is for other Cloudflare cloud services.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~40%",
+     "text": "of 2026 revenue is what the yearly average equals (derived: $1.2B divided by the $2.99B full-year forecast).",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$2.3B",
+     "text": "is the estimated extra capital spending, against $5.1B in cash and securities at the end of the third quarter.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "45%",
+     "text": "of the capacity is due by the end of Q2 2027 and the rest by year-end, so the deal adds almost nothing to 2026 results.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who the customer is",
+    "text": "Cloudflare calls it a leading US-based AI company and gives no name. The CPU supplier, power needs and data center locations are also undisclosed.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Cloudflare, $B",
+    "data": [
+     [
+      "2026 revenue forecast",
+      2.99,
+      "$2.99B",
+      "ctx"
+     ],
+     [
+      "Extra capital spending for the deal",
+      2.3,
+      "$2.3B",
+      "ctx"
+     ],
+     [
+      "Deal, average per year",
+      1.2,
+      "$1.2B+",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Cloudflare 8-K",
+     "kind": "Filing",
+     "desc": "Press release exhibit filed with the SEC, Dec 14",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+    },
+    {
+     "name": "Converge Digest",
+     "kind": "Press",
+     "desc": "Deal terms and what is undisclosed",
+     "url": "https://convergedigest.com/cloudflare-8-billion-ai-cpu-infrastructure-agreement/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-16/cloudflare-deal/"
   },
   {
    "id": "ercot-audit",
@@ -545,7 +766,100 @@
      "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-15/ercot-audit/"
+   "url": "https://receiptswire.com/e/2026-12-16/ercot-audit/"
+  },
+  {
+   "id": "meta-vellum",
+   "topic": "Models",
+   "date": "Dec 14",
+   "tier": "warn",
+   "evidence": "Court papers, via press",
+   "headline": "Meta planned to buy and scan up to 20M printed books to train AI, unsealed papers show",
+   "dek": "The plan followed its 2025 move away from pirated copies. Publishers suing Meta say it was cheaper than licensing.",
+   "facts": [
+    {
+     "stat": "20M",
+     "text": "books was the long-term goal of Project Vellum, which cut the spines off printed books to scan them.",
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "stat": "$20M-$80M",
+     "text": "was the planning range to buy 1 million books in one to two weeks, per an internal slide.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "3M",
+     "text": "books by the end of October 2025 was the target of one faster option, which the plan said would double scanning costs.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "6.5M",
+     "text": "books, about, had been cut from Meta's training data after it stopped using pirated downloads in August 2025.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How many were scanned",
+    "text": "The papers show plans, not a final count. Meta argues that training on books is fair use, and the court has not settled that in this case.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Project Vellum plans, millions of books",
+    "data": [
+     [
+      "Long-term goal",
+      20,
+      "20M",
+      "main"
+     ],
+     [
+      "Faster option, by end of Oct 2025",
+      3,
+      "3M",
+      "ctx"
+     ],
+     [
+      "Normal pace, by end of Oct 2025",
+      1,
+      "1M",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Mad Robot",
+     "kind": "Press",
+     "desc": "Reading of the court exhibits, Dec 14",
+     "url": "https://madrobot.blog/2026/12/14/meta-project-vellum-book-scanning/"
+    },
+    {
+     "name": "Slashdot",
+     "kind": "Press",
+     "desc": "Summary of Politico's report, Dec 14",
+     "url": "https://news.slashdot.org/story/26/12/14/1653214/inside-metas-secretive-book-scanning-initiative-project-vellum"
+    },
+    {
+     "name": "ExplainX",
+     "kind": "Press",
+     "desc": "What is claimed and what Meta has admitted",
+     "url": "https://explainx.ai/blog/meta-project-vellum-book-scanning-unsealed-documents-20-million-books-claimed-vs-verified-december-2026"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-16/meta-vellum/"
   },
   {
    "id": "gemini-agent",
@@ -632,148 +946,68 @@
      "url": "https://chipdispatch.com/articles/google-s-free-gemini-agent-starts-calling-u-s-businesses"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-15/gemini-agent/"
+   "url": "https://receiptswire.com/e/2026-12-16/gemini-agent/"
   },
   {
-   "id": "cma-meta-agents",
+   "id": "openai-enterprise-agents",
    "topic": "Agents",
-   "date": "Dec 14",
+   "date": "Dec 15",
    "tier": "ok",
-   "evidence": "Regulator order",
-   "headline": "UK orders Meta to keep rival AI agents on WhatsApp, with fines of up to 5% of turnover",
-   "dek": "The regulator acted five days into its probe, saying Meta was about to remove agents that compete with its own, Muse.",
+   "evidence": "Company data",
+   "headline": "Agents now produce 76% of OpenAI's enterprise output, double their share in May",
+   "dek": "Work is moving from chat to agents, but OpenAI's own data shows the heaviest users pulling away from typical companies.",
    "facts": [
     {
-     "stat": "Dec 8",
-     "text": "terms are the benchmark: rivals must get fees and conditions no worse than other WhatsApp business users had that day.",
+     "stat": "76%",
+     "text": "of output tokens from enterprise customers came from agent products such as Codex in November, up from 38% six months earlier.",
      "s": [
       1
      ]
     },
     {
-     "stat": "5%",
-     "text": "of worldwide turnover is the maximum fixed penalty for breaking the order, and daily penalties are possible too.",
+     "stat": "8.1x",
+     "text": "is how many more output tokens per user the top 10% of companies generate than typical ones, up from 4.9x in May.",
      "s": [
-      2
+      1
      ]
     },
     {
-     "stat": "5 days",
-     "text": "passed between the start of the investigation on Dec 9 and the order on Dec 14 (derived from the two dates).",
+     "stat": "15% vs 2%",
+     "text": "of users at those top companies and at typical ones regularly used computer and browser tools in the week of Nov 15.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "82% vs 62%",
+     "text": "is the agent share in manufacturing, the highest industry, and in finance and insurance, the lowest.",
      "s": [
       1
      ]
     }
    ],
    "open": {
-    "label": "No finding yet",
-    "text": "The order does not decide whether Meta broke the law, and the probe continues. Meta calls the move unfounded, according to a Bloomberg report.",
+    "label": "Tokens are not results",
+    "text": "OpenAI says token volume measures depth of use, not business value. It also revised how it calculates the gap, so figures it published earlier may not be comparable.",
     "s": [
-     2,
-     3
+     1
     ]
    },
    "chart": {
-    "type": "diagram",
-    "zone": "WhatsApp in the UK",
-    "nodes": [
-     "Meta's Muse",
-     "Rival AI agents"
-    ],
-    "target": "Users",
-    "target_sub": "reach both"
-   },
-   "sources": [
-    {
-     "name": "UK CMA",
-     "kind": "Filing",
-     "desc": "Case page with the Dec 14 directions",
-     "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
-    },
-    {
-     "name": "UK CMA",
-     "kind": "Filing",
-     "desc": "Press release on the order, Dec 14",
-     "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
-    },
-    {
-     "name": "Oninvest",
-     "kind": "Press",
-     "desc": "Morning digest of CNBC and Bloomberg reports, Dec 15",
-     "url": "https://en.oninvest.com/article/top-stories-this-morning-nvidia-s-turnaround-in-china-oracle-s-revenue-and-a-new-release-from-openai"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-15/cma-meta-agents/"
-  },
-  {
-   "id": "gpt-63-astra",
-   "topic": "Models",
-   "date": "Dec 11",
-   "tier": "ok",
-   "evidence": "Company + data",
-   "disclosure": true,
-   "headline": "Independent tests put GPT-6.3 Astra a point behind Fable 5.2 at under a quarter of the cost",
-   "dek": "Artificial Analysis scores it 64 on its Intelligence Index against 65 for Fable 5.2. Prices stay at $8 in and $40 out per million tokens.",
-   "facts": [
-    {
-     "stat": "64 vs 65",
-     "text": "is GPT-6.3 Astra's Artificial Analysis Intelligence Index score at max effort against Claude Fable 5.2; Gemini 4 Neon scores 62 and Claude Opus 5.5 59.",
-     "s": [
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "$6.13",
-     "text": "per index task for Astra against $26.54 for Fable 5.2, under a quarter of the cost (derived from those two figures).",
-     "s": [
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "83%",
-     "text": "on Artificial Analysis's Terminal-Bench-Science, the top score, ahead of GPT-6.2 Astra at 78%.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "64%",
-     "text": "hallucination rate on AA-Omniscience, higher than Fable 5.2's 59%.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Not ahead everywhere",
-    "text": "On Artificial Analysis's coding agent index, Codex with Astra scores 55, behind Claude Code with Fable 5.2 at 58 and Gemini's Antigravity CLI at 59.",
-    "s": [
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Cost per Intelligence Index task, Artificial Analysis",
+    "type": "vbars",
+    "title": "Agent products' share of OpenAI enterprise output tokens",
     "data": [
      [
-      "GPT-6.2 Astra",
-      4.0,
-      "$4.00",
+      "May 2026",
+      38,
+      "38%",
       "ctx"
      ],
      [
-      "GPT-6.3 Astra",
-      6.13,
-      "$6.13",
+      "Nov 2026",
+      76,
+      "76%",
       "main"
-     ],
-     [
-      "Claude Fable 5.2",
-      26.54,
-      "$26.54",
-      "ctx"
      ]
     ]
    },
@@ -781,316 +1015,114 @@
     {
      "name": "OpenAI",
      "kind": "Company",
-     "desc": "GPT-6.3 Astra launch post, Dec 11",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-    },
-    {
-     "name": "OfficeChai",
-     "kind": "Press",
-     "desc": "Artificial Analysis results, in detail",
-     "url": "https://officechai.com/ai/gpt-6-3-astra-places-second-behind-fable-5-2-on-artificial-analysis-intelligence-index/"
-    },
-    {
-     "name": "Trending Topics",
-     "kind": "Press",
-     "desc": "Index scores and cost per task",
-     "url": "https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/"
+     "desc": "Enterprise Signals data page, November 2026 figures",
+     "url": "https://openai.com/signals/enterprise-data/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-15/gpt-63-astra/"
+   "url": "https://receiptswire.com/e/2026-12-16/openai-enterprise-agents/"
   },
   {
-   "id": "nscale-pause",
-   "topic": "Money",
-   "date": "Dec 10",
-   "tier": "ok",
-   "evidence": "Company + press",
-   "disclosure": true,
-   "headline": "Nscale pauses work on the West Virginia campus behind a $45B Anthropic compute deal",
-   "dek": "The neocloud says financing is not yet secured and expects to restart in Q1 2027. It also dropped a $1.65B acquisition.",
-   "facts": [
-    {
-     "stat": "$45B",
-     "text": "is Anthropic's six-year contract for compute from the first part of the Monarch campus; Bloomberg reports Anthropic can walk away if delivery is late.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "Q1 2027",
-     "text": "is when Nscale expects to close financing and resume building. It is winding down work in stages and keeping essential crews.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$30B+",
-     "text": "is what Nscale expects to spend to finish the campus, per IPO paperwork cited by Bloomberg. Its debt is $5.5B.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "-40%",
-     "text": "is how much Bloomberg Intelligence cut its 2027 to 2030 neocloud spending forecast on Dec 7, to $754.8B from $1.27T, citing financing and permits.",
-     "s": [
-      3
-     ]
-    }
-   ],
-   "open": {
-    "label": "Financing deadline",
-    "text": "The FT reports Nscale has until February to secure construction and GPU financing. Nscale said Dec 11 that it is not selling the paused project, Reuters reports.",
-    "s": [
-     1,
-     4
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Nscale's Monarch campus, $B",
-    "data": [
-     [
-      "Anthropic contract",
-      45,
-      "$45B",
-      "main"
-     ],
-     [
-      "Cost to finish (min.)",
-      30,
-      "$30B+",
-      "ctx"
-     ],
-     [
-      "Nscale debt",
-      5.5,
-      "$5.5B",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "kind": "Press",
-     "desc": "Pause, statement, stock moves, Dec 10",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html"
-    },
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "Deal terms and Anyscale exit, Dec 10",
-     "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
-    },
-    {
-     "name": "Data Center Dynamics",
-     "kind": "Press",
-     "desc": "Bloomberg Intelligence forecast cut, Dec 7",
-     "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/"
-    },
-    {
-     "name": "Reuters via Investing.com",
-     "kind": "Press",
-     "desc": "Nscale's later statement and market context, Dec 14",
-     "url": "https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-15/nscale-pause/"
-  },
-  {
-   "id": "deepseek-flash",
-   "topic": "Models",
+   "id": "nubank-agents",
+   "topic": "Agents",
    "date": "Dec 14",
    "tier": "ok",
-   "evidence": "Vendor results",
-   "disclosure": true,
-   "headline": "DeepSeek's free-to-download Flash update lifts its coding score to 61.1% from 39.2%",
-   "dek": "It costs $0.15 in and $0.60 out per million tokens off-peak. The scores are DeepSeek's own.",
+   "evidence": "Company",
+   "headline": "Nubank lets AI agents read accounts and set up Pix payments that customers must approve",
+   "dek": "A large Brazilian bank is opening accounts to outside agents, starting with a limited group and one payment method.",
    "facts": [
     {
-     "stat": "61.1%",
-     "text": "on Terminal-Bench 4.1, up from 39.2% for the previous version. Kimi K3.1 Pro scores 68.2% and Claude Opus 5.5 66.4%.",
+     "stat": "Pix only",
+     "text": "is the payment type at launch. The agent prepares a request at participating merchants, and it cannot complete a payment on its own.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "83.3%",
-     "text": "on OSWorld V2.1, a test of operating a computer, up from 74.9%.",
+     "stat": "2",
+     "text": "customer tiers, Croma and Ultravioleta, get it first, and only some of their members. Others in Brazil can join a waitlist.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "$0.60",
-     "text": "per million output tokens off-peak and $1.20 at peak hours, with input at $0.15 and $0.30.",
+     "stat": "5",
+     "text": "kinds of data can be shared, as the customer chooses: balances, transactions, statements, purchases and card limits.",
      "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "MIT",
-     "text": "is the license, so companies can download, change and sell it. The checkpoint is about 511 GB, beyond ordinary computers.",
-     "s": [
-      2
+      1
      ]
     }
    ],
    "open": {
-    "label": "No outside tests yet",
-    "text": "The reports we read cite no independent benchmark of this version, and scores for rival models come from different test setups.",
+    "label": "Scale and limits",
+    "text": "Nubank gave no customer count, default spending cap or date for wider access. Customers set their own limits in the app.",
     "s": [
      1,
      2
     ]
    },
    "chart": {
-    "type": "hbars",
-    "title": "Terminal-Bench 4.1, vendor-reported",
-    "max": 100,
-    "data": [
-     [
-      "Kimi K3.1 Pro",
-      68.2,
-      "68.2%",
-      "ctx"
-     ],
-     [
-      "Claude Opus 5.5",
-      66.4,
-      "66.4%",
-      "ctx"
-     ],
-     [
-      "DeepSeek Flash, new",
-      61.1,
-      "61.1%",
-      "main"
-     ],
-     [
-      "DeepSeek Flash, previous",
-      39.2,
-      "39.2%",
-      "ctx"
-     ]
-    ]
+    "type": "diagram",
+    "zone": "Your AI agent",
+    "nodes": [
+     "Reads balances",
+     "Finds products",
+     "Prepares Pix"
+    ],
+    "target": "You",
+    "target_sub": "approve each"
    },
    "sources": [
     {
-     "name": "VentureBeat",
-     "kind": "Press",
-     "desc": "Release, benchmarks and pricing, Dec 14",
-     "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+     "name": "Nubank",
+     "kind": "Company",
+     "desc": "Launch announcement, Dec 14",
+     "url": "https://nu.com/en/newsroom/company/nubank-customers-can-now-use-ai-agents-to-check-their-accounts-and-prepare-online-payments"
     },
     {
-     "name": "MarkTechPost",
+     "name": "The Paypers",
      "kind": "Press",
-     "desc": "Old and new scores, license and size, Dec 14",
-     "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
+     "desc": "Permissions and rollout, Dec 15",
+     "url": "https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-15/deepseek-flash/"
-  },
-  {
-   "id": "spotify-cuts",
-   "topic": "Jobs",
-   "date": "Dec 9",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "Spotify cuts about 400 jobs, 5% of staff, as its co-CEOs point to AI",
-   "dek": "About 250 more roles may be affected in 2027, and the company expects further cuts next year.",
-   "facts": [
-    {
-     "stat": "~400",
-     "text": "jobs, about 5% of the workforce, the co-CEOs told staff on Dec 9.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~250",
-     "text": "roles may be affected in 2027 by proposed changes in some countries.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$5.4B",
-     "text": "was third-quarter revenue, up 16%, with premium subscribers up 9% to 306 million: the cuts come during growth.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "How much is AI",
-    "text": "The co-CEOs called AI the biggest shift since piracy and the move to mobile, but did not say how many roles AI replaces.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "units",
-    "k": 5,
-    "big": "5%",
-    "label": "of Spotify's workforce, about 400 people"
-   },
-   "sources": [
-    {
-     "name": "UPI via Yahoo Finance",
-     "kind": "Press",
-     "desc": "Report on the staff memo, Dec 9",
-     "url": "https://finance.yahoo.com/media-advertising/articles/spotify-cut-5-workforce-150603654.html"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-15/spotify-cuts/"
+   "url": "https://receiptswire.com/e/2026-12-16/nubank-agents/"
   }
  ],
  "brief": [
   {
+   "id": "nvidia-payment-terms",
+   "kick": "Money",
+   "big": "364 days",
+   "line": "Amazon has almost a year to pay Nvidia for its most advanced chips, the FT reports."
+  },
+  {
    "id": "nvidia-china-halt",
    "kick": "Chips",
-   "big": "4 chips",
-   "line": "Nvidia has stopped shipping four AI chips to China that US rules allow, Reuters reports."
+   "big": "-3.6%",
+   "line": "Nvidia's fall on Tuesday after Reuters reported it stopped shipping four AI chips to China."
   },
   {
    "id": "oracle-q2",
    "kick": "Chips",
    "big": "-$24.4B",
-   "line": "Oracle's free cash flow last quarter, as capital spending outran revenue."
-  },
-  {
-   "id": "cloudflare-deal",
-   "kick": "Chips",
-   "big": "$8.6B",
-   "line": "Cloudflare's seven-year CPU deal with an AI company it will not name."
+   "line": "Oracle's free cash flow last quarter. Its shares still rose 9.9%."
   },
   {
    "id": "anthropic-ipo",
    "kick": "Money",
-   "big": "303M",
-   "line": "Anthropic shares can be sold from today, the first large release since the IPO."
+   "big": "$129.22",
+   "line": "Anthropic's record close, on the day up to 303M more shares could be sold."
   },
   {
-   "id": "gemini-agent",
-   "kick": "Agents",
-   "big": "Free",
-   "line": "Google's Gemini agent can now shop and phone businesses, with checkout in the US only."
+   "id": "westpac-agents",
+   "kick": "Jobs",
+   "big": "12,000",
+   "line": "Westpac plans to move work from its offshore contractors to AI agents, the AFR reports."
   }
  ],
  "coming": [
-  [
-   "Tue",
-   "Dec 15",
-   "Up to 303M Anthropic shares can be sold",
-   "anthropic-ipo"
-  ],
   [
    "Thu",
    "Dec 17",
