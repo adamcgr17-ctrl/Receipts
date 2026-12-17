@@ -1,0 +1,1096 @@
+{
+ "published_at": "2026-12-17T06:02-06:00",
+ "stories": [
+  {
+   "id": "states-sue-ai-labs",
+   "topic": "Models",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Court papers, via press",
+   "headline": "Four states sue nine AI companies to halt high-risk models until outside monitors clear them",
+   "dek": "Two Republican and two Democratic attorneys general want independent sign-off before the riskiest models are trained or released.",
+   "facts": [
+    {
+     "stat": "9",
+     "text": "companies are named: OpenAI, Anthropic, Google, Meta and SpaceX, plus DeepSeek, Alibaba, Moonshot AI and Z.ai of China.",
+     "s": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "4",
+     "text": "states filed in federal court in Rhode Island: Rhode Island, New Mexico, Kentucky and New Hampshire. Their emergency motion covers only the five US companies.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "10%",
+     "text": "of computing power, at least, would have to go to safety research under the order the states want. They seek no money.",
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "stat": "8",
+     "text": "companies are now in a separate, voluntary White House safety accord, after Amazon and Microsoft joined. Plans from the first six are due Dec 31.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "What the companies say",
+    "text": "Anthropic disputes the claims but says oversight of the most advanced models should be required by law. OpenAI says it has tightened its controls. No ruling or hearing date was reported.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 10,
+    "big": "10%+",
+    "label": "of each company's computing power would go to safety research, if the states win"
+   },
+   "sources": [
+    {
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "The complaint and emergency motion, Dec 17",
+     "url": "https://techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm"
+    },
+    {
+     "name": "NBC Montana",
+     "kind": "Press",
+     "desc": "Claims, court and parties, Dec 16",
+     "url": "https://nbcmontana.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+    },
+    {
+     "name": "TechSpot",
+     "kind": "Press",
+     "desc": "Remedies sought and company responses",
+     "url": "https://www.techspot.com/news/115007-four-states-sue-ai-giants-over-extinction-risks.html"
+    },
+    {
+     "name": "Chip Dispatch",
+     "kind": "Press",
+     "desc": "Amazon and Microsoft join the accord",
+     "url": "https://chipdispatch.com/articles/amazon-and-microsoft-join-white-house-super-intelligence-accord-pact-now-eight-f"
+    }
+   ],
+   "disclosure": true
+  },
+  {
+   "id": "google-ftc-gemini",
+   "topic": "Models",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Regulator, via press",
+   "headline": "Google to pay $1B over opening Gemini to children under 13, the largest US deal of its kind",
+   "dek": "Google is also dropping a plan that would have cut off Search at schools that turned its AI features off.",
+   "facts": [
+    {
+     "stat": "$1B",
+     "text": "settles US Federal Trade Commission claims that Google gave under-13s Gemini without getting parental consent first.",
+     "s": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "2.5x",
+     "text": "is how it compares with the previous record under the same children's privacy law, TikTok's $400M in August (derived: $1B over $400M).",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "No AI",
+     "text": "is the idea of a new web search mode for schools and parents, which drops AI Overviews, AI Mode and Lens.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "When, and on what terms",
+    "text": "Google says only that the school option comes in the months ahead. Reports do not say whether a judge has approved the deal or whether Google admits the claims.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Children's privacy settlements, $M",
+    "data": [
+     [
+      "Google, Gemini, 2026",
+      1000,
+      "$1B",
+      "main"
+     ],
+     [
+      "TikTok, 2026",
+      400,
+      "$400M",
+      "ctx"
+     ],
+     [
+      "Google and YouTube, 2019",
+      170,
+      "$170M",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Fortune",
+     "kind": "Press",
+     "desc": "Terms, past settlements and who gets the money",
+     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    },
+    {
+     "name": "TechCrunch",
+     "kind": "Press",
+     "desc": "Settlement and Google's statement",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "What is still not known, Dec 17",
+     "url": "https://www.techtimes.com/articles/332693/20261217/google-agrees-1-billion-ftc-settlement-promises-schools-parents-ai-free-search-no-date-given.htm"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-china-halt",
+   "topic": "Chips",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "China says Trump offered it more US chips, a day after Nvidia was reported to halt four there",
+   "dek": "Government policy and company practice point in different directions on a market that brought Nvidia $11.05B last quarter.",
+   "facts": [
+    {
+     "stat": "Dec 15",
+     "text": "was the dinner at which Trump told Xi Jinping the US is willing to export more chips, according to China's foreign ministry.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "4",
+     "text": "Nvidia products that US rules allow are affected, Reuters reported: the L20, RTX Pro 5000 and RTX Pro 6000D, plus canceled December shipments of the RTX Pro 5500.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "stat": "$123.28",
+     "text": "was Nvidia's close on Wednesday, up 3.4%, after it fell 3.6% the day before.",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "$11.05B",
+     "text": "was Nvidia revenue from China and Hong Kong in the quarter ended Oct 25, up from $2.97B a year earlier.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Which chips, if any",
+    "text": "Beijing did not say whether this means chips already approved or looser limits. The White House had not commented by Wednesday morning, and Nvidia had not explained the halt.",
+    "s": [
+     1,
+     2,
+     4
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Nvidia revenue from China and Hong Kong, $B a quarter",
+    "data": [
+     [
+      "Oct 2025",
+      2.97,
+      "$2.97B",
+      "ctx"
+     ],
+     [
+      "Oct 2026",
+      11.05,
+      "$11.05B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "AP via Korea Times",
+     "kind": "Press",
+     "desc": "China's account of the dinner",
+     "url": "https://www.koreatimes.co.kr/world/20261217/xi-says-trump-told-him-us-could-export-more-computing-chips-to-china"
+    },
+    {
+     "name": "Forbes",
+     "kind": "Press",
+     "desc": "Readout, background and share moves",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
+    },
+    {
+     "name": "Motley Fool",
+     "kind": "Press",
+     "desc": "Dec 16 closing prices",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+    },
+    {
+     "name": "Factrail",
+     "kind": "Press",
+     "desc": "The Reuters report on the halt, and China revenue",
+     "url": "https://factrail.ai/news/nvidia-halts-china-ai-chip-shipments-us-export-controls-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "samsung-texas",
+   "topic": "Chips",
+   "date": "Dec 16",
+   "tier": "ok",
+   "evidence": "Government + press",
+   "headline": "Samsung raises its Texas chip plan to $133B from $37B, adding three advanced factories",
+   "dek": "More top-end chipmaking would move to the US, though the new factories have no opening dates.",
+   "facts": [
+    {
+     "stat": "$96B",
+     "text": "is the increase. The earlier commitment was over $37B, mainly for two Texas chip facilities.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$75B",
+     "text": "of it is for three new factories making logic chips at 2 nanometers and below, including base dies for the memory used with AI chips.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "2027",
+     "text": "is the target for mass production at the first factory in Taylor. The second is due to start production in 2030.",
+     "s": [
+      2,
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "A ceiling, not a schedule",
+    "text": "The $133B is a maximum with no spending deadline, and no customers were named. A US tax credit for chip factories expires at the end of this year; the industry wants it extended.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Samsung's planned investment in Texas",
+    "data": [
+     [
+      "Earlier plan",
+      37,
+      "$37B+",
+      "ctx"
+     ],
+     [
+      "New plan",
+      133,
+      "up to $133B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "US Commerce Department",
+     "kind": "Filing",
+     "desc": "Announcement, Dec 16",
+     "url": "https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor"
+    },
+    {
+     "name": "Korea Times",
+     "kind": "Press",
+     "desc": "Factory timeline and the tax credit",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
+    },
+    {
+     "name": "Trend & Ticker",
+     "kind": "Press",
+     "desc": "What the announcement leaves out",
+     "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-17/samsung-texas-133-billion-taylor-fabs"
+    }
+   ]
+  },
+  {
+   "id": "pentagon-ai-compute",
+   "topic": "Money",
+   "date": "Dec 15",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Trump administration asks Congress for about $50B for Pentagon AI, mostly computing power",
+   "dek": "The request is nearly half the size of the whole US intelligence budget, and Congress has not acted on it.",
+   "facts": [
+    {
+     "stat": "~$50B",
+     "text": "in extra AI funding is sought for the Defense Department, the Washington Post reported on Dec 15.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$109B",
+     "text": "was the entire US intelligence budget last fiscal year, for comparison.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2",
+     "text": "kinds of spending are planned: more use of commercial AI models, and possibly Pentagon-built data centers for secret information.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Is computing the bottleneck",
+    "text": "Two former intelligence officials doubted it, pointing to slow security approvals and staff using models several versions old. The Pentagon declined to comment.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "US government spending, $B",
+    "data": [
+     [
+      "Pentagon AI request",
+      50,
+      "~$50B",
+      "main"
+     ],
+     [
+      "Intelligence budget, last fiscal year",
+      109,
+      "$109B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "AI Brief",
+     "kind": "Press",
+     "desc": "Summary of the Washington Post's report",
+     "url": "https://dailyaibrief.com/news/pentagon-50-billion-ai-computing-power-congress-pqkoYhv5"
+    },
+    {
+     "name": "Political Wire",
+     "kind": "Press",
+     "desc": "Washington Post report, Dec 15",
+     "url": "https://politicalwire.com/2026/12/15/pentagon-requests-50-billion-for-computing-power/"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-chip-loan",
+   "topic": "Money",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Anthropic is in talks to borrow $17B for Nvidia chips, the first test of Nvidia's $500B plan",
+   "dek": "Nvidia lined up Wall Street money in August to help customers buy its chips. None of it had been used by November.",
+   "facts": [
+    {
+     "stat": "$17B",
+     "text": "of debt, about, is being arranged by Goldman Sachs, Apollo and Blackstone, Bloomberg reports. Anthropic declined to comment.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "25%",
+     "text": "is the most Nvidia can backstop under its plan. Broadcom backed about 85% of an earlier $35B chip deal for Anthropic.",
+     "s": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "stat": "$63B",
+     "text": "is what lenders agreed in October to provide Anthropic for Broadcom chips and networking gear.",
+     "s": [
+      3,
+      4
+     ]
+    },
+    {
+     "stat": "$131.40",
+     "text": "was Anthropic's share price at Wednesday's close, a second record in a row. The stock joins the Nasdaq-100 on Dec 21.",
+     "s": [
+      5
+     ]
+    }
+   ],
+   "open": {
+    "label": "Will it close",
+    "text": "The talks are at an early stage, and the size and structure could change. Some lenders want Nvidia to guarantee a bigger share.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Debt for Anthropic chips, $B",
+    "data": [
+     [
+      "Broadcom chips, agreed in October",
+      63,
+      "$63B",
+      "ctx"
+     ],
+     [
+      "Google-designed chips, earlier deal",
+      35,
+      "$35B",
+      "ctx"
+     ],
+     [
+      "Nvidia chips, in talks",
+      17,
+      "~$17B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Reuters via MarketScreener",
+     "kind": "Press",
+     "desc": "Summary of the Bloomberg report, Dec 16",
+     "url": "https://www.marketscreener.com/news/goldman-apollo-in-talks-for-anthropic-s-17-billion-chip-financing-bloomberg-news-reports-ce7850dcda89fe23"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Lenders and the state of Nvidia's plan",
+     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
+    },
+    {
+     "name": "Yahoo Finance",
+     "kind": "Press",
+     "desc": "Nvidia's backstop and cash position",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html"
+    },
+    {
+     "name": "The Outpost",
+     "kind": "Press",
+     "desc": "Earlier chip debts and terms",
+     "url": "https://theoutpost.ai/news-story/anthropic-lines-up-17-billion-in-chip-debt-and-nvidia-s-wall-street-plan-gets-its-first-test-35269"
+    },
+    {
+     "name": "FinanceFeeds",
+     "kind": "Press",
+     "desc": "Dec 16 close and coming dates",
+     "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/"
+    }
+   ],
+   "disclosure": true
+  },
+  {
+   "id": "openai-bank-credit",
+   "topic": "Money",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Some banks resist expanding OpenAI's $5.2B credit line before its IPO, Reuters reports",
+   "dek": "Banks usually join such loans to win IPO work, but some do not want more exposure to OpenAI.",
+   "facts": [
+    {
+     "stat": "$5.2B",
+     "text": "is the size of the credit line, which OpenAI has not drawn on. Lenders include JPMorgan, Citigroup, Goldman Sachs and Morgan Stanley.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$15B",
+     "text": "is the credit line rival Anthropic secured in September, before its November IPO.",
+     "s": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "$45B",
+     "text": "is the cash OpenAI expects to burn in 2026, up from an earlier forecast of $25B, The Information reported.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$1.25T",
+     "text": "is the valuation OpenAI got in its private funding round in November.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much it raised last month",
+    "text": "Reports differ: some put the November private round at about $11B, another at about $15B. OpenAI had not commented on the credit talks in these reports.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Bank credit lines, $B",
+    "data": [
+     [
+      "Anthropic, September",
+      15,
+      "$15B",
+      "ctx"
+     ],
+     [
+      "OpenAI, now",
+      5.2,
+      "$5.2B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Investing.com via Yahoo",
+     "kind": "Press",
+     "desc": "Summary of the Reuters report, Dec 16",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-said-face-bank-resistance-154604515.html"
+    },
+    {
+     "name": "Longbridge",
+     "kind": "Press",
+     "desc": "Terms of the credit line and cash burn",
+     "url": "https://longbridge.com/en/news/308955226"
+    },
+    {
+     "name": "Benzinga",
+     "kind": "Press",
+     "desc": "Sourcing and the $15B round figure",
+     "url": "https://www.benzinga.com/markets/private-markets/26/12/64227841/banks-are-reportedly-getting-cold-feet-on-lending-openai-more-money"
+    }
+   ],
+   "disclosure": true
+  },
+  {
+   "id": "databricks-round",
+   "topic": "Money",
+   "date": "Dec 16",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "Databricks raises $4B at a $236B valuation as its yearly revenue pace passes $8B",
+   "dek": "Investors are still paying up for companies that sell the data plumbing behind AI agents.",
+   "facts": [
+    {
+     "stat": "$236B",
+     "text": "is the new valuation, up from $134B in December 2025. TPG led the round.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$8B+",
+     "text": "is annualized revenue, passed during its third quarter and growing more than 70% from a year earlier.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "29.5x",
+     "text": "is the valuation divided by annualized revenue (derived: $236B over $8B).",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Profit and IPO timing",
+    "text": "The release gives no figures for profit, cash flow or AI product sales, and no listing plan. Growth also slowed from more than 80% the quarter before.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Databricks valuation, $B",
+    "data": [
+     [
+      "Dec 2025",
+      134,
+      "$134B",
+      "ctx"
+     ],
+     [
+      "Dec 2026",
+      236,
+      "$236B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Databricks",
+     "kind": "Company",
+     "desc": "Funding announcement, Dec 16",
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    },
+    {
+     "name": "Value Add VC",
+     "kind": "Press",
+     "desc": "Earlier rounds and growth rates",
+     "url": "https://valueaddvc.com/pulse/databricks-4b-236b-valuation-tpg-8b-run-rate-2026"
+    }
+   ]
+  },
+  {
+   "id": "goldman-ai-jobs",
+   "topic": "Jobs",
+   "date": "Dec 15",
+   "tier": "warn",
+   "evidence": "Research, via press",
+   "headline": "AI is slowing US hiring by about 5,000 jobs a month, Goldman says, not the 16,000 it estimated",
+   "dek": "The lower figure comes from a new method, not a stronger job market. Goldman finds slower hiring rather than layoffs.",
+   "facts": [
+    {
+     "stat": "5,000",
+     "text": "jobs a month is AI's drag on US payroll growth, with no net effect on the unemployment rate.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "-2%",
+     "text": "is the change in jobs in the industries AI can most easily replace since ChatGPT launched. Where AI mostly assists workers, jobs rose about 5%.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "~25%",
+     "text": "is the rate of AI adoption so far in administrative and clerical jobs, which rank among the most replaceable.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "19%",
+     "text": "is how far employment of workers aged 22 to 25 in exposed jobs runs below the expected level, per a separate Stanford study.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Layoffs tell another story",
+    "text": "Goldman found no meaningful link between AI exposure and layoffs. The Stanford researchers say their own findings are descriptive and do not prove AI caused the gap.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Goldman's estimate of US jobs lost to AI per month",
+    "data": [
+     [
+      "April 2026",
+      16000,
+      "16,000",
+      "ctx"
+     ],
+     [
+      "Dec 2026",
+      5000,
+      "5,000",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Fortune",
+     "kind": "Press",
+     "desc": "Goldman's note and method, Dec 16",
+     "url": "https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap"
+    },
+    {
+     "name": "Benzinga",
+     "kind": "Press",
+     "desc": "Goldman's note and the Stanford study",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64196037/ai-could-reduce-us-payroll-growth-by-5000-jobs-a-month-goldman-sachs-warns-with-back-office-roles-most-exposed"
+    }
+   ]
+  },
+  {
+   "id": "gemini-titanium",
+   "topic": "Models",
+   "date": "Dec 16",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "Google limits a new cyber model to vetted partners after testers report 100+ unknown flaws",
+   "dek": "Approved defenders get it first, at less than half the price of rival OpenAI cyber models. Google plans wider access later.",
+   "facts": [
+    {
+     "stat": "100+",
+     "text": "previously unknown flaws were reported by five researchers or groups given 48 hours with Gemini Titanium, Google says.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "140",
+     "text": "previously unknown vulnerabilities were found by Chrome's security team using the model.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$6 / $30",
+     "text": "is the price per million input and output tokens, for approved partners only.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "No outside check yet",
+    "text": "Most of the results come from Google or its partners, and the flaws are still being disclosed to the affected vendors, so outsiders cannot verify the count.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Price per million output tokens",
+    "data": [
+     [
+      "GPT-6 Cyber",
+      100,
+      "$100",
+      "ctx"
+     ],
+     [
+      "GPT-5.6 Cyber",
+      75,
+      "$75",
+      "ctx"
+     ],
+     [
+      "Gemini Titanium",
+      30,
+      "$30",
+      "main"
+     ],
+     [
+      "Gemini 4 Neon, general use",
+      15,
+      "$15",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Google",
+     "kind": "Company",
+     "desc": "Launch post with tests and pricing, Dec 16",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "name": "LLMTest",
+     "kind": "Press",
+     "desc": "Access, rival prices and what is unverified",
+     "url": "https://llmtest.io/blog/gemini-titanium-price-access-2026"
+    }
+   ]
+  },
+  {
+   "id": "adobe-agent-shopping",
+   "topic": "Agents",
+   "date": "Dec 16",
+   "tier": "ok",
+   "evidence": "Company + press",
+   "headline": "Adobe unveils tools to sell to AI shopping agents, still under 0.5% of checkouts at Adyen",
+   "dek": "Software makers are preparing stores for buyers that are not people, well before those buyers matter to sales.",
+   "facts": [
+    {
+     "stat": "1 in 10",
+     "text": "retail pages that agents visited returned an error over Cyber Week, by Adobe's count of US retail sites.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "<0.5%",
+     "text": "of transactions on payment company Adyen's network were completed by agents from Black Friday to Cyber Monday.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$224 vs $99",
+     "text": "is the average agent order against a direct one over Cyber Week, on fraud-prevention company Forter's network.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "+91%",
+     "text": "is the yearly rise in visits from AI chat tools to US retail sites on Cyber Monday, per Adobe.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who lets agents in",
+    "text": "Adobe supports the Personal Agent Protocol, which Meta's Muse uses to identify itself. Amazon blocks Muse and other agents. Adobe gave no release dates for the tools.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Average order on Forter's network, Cyber Week",
+    "data": [
+     [
+      "Placed by an AI agent",
+      224,
+      "$224",
+      "main"
+     ],
+     [
+      "Placed directly",
+      99,
+      "$99",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Adobe",
+     "kind": "Company",
+     "desc": "Announcement with Cyber Week data, Dec 16",
+     "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools"
+    },
+    {
+     "name": "Briefs Finance",
+     "kind": "Press",
+     "desc": "Adyen data and retailer limits, Dec 3",
+     "url": "https://www.briefs.co/news/ai-drives-holiday-browsing-but-agent-checkouts-barely-regist/"
+    },
+    {
+     "name": "Forter",
+     "kind": "Data",
+     "desc": "Cyber Week agent orders on its network, Dec 1",
+     "url": "https://www.forter.com/blog/ai-shopping-agents-cyber-week/"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-agents",
+   "topic": "Agents",
+   "date": "Dec 15",
+   "tier": "ok",
+   "evidence": "Company data",
+   "headline": "Anthropic ran about 43,000 AI agents at once in October, eight for each of its employees",
+   "dek": "The report is a rare look at what heavy agent use does inside a company, and at where adding more agents stops helping.",
+   "facts": [
+    {
+     "stat": "43,000",
+     "text": "agents ran at once on its most-used internal platform in October, up from about 30,000 in August. It had about 5,300 employees.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "72%",
+     "text": "of agents worked in teams of 10 or more in October, up from 1% in March.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "10x",
+     "text": "faster is how quickly a team of 100 agents got to 95% of its final score compared with a team of 10, using 14% more output tokens.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "75% vs 85%",
+     "text": "of code changes by agents and by humans, respectively, were still in place a month later.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Activity is not output",
+    "text": "Anthropic says message and code counts likely overstate productivity. One agent team asked another for permission about 61,000 times in a single day.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Anthropic, 2026",
+    "data": [
+     [
+      "Agents running at once, October",
+      43000,
+      "~43,000",
+      "main"
+     ],
+     [
+      "Agents running at once, August",
+      30000,
+      "~30,000",
+      "ctx"
+     ],
+     [
+      "Employees",
+      5300,
+      "~5,300",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Evidence from scaling agents, December 2026",
+     "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "Summary and caveats, Dec 16",
+     "url": "https://stockanalysis.com/news/anthropic-agents-outnumber-employees/"
+    }
+   ],
+   "disclosure": true
+  }
+ ],
+ "brief": [
+  {
+   "id": "states-sue-ai-labs",
+   "kick": "Models",
+   "big": "9",
+   "line": "AI companies sued by four states that want high-risk models halted until outside monitors clear them."
+  },
+  {
+   "id": "google-ftc-gemini",
+   "kick": "Models",
+   "big": "$1B",
+   "line": "Google settles US claims that it opened Gemini to children under 13 without asking parents."
+  },
+  {
+   "id": "nvidia-china-halt",
+   "kick": "Chips",
+   "big": "$11.05B",
+   "line": "Nvidia's last quarter in China, where Beijing says Trump offered more US chips."
+  },
+  {
+   "id": "samsung-texas",
+   "kick": "Chips",
+   "big": "$133B",
+   "line": "Samsung's new ceiling for chip investment in Texas, up from $37B."
+  },
+  {
+   "id": "anthropic-chip-loan",
+   "kick": "Money",
+   "big": "$17B",
+   "line": "The debt Anthropic is discussing to buy Nvidia chips, Bloomberg reports."
+  }
+ ],
+ "coming": [
+  [
+   "Thu",
+   "Dec 17",
+   "Lutnick testifies to the Senate on Nvidia chips",
+   "nvidia-china-halt"
+  ],
+  [
+   "Mon",
+   "Dec 21",
+   "Anthropic joins the Nasdaq-100",
+   "anthropic-chip-loan"
+  ],
+  [
+   "Thu",
+   "Dec 31",
+   "AI safety accord plans due from six companies",
+   "states-sue-ai-labs"
+  ],
+  [
+   "Thu",
+   "Dec 31",
+   "US chip factory tax credit expires",
+   "samsung-texas"
+  ]
+ ]
+}

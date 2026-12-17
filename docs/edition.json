@@ -1,155 +1,122 @@
 {
- "date": "2026-12-16",
- "published_at": "2026-12-16T06:02-06:00",
- "url": "https://receiptswire.com/e/2026-12-16/",
+ "date": "2026-12-17",
+ "published_at": "2026-12-17T06:02-06:00",
+ "url": "https://receiptswire.com/e/2026-12-17/",
  "stories": [
   {
-   "id": "nvidia-payment-terms",
-   "topic": "Money",
-   "date": "Dec 15",
+   "id": "states-sue-ai-labs",
+   "topic": "Models",
+   "date": "Dec 16",
    "tier": "warn",
-   "evidence": "Press + filing",
-   "headline": "Nvidia gives Amazon 364 days to pay for AI chips, FT reports, as customers owe it $81B",
-   "dek": "The chip buildout runs partly on Nvidia's own credit: sales can be booked now while the cash arrives up to a year later.",
+   "evidence": "Court papers, via press",
+   "headline": "Four states sue nine AI companies to halt high-risk models until outside monitors clear them",
+   "dek": "Two Republican and two Democratic attorneys general want independent sign-off before the riskiest models are trained or released.",
    "facts": [
     {
-     "stat": "364 days",
-     "text": "is how long Amazon has to pay for deliveries under a contract covering tens of billions of dollars of Nvidia's most advanced chips.",
+     "stat": "9",
+     "text": "companies are named: OpenAI, Anthropic, Google, Meta and SpaceX, plus DeepSeek, Alibaba, Moonshot AI and Z.ai of China.",
      "s": [
+      1,
       2,
       3
      ]
     },
     {
-     "stat": "90 days",
-     "text": "is the payment window Meta secured in a separate deal. Nvidia's payments are otherwise generally due shortly after delivery.",
+     "stat": "4",
+     "text": "states filed in federal court in Rhode Island: Rhode Island, New Mexico, Kentucky and New Hampshire. Their emergency motion covers only the five US companies.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "$81.0B",
-     "text": "was owed to Nvidia by customers on Oct 25, up from $38.5B on Jan 25, according to its quarterly filing.",
+     "stat": "10%",
+     "text": "of computing power, at least, would have to go to safety research under the order the states want. They seek no money.",
      "s": [
-      1
+      1,
+      3
      ]
     },
     {
-     "stat": "64 days",
-     "text": "is the average time Nvidia now takes to collect payment, up from 51 in January, by press calculations from its filings.",
+     "stat": "8",
+     "text": "companies are now in a separate, voluntary White House safety accord, after Amazon and Microsoft joined. Plans from the first six are due Dec 31.",
      "s": [
-      2,
       4
      ]
     }
    ],
    "open": {
-    "label": "How far the lending goes",
-    "text": "Oracle has a separate equipment loan of up to $15.7B at 5.5%. Semafor reports Nvidia is the lender; Oracle declined to comment and Reuters could not verify it.",
+    "label": "What the companies say",
+    "text": "Anthropic disputes the claims but says oversight of the most advanced models should be required by law. OpenAI says it has tightened its controls. No ruling or hearing date was reported.",
     "s": [
-     5
+     1,
+     3
     ]
    },
    "chart": {
-    "type": "vbars",
-    "title": "Owed to Nvidia by customers at quarter end, $B",
-    "data": [
-     [
-      "Jan",
-      38.5,
-      "$38.5B",
-      "ctx"
-     ],
-     [
-      "Apr",
-      40.7,
-      "$40.7B",
-      "ctx"
-     ],
-     [
-      "Jul",
-      63.1,
-      "$63.1B",
-      "ctx"
-     ],
-     [
-      "Oct",
-      81.0,
-      "$81.0B",
-      "main"
-     ]
-    ]
+    "type": "units",
+    "k": 10,
+    "big": "10%+",
+    "label": "of each company's computing power would go to safety research, if the states win"
    },
    "sources": [
     {
-     "name": "Nvidia 10-Q",
-     "kind": "Filing",
-     "desc": "Receivables and payment terms, quarter ended Oct 25",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "The complaint and emergency motion, Dec 17",
+     "url": "https://techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm"
     },
     {
-     "name": "CoinDesk",
+     "name": "NBC Montana",
      "kind": "Press",
-     "desc": "Summary of the FT report, Dec 15",
-     "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows"
+     "desc": "Claims, court and parties, Dec 16",
+     "url": "https://nbcmontana.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
     },
     {
-     "name": "The Next Web",
+     "name": "TechSpot",
      "kind": "Press",
-     "desc": "Amazon and Meta terms, per the FT",
-     "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"
+     "desc": "Remedies sought and company responses",
+     "url": "https://www.techspot.com/news/115007-four-states-sue-ai-giants-over-extinction-risks.html"
     },
     {
-     "name": "AI Stock Wire",
+     "name": "Chip Dispatch",
      "kind": "Press",
-     "desc": "Receivables and collection time by quarter",
-     "url": "https://aistockwire.com/blog/how-long-nvidia-nvda-customers-take-to-pay-amazon-364-days-december-2026"
-    },
-    {
-     "name": "Construction Review",
-     "kind": "Press",
-     "desc": "Oracle's equipment loan and the Semafor report, Dec 16",
-     "url": "https://constructionreviewonline.com/15-7bn-oracle-data-center-equipment-financing-nvidia-deal-supports-ai-infrastructure-expansion/"
+     "desc": "Amazon and Microsoft join the accord",
+     "url": "https://chipdispatch.com/articles/amazon-and-microsoft-join-white-house-super-intelligence-accord-pact-now-eight-f"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-16/nvidia-payment-terms/"
+   "disclosure": true,
+   "url": "https://receiptswire.com/e/2026-12-17/states-sue-ai-labs/"
   },
   {
-   "id": "nvidia-china-halt",
-   "topic": "Chips",
-   "date": "Dec 15",
+   "id": "google-ftc-gemini",
+   "topic": "Models",
+   "date": "Dec 16",
    "tier": "warn",
-   "evidence": "Press report",
-   "headline": "Nvidia halts four AI chips for China that US rules allow; shares fall to lowest since May 2025",
-   "dek": "China and Hong Kong brought in $11.05B last quarter, nearly four times a year earlier. The reason for the halt is not known.",
+   "evidence": "Regulator, via press",
+   "headline": "Google to pay $1B over opening Gemini to children under 13, the largest US deal of its kind",
+   "dek": "Google is also dropping a plan that would have cut off Search at schools that turned its AI features off.",
    "facts": [
     {
-     "stat": "4",
-     "text": "products are covered, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to two unnamed people cited by Reuters.",
+     "stat": "$1B",
+     "text": "settles US Federal Trade Commission claims that Google gave under-13s Gemini without getting parental consent first.",
      "s": [
       1,
+      2,
       3
      ]
     },
     {
-     "stat": "-3.6%",
-     "text": "was Nvidia's move on Tuesday, to about $119, its lowest close since May 2025. Its record close was $239.24 on Oct 6.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "$11.05B",
-     "text": "was Nvidia's revenue from customers in China and Hong Kong in the quarter ended Oct 25, up from $2.97B a year earlier.",
+     "stat": "2.5x",
+     "text": "is how it compares with the previous record under the same children's privacy law, TikTok's $400M in August (derived: $1B over $400M).",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "$35B+",
-     "text": "is the combined sticker price of the 3 million-plus RTX Pro 5500 cards ordered by ByteDance, Alibaba and Tencent. Small shipments due this month were canceled.",
+     "stat": "No AI",
+     "text": "is the idea of a new web search mode for schools and parents, which drops AI Overviews, AI Mode and Lens.",
      "s": [
       1,
       2
@@ -157,10 +124,105 @@
     }
    ],
    "open": {
-    "label": "Why, and for how long",
-    "text": "The sources gave no reason or end date, and Nvidia did not respond to Reuters. Commerce Secretary Howard Lutnick testifies on chip export enforcement on Thursday.",
+    "label": "When, and on what terms",
+    "text": "Google says only that the school option comes in the months ahead. Reports do not say whether a judge has approved the deal or whether Google admits the claims.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Children's privacy settlements, $M",
+    "data": [
+     [
+      "Google, Gemini, 2026",
+      1000,
+      "$1B",
+      "main"
+     ],
+     [
+      "TikTok, 2026",
+      400,
+      "$400M",
+      "ctx"
+     ],
+     [
+      "Google and YouTube, 2019",
+      170,
+      "$170M",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Fortune",
+     "kind": "Press",
+     "desc": "Terms, past settlements and who gets the money",
+     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    },
+    {
+     "name": "TechCrunch",
+     "kind": "Press",
+     "desc": "Settlement and Google's statement",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "What is still not known, Dec 17",
+     "url": "https://www.techtimes.com/articles/332693/20261217/google-agrees-1-billion-ftc-settlement-promises-schools-parents-ai-free-search-no-date-given.htm"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-17/google-ftc-gemini/"
+  },
+  {
+   "id": "nvidia-china-halt",
+   "topic": "Chips",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "China says Trump offered it more US chips, a day after Nvidia was reported to halt four there",
+   "dek": "Government policy and company practice point in different directions on a market that brought Nvidia $11.05B last quarter.",
+   "facts": [
+    {
+     "stat": "Dec 15",
+     "text": "was the dinner at which Trump told Xi Jinping the US is willing to export more chips, according to China's foreign ministry.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "4",
+     "text": "Nvidia products that US rules allow are affected, Reuters reported: the L20, RTX Pro 5000 and RTX Pro 6000D, plus canceled December shipments of the RTX Pro 5500.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "stat": "$123.28",
+     "text": "was Nvidia's close on Wednesday, up 3.4%, after it fell 3.6% the day before.",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "$11.05B",
+     "text": "was Nvidia revenue from China and Hong Kong in the quarter ended Oct 25, up from $2.97B a year earlier.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "Which chips, if any",
+    "text": "Beijing did not say whether this means chips already approved or looser limits. The White House had not commented by Wednesday morning, and Nvidia had not explained the halt.",
     "s": [
      1,
+     2,
      4
     ]
    },
@@ -184,182 +246,231 @@
    },
    "sources": [
     {
-     "name": "Reuters via Yahoo Finance",
+     "name": "AP via Korea Times",
      "kind": "Press",
-     "desc": "Exclusive on the halt, Dec 15",
-     "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+     "desc": "China's account of the dinner",
+     "url": "https://www.koreatimes.co.kr/world/20261217/xi-says-trump-told-him-us-could-export-more-computing-chips-to-china"
     },
     {
-     "name": "Reuters via Taipei Times",
+     "name": "Forbes",
      "kind": "Press",
-     "desc": "Follow-up with the canceled RTX Pro 5500 rack, Dec 16",
-     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+     "desc": "Readout, background and share moves",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
     },
     {
-     "name": "Chip Dispatch",
+     "name": "Motley Fool",
      "kind": "Press",
-     "desc": "Share price and prior halts, Dec 15",
-     "url": "https://chipdispatch.com/articles/nvidia-halts-four-us-approved-ai-chips-for-china-as-stock-sinks-to-119"
+     "desc": "Dec 16 closing prices",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
     },
     {
-     "name": "tl;dr daily news",
+     "name": "Factrail",
      "kind": "Press",
-     "desc": "Preview of the Senate hearing, Dec 16",
-     "url": "https://tldrdailynews.com/news/nation/politics/lutnick-blames-treasury-as-senate-hearing-on-nvidia-scandal-looms-wesshluqgb"
+     "desc": "The Reuters report on the halt, and China revenue",
+     "url": "https://factrail.ai/news/nvidia-halts-china-ai-chip-shipments-us-export-controls-december-2026"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-16/nvidia-china-halt/"
+   "url": "https://receiptswire.com/e/2026-12-17/nvidia-china-halt/"
   },
   {
-   "id": "oracle-q2",
+   "id": "samsung-texas",
    "topic": "Chips",
-   "date": "Dec 15",
+   "date": "Dec 16",
    "tier": "ok",
-   "evidence": "Company",
-   "headline": "Oracle burns $24.4B of cash in a quarter, yet shares jump 9.9% as cloud revenue grows 80%",
-   "dek": "It spent $30.8B on capital projects, more than its $22.1B of revenue. New US chip rules also removed contracts from its backlog.",
+   "evidence": "Government + press",
+   "headline": "Samsung raises its Texas chip plan to $133B from $37B, adding three advanced factories",
+   "dek": "More top-end chipmaking would move to the US, though the new factories have no opening dates.",
    "facts": [
     {
-     "stat": "$10.0B",
-     "text": "was cloud infrastructure revenue in the quarter ended Nov 30, up 146%. Total revenue rose 38% to $22.1B.",
+     "stat": "$96B",
+     "text": "is the increase. The earlier commitment was over $37B, mainly for two Texas chip facilities.",
      "s": [
-      1,
-      3
+      1
      ]
     },
     {
-     "stat": "-$24.4B",
-     "text": "was free cash flow: $6.4B of operating cash flow against $30.8B of capital spending.",
+     "stat": "$75B",
+     "text": "of it is for three new factories making logic chips at 2 nanometers and below, including base dies for the memory used with AI chips.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "2027",
+     "text": "is the target for mass production at the first factory in Taylor. The second is due to start production in 2030.",
      "s": [
       2,
       3
      ]
+    }
+   ],
+   "open": {
+    "label": "A ceiling, not a schedule",
+    "text": "The $133B is a maximum with no spending deadline, and no customers were named. A US tax credit for chip factories expires at the end of this year; the industry wants it extended.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Samsung's planned investment in Texas",
+    "data": [
+     [
+      "Earlier plan",
+      37,
+      "$37B+",
+      "ctx"
+     ],
+     [
+      "New plan",
+      133,
+      "up to $133B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "US Commerce Department",
+     "kind": "Filing",
+     "desc": "Announcement, Dec 16",
+     "url": "https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor"
     },
     {
-     "stat": "-$26B",
-     "text": "was the quarterly drop in contracted revenue, to $638B, despite $42B of new contracts. The finance chief cited new US rules on remote access to chips.",
+     "name": "Korea Times",
+     "kind": "Press",
+     "desc": "Factory timeline and the tax credit",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
+    },
+    {
+     "name": "Trend & Ticker",
+     "kind": "Press",
+     "desc": "What the announcement leaves out",
+     "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-17/samsung-texas-133-billion-taylor-fabs"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-17/samsung-texas/"
+  },
+  {
+   "id": "pentagon-ai-compute",
+   "topic": "Money",
+   "date": "Dec 15",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Trump administration asks Congress for about $50B for Pentagon AI, mostly computing power",
+   "dek": "The request is nearly half the size of the whole US intelligence budget, and Congress has not acted on it.",
+   "facts": [
+    {
+     "stat": "~$50B",
+     "text": "in extra AI funding is sought for the Defense Department, the Washington Post reported on Dec 15.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$109B",
+     "text": "was the entire US intelligence budget last fiscal year, for comparison.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2",
+     "text": "kinds of spending are planned: more use of commercial AI models, and possibly Pentagon-built data centers for secret information.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Is computing the bottleneck",
+    "text": "Two former intelligence officials doubted it, pointing to slow security approvals and staff using models several versions old. The Pentagon declined to comment.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "US government spending, $B",
+    "data": [
+     [
+      "Pentagon AI request",
+      50,
+      "~$50B",
+      "main"
+     ],
+     [
+      "Intelligence budget, last fiscal year",
+      109,
+      "$109B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "AI Brief",
+     "kind": "Press",
+     "desc": "Summary of the Washington Post's report",
+     "url": "https://dailyaibrief.com/news/pentagon-50-billion-ai-computing-power-congress-pqkoYhv5"
+    },
+    {
+     "name": "Political Wire",
+     "kind": "Press",
+     "desc": "Washington Post report, Dec 15",
+     "url": "https://politicalwire.com/2026/12/15/pentagon-requests-50-billion-for-computing-power/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-17/pentagon-ai-compute/"
+  },
+  {
+   "id": "anthropic-chip-loan",
+   "topic": "Money",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Anthropic is in talks to borrow $17B for Nvidia chips, the first test of Nvidia's $500B plan",
+   "dek": "Nvidia lined up Wall Street money in August to help customers buy its chips. None of it had been used by November.",
+   "facts": [
+    {
+     "stat": "$17B",
+     "text": "of debt, about, is being arranged by Goldman Sachs, Apollo and Blackstone, Bloomberg reports. Anthropic declined to comment.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "25%",
+     "text": "is the most Nvidia can backstop under its plan. Broadcom backed about 85% of an earlier $35B chip deal for Anthropic.",
+     "s": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "stat": "$63B",
+     "text": "is what lenders agreed in October to provide Anthropic for Broadcom chips and networking gear.",
      "s": [
       3,
       4
      ]
     },
     {
-     "stat": "+9.9%",
-     "text": "was the share move on Tuesday, to $108.35, after the results.",
+     "stat": "$131.40",
+     "text": "was Anthropic's share price at Wednesday's close, a second record in a row. The stock joins the Nasdaq-100 on Dec 21.",
      "s": [
       5
      ]
     }
    ],
    "open": {
-    "label": "What was removed",
-    "text": "Oracle did not name the contracts or their value. It says deals signed in early December, after the quarter closed, made up the full difference.",
-    "s": [
-     3,
-     4
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Oracle, quarter ended Nov 30, $B",
-    "data": [
-     [
-      "Capital spending",
-      30.8,
-      "$30.8B",
-      "main"
-     ],
-     [
-      "Revenue",
-      22.1,
-      "$22.1B",
-      "ctx"
-     ],
-     [
-      "Operating cash flow",
-      6.4,
-      "$6.4B",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Oracle",
-     "kind": "Company",
-     "desc": "Fiscal Q2 2027 results, Dec 14",
-     "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
-    },
-    {
-     "name": "Oracle via Yahoo Finance",
-     "kind": "Company",
-     "desc": "Release with capex and cash flow tables",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-announces-strong-q2-results-210500927.html"
-    },
-    {
-     "name": "Calcalist",
-     "kind": "Press",
-     "desc": "Finance chief on the backlog, cash flow and funding",
-     "url": "https://www.calcalistech.com/ctechnews/article/ywwsozvv3"
-    },
-    {
-     "name": "Tech Times",
-     "kind": "Press",
-     "desc": "The export rule and the backlog drop, Dec 15",
-     "url": "https://www.techtimes.com/articles/332586/20261215/oracle-backlog-falls-26b-despite-42b-new-deals-cfo-cites-commerce-chip-rule-removals.htm"
-    },
-    {
-     "name": "BBN Times",
-     "kind": "Press",
-     "desc": "Dec 15 closing prices",
-     "url": "https://www.bbntimes.com/technology/nasdaq-falls-0-87-to-23-106-43-as-nvidia-slides-to-a-2026-low-despite-oracle-s-10-jump"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-16/oracle-q2/"
-  },
-  {
-   "id": "openai-targets",
-   "topic": "Money",
-   "date": "Dec 11",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "OpenAI fell 42% short of its business revenue goal and stalled near $50B a year, WSJ reports",
-   "dek": "The company that anchors much of the AI compute buildout missed most of its November targets, according to figures the WSJ saw.",
-   "facts": [
-    {
-     "stat": "42%",
-     "text": "is how far OpenAI fell short of its fourth-quarter goal for business product revenue, per figures seen by the Wall Street Journal.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "~$50B",
-     "text": "was annualized revenue at the end of November, flat for two months and about 20% below OpenAI's internal goal.",
-     "s": [
-      1,
-      3
-     ]
-    },
-    {
-     "stat": "1% vs 6%",
-     "text": "was November's month-over-month growth in corporate sales versus consumer; spending by GitHub, Jane Street and OpenRouter fell sharply.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "$750B",
-     "text": "of computing capacity is what OpenAI has committed to buy before the decade ends.",
-     "s": [
-      3
-     ]
-    }
-   ],
-   "open": {
-    "label": "Can Astra turn it around",
-    "text": "OpenAI did not comment on the new figures in these reports. Sam Altman said people did not like parts of GPT-6.2, and the company is betting on GPT-6.3 Astra, released Dec 11.",
+    "label": "Will it close",
+    "text": "The talks are at an early stage, and the size and structure could change. Some lenders want Nvidia to guarantee a bigger share.",
     "s": [
      1,
      2
@@ -367,779 +478,633 @@
    },
    "chart": {
     "type": "hbars",
-    "title": "Shortfall vs OpenAI's internal goals, per WSJ",
-    "max": 50,
+    "title": "Debt for Anthropic chips, $B",
     "data": [
      [
-      "Business product revenue, Q4",
-      42,
-      "42%",
+      "Broadcom chips, agreed in October",
+      63,
+      "$63B",
+      "ctx"
+     ],
+     [
+      "Google-designed chips, earlier deal",
+      35,
+      "$35B",
+      "ctx"
+     ],
+     [
+      "Nvidia chips, in talks",
+      17,
+      "~$17B",
       "main"
-     ],
-     [
-      "Annualized revenue, Nov",
-      20,
-      "~20%",
-      "ctx"
-     ],
-     [
-      "Ad revenue",
-      20,
-      "~20%",
-      "ctx"
      ]
     ]
    },
    "sources": [
     {
-     "name": "Gizmodo",
+     "name": "Reuters via MarketScreener",
      "kind": "Press",
-     "desc": "Summary of the WSJ figures",
-     "url": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109"
+     "desc": "Summary of the Bloomberg report, Dec 16",
+     "url": "https://www.marketscreener.com/news/goldman-apollo-in-talks-for-anthropic-s-17-billion-chip-financing-bloomberg-news-reports-ce7850dcda89fe23"
     },
     {
-     "name": "TechCrunch",
+     "name": "The Next Web",
      "kind": "Press",
-     "desc": "November growth by segment, per WSJ",
-     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+     "desc": "Lenders and the state of Nvidia's plan",
+     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
     },
     {
-     "name": "StockAnalysis",
+     "name": "Yahoo Finance",
      "kind": "Press",
-     "desc": "Dec 4 report on the $50B run rate",
-     "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+     "desc": "Nvidia's backstop and cash position",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html"
+    },
+    {
+     "name": "The Outpost",
+     "kind": "Press",
+     "desc": "Earlier chip debts and terms",
+     "url": "https://theoutpost.ai/news-story/anthropic-lines-up-17-billion-in-chip-debt-and-nvidia-s-wall-street-plan-gets-its-first-test-35269"
+    },
+    {
+     "name": "FinanceFeeds",
+     "kind": "Press",
+     "desc": "Dec 16 close and coming dates",
+     "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-16/openai-targets/"
+   "disclosure": true,
+   "url": "https://receiptswire.com/e/2026-12-17/anthropic-chip-loan/"
   },
   {
-   "id": "anthropic-ipo",
+   "id": "openai-bank-credit",
    "topic": "Money",
-   "date": "Dec 15",
-   "tier": "ok",
-   "evidence": "Market data, via press",
-   "disclosure": true,
-   "headline": "Anthropic closes at a record $129.22 on the day up to 303M more shares could be sold",
-   "dek": "The stock rose 4.9% as the S&P 500 fell 1.3%. The next release, of up to 303M shares, comes on Jan 5.",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "Some banks resist expanding OpenAI's $5.2B credit line before its IPO, Reuters reports",
+   "dek": "Banks usually join such loans to win IPO work, but some do not want more exposure to OpenAI.",
    "facts": [
     {
-     "stat": "$129.22",
-     "text": "was Tuesday's close, above the previous record of $126.00 set on Dec 4 and 56% above the $83 offer price.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "172M",
-     "text": "shares traded, against an average of about 134M over the previous 10 sessions.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$12.7B",
-     "text": "of Anthropic stock is what index funds need to buy when it joins the Nasdaq-100 on Dec 21, by JPMorgan's estimate.",
+     "stat": "$5.2B",
+     "text": "is the size of the credit line, which OpenAI has not drawn on. Lenders include JPMorgan, Citigroup, Goldman Sachs and Morgan Stanley.",
      "s": [
       1,
+      2
+     ]
+    },
+    {
+     "stat": "$15B",
+     "text": "is the credit line rival Anthropic secured in September, before its November IPO.",
+     "s": [
+      1,
+      2,
       3
      ]
     },
     {
-     "stat": "303M",
-     "text": "shares became eligible for sale at most: 174M Class A and 129M Class N.",
+     "stat": "$45B",
+     "text": "is the cash OpenAI expects to burn in 2026, up from an earlier forecast of $25B, The Information reported.",
      "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$1.25T",
+     "text": "is the valuation OpenAI got in its private funding round in November.",
+     "s": [
+      1,
       2
      ]
     }
    ],
    "open": {
-    "label": "Who sold",
-    "text": "The volume does not show whether early holders sold. JPMorgan's analyst does not expect Amazon or Google to sell in size soon, and calls the releases a temporary overhang until November 2027.",
+    "label": "How much it raised last month",
+    "text": "Reports differ: some put the November private round at about $11B, another at about $15B. OpenAI had not commented on the credit talks in these reports.",
     "s": [
-     1
+     1,
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Bank credit lines, $B",
+    "data": [
+     [
+      "Anthropic, September",
+      15,
+      "$15B",
+      "ctx"
+     ],
+     [
+      "OpenAI, now",
+      5.2,
+      "$5.2B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Investing.com via Yahoo",
+     "kind": "Press",
+     "desc": "Summary of the Reuters report, Dec 16",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-said-face-bank-resistance-154604515.html"
+    },
+    {
+     "name": "Longbridge",
+     "kind": "Press",
+     "desc": "Terms of the credit line and cash burn",
+     "url": "https://longbridge.com/en/news/308955226"
+    },
+    {
+     "name": "Benzinga",
+     "kind": "Press",
+     "desc": "Sourcing and the $15B round figure",
+     "url": "https://www.benzinga.com/markets/private-markets/26/12/64227841/banks-are-reportedly-getting-cold-feet-on-lending-openai-more-money"
+    }
+   ],
+   "disclosure": true,
+   "url": "https://receiptswire.com/e/2026-12-17/openai-bank-credit/"
+  },
+  {
+   "id": "databricks-round",
+   "topic": "Money",
+   "date": "Dec 16",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "Databricks raises $4B at a $236B valuation as its yearly revenue pace passes $8B",
+   "dek": "Investors are still paying up for companies that sell the data plumbing behind AI agents.",
+   "facts": [
+    {
+     "stat": "$236B",
+     "text": "is the new valuation, up from $134B in December 2025. TPG led the round.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$8B+",
+     "text": "is annualized revenue, passed during its third quarter and growing more than 70% from a year earlier.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "29.5x",
+     "text": "is the valuation divided by annualized revenue (derived: $236B over $8B).",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Profit and IPO timing",
+    "text": "The release gives no figures for profit, cash flow or AI product sales, and no listing plan. Growth also slowed from more than 80% the quarter before.",
+    "s": [
+     1,
+     2
     ]
    },
    "chart": {
     "type": "vbars",
-    "title": "ANT closing price, $ per share",
+    "title": "Databricks valuation, $B",
     "data": [
      [
-      "IPO price",
-      83,
-      "$83",
+      "Dec 2025",
+      134,
+      "$134B",
       "ctx"
      ],
      [
-      "Dec 4",
-      126,
-      "$126.00",
-      "ctx"
-     ],
-     [
-      "Dec 14",
-      123.21,
-      "$123.21",
-      "ctx"
-     ],
-     [
-      "Dec 15",
-      129.22,
-      "$129.22",
+      "Dec 2026",
+      236,
+      "$236B",
       "main"
      ]
     ]
    },
    "sources": [
     {
-     "name": "FinanceFeeds",
-     "kind": "Press",
-     "desc": "Dec 15 close, volume and later releases",
-     "url": "https://financefeeds.com/anthropic-ant-stock-129-wednesday-record-close-after-share-unlock-bull-148-bear-117/"
-    },
-    {
-     "name": "FinanceFeeds",
-     "kind": "Press",
-     "desc": "Dec 14 close and unlock terms",
-     "url": "https://financefeeds.com/anthropic-ant-stock-123-tuesday-303-million-share-unlock-day-bull-131-bear-110/"
-    },
-    {
-     "name": "Nasdaq",
+     "name": "Databricks",
      "kind": "Company",
-     "desc": "ANT joins the Nasdaq-100 on Dec 21",
-     "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+     "desc": "Funding announcement, Dec 16",
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    },
+    {
+     "name": "Value Add VC",
+     "kind": "Press",
+     "desc": "Earlier rounds and growth rates",
+     "url": "https://valueaddvc.com/pulse/databricks-4b-236b-valuation-tpg-8b-run-rate-2026"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-16/anthropic-ipo/"
+   "url": "https://receiptswire.com/e/2026-12-17/databricks-round/"
   },
   {
-   "id": "westpac-agents",
+   "id": "goldman-ai-jobs",
    "topic": "Jobs",
-   "date": "Dec 16",
+   "date": "Dec 15",
    "tier": "warn",
-   "evidence": "Press report",
-   "headline": "Westpac plans to move work from its 12,000 offshore contractors to AI agents, AFR reports",
-   "dek": "The Australian bank's finance chief told staff that three people can now cover tasks that took teams of 10 to 12.",
+   "evidence": "Research, via press",
+   "headline": "AI is slowing US hiring by about 5,000 jobs a month, Goldman says, not the 16,000 it estimated",
+   "dek": "The lower figure comes from a new method, not a stronger job market. Goldman finds slower hiring rather than layoffs.",
    "facts": [
     {
-     "stat": "12,000",
-     "text": "offshore contractors work for Westpac, plus about 5,000 contractors in Australia.",
+     "stat": "5,000",
+     "text": "jobs a month is AI's drag on US payroll growth, with no net effect on the unemployment rate.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "10-12 to 3",
-     "text": "is the drop in people needed for some tasks now that agents help, Chief Financial Officer Nathan Goonan said at a private staff briefing.",
-     "s": [
-      1,
-      3
-     ]
-    },
-    {
-     "stat": "3",
-     "text": "suppliers, Infosys, Genpact and TCS, are the ones the bank wants to rely on less.",
+     "stat": "-2%",
+     "text": "is the change in jobs in the industries AI can most easily replace since ChatGPT launched. Where AI mostly assists workers, jobs rose about 5%.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "23,000",
-     "text": "people work in offshore hubs run by rivals Commonwealth Bank, NAB, ANZ and Macquarie in India, Vietnam and the Philippines.",
+     "stat": "~25%",
+     "text": "is the rate of AI adoption so far in administrative and clerical jobs, which rank among the most replaceable.",
      "s": [
       1,
-      3
+      2
+     ]
+    },
+    {
+     "stat": "19%",
+     "text": "is how far employment of workers aged 22 to 25 in exposed jobs runs below the expected level, per a separate Stanford study.",
+     "s": [
+      1,
+      2
      ]
     }
    ],
    "open": {
-    "label": "How many jobs",
-    "text": "No number or timetable for cuts has been given, and Westpac had issued no release. The AFR, citing a recording, says the bank does not intend to use AI to cut local staff.",
+    "label": "Layoffs tell another story",
+    "text": "Goldman found no meaningful link between AI exposure and layoffs. The Stanford researchers say their own findings are descriptive and do not prove AI caused the gap.",
     "s": [
      1,
-     3
+     2
     ]
    },
    "chart": {
-    "type": "hbars",
-    "title": "Westpac contractors",
+    "type": "vbars",
+    "title": "Goldman's estimate of US jobs lost to AI per month",
     "data": [
      [
-      "Offshore",
-      12000,
-      "12,000",
-      "main"
+      "April 2026",
+      16000,
+      "16,000",
+      "ctx"
      ],
      [
-      "In Australia",
+      "Dec 2026",
       5000,
-      "~5,000",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Elets CIO",
-     "kind": "Press",
-     "desc": "Summary of the AFR report, Dec 16",
-     "url": "https://cio.eletsonline.com/artificial-intelligence/westpac-ai-agents-offshore-contractors/77300/"
-    },
-    {
-     "name": "Grafa",
-     "kind": "Press",
-     "desc": "Plan, contractors and rival banks, Dec 16",
-     "url": "https://grafa.com/en/news/australia/westpac-plans-12-000-offshore-contractor-cuts-with-ai"
-    },
-    {
-     "name": "Sulat",
-     "kind": "Press",
-     "desc": "What Westpac has and has not said, Dec 16",
-     "url": "https://news.sulat.com/2026/12/16/westpac-ai-agents/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-16/westpac-agents/"
-  },
-  {
-   "id": "cloudflare-deal",
-   "topic": "Chips",
-   "date": "Dec 14",
-   "tier": "ok",
-   "evidence": "Company + SEC",
-   "headline": "Cloudflare signs a seven-year, $8.6B deal to run CPU computing for an unnamed US AI company",
-   "dek": "The contract averages over $1.2B a year, about 40% of Cloudflare's expected 2026 revenue, and it is for CPUs, not AI chips.",
-   "facts": [
-    {
-     "stat": "$7.9B",
-     "text": "of the total is for CPU compute infrastructure. More than $750M is for other Cloudflare cloud services.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "~40%",
-     "text": "of 2026 revenue is what the yearly average equals (derived: $1.2B divided by the $2.99B full-year forecast).",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$2.3B",
-     "text": "is the estimated extra capital spending, against $5.1B in cash and securities at the end of the third quarter.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "45%",
-     "text": "of the capacity is due by the end of Q2 2027 and the rest by year-end, so the deal adds almost nothing to 2026 results.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Who the customer is",
-    "text": "Cloudflare calls it a leading US-based AI company and gives no name. The CPU supplier, power needs and data center locations are also undisclosed.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Cloudflare, $B",
-    "data": [
-     [
-      "2026 revenue forecast",
-      2.99,
-      "$2.99B",
-      "ctx"
-     ],
-     [
-      "Extra capital spending for the deal",
-      2.3,
-      "$2.3B",
-      "ctx"
-     ],
-     [
-      "Deal, average per year",
-      1.2,
-      "$1.2B+",
+      "5,000",
       "main"
      ]
     ]
    },
    "sources": [
     {
-     "name": "Cloudflare 8-K",
-     "kind": "Filing",
-     "desc": "Press release exhibit filed with the SEC, Dec 14",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+     "name": "Fortune",
+     "kind": "Press",
+     "desc": "Goldman's note and method, Dec 16",
+     "url": "https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap"
     },
     {
-     "name": "Converge Digest",
+     "name": "Benzinga",
      "kind": "Press",
-     "desc": "Deal terms and what is undisclosed",
-     "url": "https://convergedigest.com/cloudflare-8-billion-ai-cpu-infrastructure-agreement/"
+     "desc": "Goldman's note and the Stanford study",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64196037/ai-could-reduce-us-payroll-growth-by-5000-jobs-a-month-goldman-sachs-warns-with-back-office-roles-most-exposed"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-16/cloudflare-deal/"
+   "url": "https://receiptswire.com/e/2026-12-17/goldman-ai-jobs/"
   },
   {
-   "id": "ercot-audit",
-   "topic": "Chips",
-   "date": "Dec 10",
-   "tier": "ok",
-   "evidence": "Filing + press",
-   "headline": "Two-thirds of 429 planned Texas data center and crypto sites lack a customer, ERCOT finds",
-   "dek": "The projects asked for 177 GW, nearly double the Texas grid's record peak, so much of the AI power rush may never get built.",
-   "facts": [
-    {
-     "stat": "177 GW",
-     "text": "of grid capacity was requested by the 429 data center and crypto-mining projects that answered ERCOT's audit.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "91 GW",
-     "text": "is the Texas grid's all-time peak demand, set this summer, so the requests are nearly double it.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "35% vs 11%",
-     "text": "of large and medium loads, respectively, have an end user under contract; overall about two-thirds do not.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "18",
-     "text": "projects totaling 11,237 MW were disqualified in ERCOT's separate eligibility check, while 344 projects with 180,072 MW qualified.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "What gets built",
-    "text": "ERCOT says not every project will be built as planned. Texas regulators discuss the reports on Dec 17, and the interconnection study resumes in January.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Texas grid, GW",
-    "data": [
-     [
-      "Requested by audited projects",
-      177,
-      "177 GW",
-      "main"
-     ],
-     [
-      "Record peak demand",
-      91,
-      "91 GW",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Utility Dive",
-     "kind": "Press",
-     "desc": "Report on ERCOT's customer audit",
-     "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
-    },
-    {
-     "name": "ERCOT",
-     "kind": "Filing",
-     "desc": "Cover letter to the PUC, Batch Zero audit",
-     "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-16/ercot-audit/"
-  },
-  {
-   "id": "meta-vellum",
+   "id": "gemini-titanium",
    "topic": "Models",
-   "date": "Dec 14",
-   "tier": "warn",
-   "evidence": "Court papers, via press",
-   "headline": "Meta planned to buy and scan up to 20M printed books to train AI, unsealed papers show",
-   "dek": "The plan followed its 2025 move away from pirated copies. Publishers suing Meta say it was cheaper than licensing.",
+   "date": "Dec 16",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "Google limits a new cyber model to vetted partners after testers report 100+ unknown flaws",
+   "dek": "Approved defenders get it first, at less than half the price of rival OpenAI cyber models. Google plans wider access later.",
    "facts": [
     {
-     "stat": "20M",
-     "text": "books was the long-term goal of Project Vellum, which cut the spines off printed books to scan them.",
+     "stat": "100+",
+     "text": "previously unknown flaws were reported by five researchers or groups given 48 hours with Gemini Titanium, Google says.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "140",
+     "text": "previously unknown vulnerabilities were found by Chrome's security team using the model.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$6 / $30",
+     "text": "is the price per million input and output tokens, for approved partners only.",
      "s": [
       1,
-      3
-     ]
-    },
-    {
-     "stat": "$20M-$80M",
-     "text": "was the planning range to buy 1 million books in one to two weeks, per an internal slide.",
-     "s": [
       2
-     ]
-    },
-    {
-     "stat": "3M",
-     "text": "books by the end of October 2025 was the target of one faster option, which the plan said would double scanning costs.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "6.5M",
-     "text": "books, about, had been cut from Meta's training data after it stopped using pirated downloads in August 2025.",
-     "s": [
-      1
      ]
     }
    ],
    "open": {
-    "label": "How many were scanned",
-    "text": "The papers show plans, not a final count. Meta argues that training on books is fair use, and the court has not settled that in this case.",
+    "label": "No outside check yet",
+    "text": "Most of the results come from Google or its partners, and the flaws are still being disclosed to the affected vendors, so outsiders cannot verify the count.",
     "s": [
      1,
-     3
+     2
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "Project Vellum plans, millions of books",
+    "title": "Price per million output tokens",
     "data": [
      [
-      "Long-term goal",
-      20,
-      "20M",
+      "GPT-6 Cyber",
+      100,
+      "$100",
+      "ctx"
+     ],
+     [
+      "GPT-5.6 Cyber",
+      75,
+      "$75",
+      "ctx"
+     ],
+     [
+      "Gemini Titanium",
+      30,
+      "$30",
       "main"
      ],
      [
-      "Faster option, by end of Oct 2025",
-      3,
-      "3M",
-      "ctx"
-     ],
-     [
-      "Normal pace, by end of Oct 2025",
-      1,
-      "1M",
+      "Gemini 4 Neon, general use",
+      15,
+      "$15",
       "ctx"
      ]
     ]
-   },
-   "sources": [
-    {
-     "name": "Mad Robot",
-     "kind": "Press",
-     "desc": "Reading of the court exhibits, Dec 14",
-     "url": "https://madrobot.blog/2026/12/14/meta-project-vellum-book-scanning/"
-    },
-    {
-     "name": "Slashdot",
-     "kind": "Press",
-     "desc": "Summary of Politico's report, Dec 14",
-     "url": "https://news.slashdot.org/story/26/12/14/1653214/inside-metas-secretive-book-scanning-initiative-project-vellum"
-    },
-    {
-     "name": "ExplainX",
-     "kind": "Press",
-     "desc": "What is claimed and what Meta has admitted",
-     "url": "https://explainx.ai/blog/meta-project-vellum-book-scanning-unsealed-documents-20-million-books-claimed-vs-verified-december-2026"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-16/meta-vellum/"
-  },
-  {
-   "id": "gemini-agent",
-   "topic": "Agents",
-   "date": "Dec 14",
-   "tier": "ok",
-   "evidence": "Company + press",
-   "headline": "Google's free Gemini agent, which can shop and phone businesses, launches in four countries",
-   "dek": "An app with 1 billion users now has a free agent that can spend money, though checkout works only in the US for now.",
-   "facts": [
-    {
-     "stat": "4",
-     "text": "countries get the free agent first: the US, Canada, Australia and South Korea. Users must be 18 or older.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "1B",
-     "text": "people use the Gemini app, where the agent has its own tab.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "US only",
-     "text": "is where it can check out with Google Pay. Users can set a spending limit, and it checks with them before acting.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$300B-$500B",
-     "text": "of US purchases could be made by AI agents by 2030, or 15% to 25% of online sales, by Bain's forecast.",
-     "s": [
-      3
-     ]
-    }
-   ],
-   "open": {
-    "label": "Where calling works",
-    "text": "Google's release notes list calls to local businesses as a US feature. Chip Dispatch reports calling also works in Canada, Australia and New Zealand.",
-    "s": [
-     1,
-     4
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "zone": "Gemini agent in the US",
-    "nodes": [
-     "Calls businesses",
-     "Shops to a budget",
-     "Google Pay"
-    ],
-    "target": "You",
-    "target_sub": "approve first"
    },
    "sources": [
     {
      "name": "Google",
      "kind": "Company",
-     "desc": "Gemini release notes, Dec 14",
-     "url": "https://gemini.google/release-notes/"
+     "desc": "Launch post with tests and pricing, Dec 16",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
-     "name": "StockAnalysis",
+     "name": "LLMTest",
      "kind": "Press",
-     "desc": "Launch report with user count and budgets, Dec 14",
-     "url": "https://stockanalysis.com/news/google-gemini-agent-shops-calls-businesses/"
-    },
-    {
-     "name": "Oninvest",
-     "kind": "Press",
-     "desc": "Morning digest of CNBC and Bloomberg reports, Dec 15",
-     "url": "https://en.oninvest.com/article/top-stories-this-morning-nvidia-s-turnaround-in-china-oracle-s-revenue-and-a-new-release-from-openai"
-    },
-    {
-     "name": "Chip Dispatch",
-     "kind": "Press",
-     "desc": "Launch details by country and platform",
-     "url": "https://chipdispatch.com/articles/google-s-free-gemini-agent-starts-calling-u-s-businesses"
+     "desc": "Access, rival prices and what is unverified",
+     "url": "https://llmtest.io/blog/gemini-titanium-price-access-2026"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-16/gemini-agent/"
+   "url": "https://receiptswire.com/e/2026-12-17/gemini-titanium/"
   },
   {
-   "id": "openai-enterprise-agents",
+   "id": "adobe-agent-shopping",
    "topic": "Agents",
-   "date": "Dec 15",
+   "date": "Dec 16",
    "tier": "ok",
-   "evidence": "Company data",
-   "headline": "Agents now produce 76% of OpenAI's enterprise output, double their share in May",
-   "dek": "Work is moving from chat to agents, but OpenAI's own data shows the heaviest users pulling away from typical companies.",
+   "evidence": "Company + press",
+   "headline": "Adobe unveils tools to sell to AI shopping agents, still under 0.5% of checkouts at Adyen",
+   "dek": "Software makers are preparing stores for buyers that are not people, well before those buyers matter to sales.",
    "facts": [
     {
-     "stat": "76%",
-     "text": "of output tokens from enterprise customers came from agent products such as Codex in November, up from 38% six months earlier.",
+     "stat": "1 in 10",
+     "text": "retail pages that agents visited returned an error over Cyber Week, by Adobe's count of US retail sites.",
      "s": [
       1
      ]
     },
     {
-     "stat": "8.1x",
-     "text": "is how many more output tokens per user the top 10% of companies generate than typical ones, up from 4.9x in May.",
+     "stat": "<0.5%",
+     "text": "of transactions on payment company Adyen's network were completed by agents from Black Friday to Cyber Monday.",
      "s": [
-      1
+      2
      ]
     },
     {
-     "stat": "15% vs 2%",
-     "text": "of users at those top companies and at typical ones regularly used computer and browser tools in the week of Nov 15.",
+     "stat": "$224 vs $99",
+     "text": "is the average agent order against a direct one over Cyber Week, on fraud-prevention company Forter's network.",
      "s": [
-      1
+      3
      ]
     },
     {
-     "stat": "82% vs 62%",
-     "text": "is the agent share in manufacturing, the highest industry, and in finance and insurance, the lowest.",
+     "stat": "+91%",
+     "text": "is the yearly rise in visits from AI chat tools to US retail sites on Cyber Monday, per Adobe.",
      "s": [
       1
      ]
     }
    ],
    "open": {
-    "label": "Tokens are not results",
-    "text": "OpenAI says token volume measures depth of use, not business value. It also revised how it calculates the gap, so figures it published earlier may not be comparable.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Agent products' share of OpenAI enterprise output tokens",
-    "data": [
-     [
-      "May 2026",
-      38,
-      "38%",
-      "ctx"
-     ],
-     [
-      "Nov 2026",
-      76,
-      "76%",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "OpenAI",
-     "kind": "Company",
-     "desc": "Enterprise Signals data page, November 2026 figures",
-     "url": "https://openai.com/signals/enterprise-data/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-16/openai-enterprise-agents/"
-  },
-  {
-   "id": "nubank-agents",
-   "topic": "Agents",
-   "date": "Dec 14",
-   "tier": "ok",
-   "evidence": "Company",
-   "headline": "Nubank lets AI agents read accounts and set up Pix payments that customers must approve",
-   "dek": "A large Brazilian bank is opening accounts to outside agents, starting with a limited group and one payment method.",
-   "facts": [
-    {
-     "stat": "Pix only",
-     "text": "is the payment type at launch. The agent prepares a request at participating merchants, and it cannot complete a payment on its own.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "2",
-     "text": "customer tiers, Croma and Ultravioleta, get it first, and only some of their members. Others in Brazil can join a waitlist.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "5",
-     "text": "kinds of data can be shared, as the customer chooses: balances, transactions, statements, purchases and card limits.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Scale and limits",
-    "text": "Nubank gave no customer count, default spending cap or date for wider access. Customers set their own limits in the app.",
+    "label": "Who lets agents in",
+    "text": "Adobe supports the Personal Agent Protocol, which Meta's Muse uses to identify itself. Amazon blocks Muse and other agents. Adobe gave no release dates for the tools.",
     "s": [
      1,
      2
     ]
    },
    "chart": {
-    "type": "diagram",
-    "zone": "Your AI agent",
-    "nodes": [
-     "Reads balances",
-     "Finds products",
-     "Prepares Pix"
-    ],
-    "target": "You",
-    "target_sub": "approve each"
+    "type": "hbars",
+    "title": "Average order on Forter's network, Cyber Week",
+    "data": [
+     [
+      "Placed by an AI agent",
+      224,
+      "$224",
+      "main"
+     ],
+     [
+      "Placed directly",
+      99,
+      "$99",
+      "ctx"
+     ]
+    ]
    },
    "sources": [
     {
-     "name": "Nubank",
+     "name": "Adobe",
      "kind": "Company",
-     "desc": "Launch announcement, Dec 14",
-     "url": "https://nu.com/en/newsroom/company/nubank-customers-can-now-use-ai-agents-to-check-their-accounts-and-prepare-online-payments"
+     "desc": "Announcement with Cyber Week data, Dec 16",
+     "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools"
     },
     {
-     "name": "The Paypers",
+     "name": "Briefs Finance",
      "kind": "Press",
-     "desc": "Permissions and rollout, Dec 15",
-     "url": "https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents"
+     "desc": "Adyen data and retailer limits, Dec 3",
+     "url": "https://www.briefs.co/news/ai-drives-holiday-browsing-but-agent-checkouts-barely-regist/"
+    },
+    {
+     "name": "Forter",
+     "kind": "Data",
+     "desc": "Cyber Week agent orders on its network, Dec 1",
+     "url": "https://www.forter.com/blog/ai-shopping-agents-cyber-week/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-16/nubank-agents/"
+   "url": "https://receiptswire.com/e/2026-12-17/adobe-agent-shopping/"
+  },
+  {
+   "id": "anthropic-agents",
+   "topic": "Agents",
+   "date": "Dec 15",
+   "tier": "ok",
+   "evidence": "Company data",
+   "headline": "Anthropic ran about 43,000 AI agents at once in October, eight for each of its employees",
+   "dek": "The report is a rare look at what heavy agent use does inside a company, and at where adding more agents stops helping.",
+   "facts": [
+    {
+     "stat": "43,000",
+     "text": "agents ran at once on its most-used internal platform in October, up from about 30,000 in August. It had about 5,300 employees.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "72%",
+     "text": "of agents worked in teams of 10 or more in October, up from 1% in March.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "10x",
+     "text": "faster is how quickly a team of 100 agents got to 95% of its final score compared with a team of 10, using 14% more output tokens.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "75% vs 85%",
+     "text": "of code changes by agents and by humans, respectively, were still in place a month later.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Activity is not output",
+    "text": "Anthropic says message and code counts likely overstate productivity. One agent team asked another for permission about 61,000 times in a single day.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Anthropic, 2026",
+    "data": [
+     [
+      "Agents running at once, October",
+      43000,
+      "~43,000",
+      "main"
+     ],
+     [
+      "Agents running at once, August",
+      30000,
+      "~30,000",
+      "ctx"
+     ],
+     [
+      "Employees",
+      5300,
+      "~5,300",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Evidence from scaling agents, December 2026",
+     "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "Summary and caveats, Dec 16",
+     "url": "https://stockanalysis.com/news/anthropic-agents-outnumber-employees/"
+    }
+   ],
+   "disclosure": true,
+   "url": "https://receiptswire.com/e/2026-12-17/anthropic-agents/"
   }
  ],
  "brief": [
   {
-   "id": "nvidia-payment-terms",
-   "kick": "Money",
-   "big": "364 days",
-   "line": "Amazon has almost a year to pay Nvidia for its most advanced chips, the FT reports."
+   "id": "states-sue-ai-labs",
+   "kick": "Models",
+   "big": "9",
+   "line": "AI companies sued by four states that want high-risk models halted until outside monitors clear them."
+  },
+  {
+   "id": "google-ftc-gemini",
+   "kick": "Models",
+   "big": "$1B",
+   "line": "Google settles US claims that it opened Gemini to children under 13 without asking parents."
   },
   {
    "id": "nvidia-china-halt",
    "kick": "Chips",
-   "big": "-3.6%",
-   "line": "Nvidia's fall on Tuesday after Reuters reported it stopped shipping four AI chips to China."
+   "big": "$11.05B",
+   "line": "Nvidia's last quarter in China, where Beijing says Trump offered more US chips."
   },
   {
-   "id": "oracle-q2",
+   "id": "samsung-texas",
    "kick": "Chips",
-   "big": "-$24.4B",
-   "line": "Oracle's free cash flow last quarter. Its shares still rose 9.9%."
+   "big": "$133B",
+   "line": "Samsung's new ceiling for chip investment in Texas, up from $37B."
   },
   {
-   "id": "anthropic-ipo",
+   "id": "anthropic-chip-loan",
    "kick": "Money",
-   "big": "$129.22",
-   "line": "Anthropic's record close, on the day up to 303M more shares could be sold."
-  },
-  {
-   "id": "westpac-agents",
-   "kick": "Jobs",
-   "big": "12,000",
-   "line": "Westpac plans to move work from its offshore contractors to AI agents, the AFR reports."
+   "big": "$17B",
+   "line": "The debt Anthropic is discussing to buy Nvidia chips, Bloomberg reports."
   }
  ],
  "coming": [
   [
    "Thu",
    "Dec 17",
-   "Texas regulators discuss the ERCOT audit",
-   "ercot-audit"
-  ],
-  [
-   "Thu",
-   "Dec 17",
-   "Lutnick testifies to Senate Banking",
+   "Lutnick testifies to the Senate on Nvidia chips",
    "nvidia-china-halt"
   ],
   [
    "Mon",
    "Dec 21",
-   "Nasdaq-100 changes take effect",
-   "anthropic-ipo"
+   "Anthropic joins the Nasdaq-100",
+   "anthropic-chip-loan"
+  ],
+  [
+   "Thu",
+   "Dec 31",
+   "AI safety accord plans due from six companies",
+   "states-sue-ai-labs"
+  ],
+  [
+   "Thu",
+   "Dec 31",
+   "US chip factory tax credit expires",
+   "samsung-texas"
   ]
  ]
 }
