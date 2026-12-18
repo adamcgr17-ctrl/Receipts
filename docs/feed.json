@@ -8,6 +8,150 @@
  "favicon": "https://receiptswire.com/icon-32.png",
  "items": [
   {
+   "id": "https://receiptswire.com/e/2026-12-18/chip-kill-switch/",
+   "url": "https://receiptswire.com/e/2026-12-18/chip-kill-switch/",
+   "title": "US plans a rule to shut down banned AI chips that reach China, due within about a month",
+   "summary": "Chipmakers would have to build in the off switch. Senators have also ordered Nvidia directors to testify.",
+   "content_html": "<p>Chipmakers would have to build in the off switch. Senators have also ordered Nvidia directors to testify.</p><ul><li><b>1 month</b> or so is when Commerce Secretary Howard Lutnick told senators to expect the rule. It would cover chipmakers generally, not only Nvidia.</li><li><b>$787M</b> of Nvidia chips went to a Malaysian unit of Megaspeed, a Singapore firm the US has since blacklisted, from July 2025 to February 2026.</li><li><b>20x</b> is about how much US export control penalties grew, by Lutnick&#x27;s count: from $16M in 2024 to $324M in 2025.</li><li><b>Dec 31</b> is the deadline for Nvidia&#x27;s chair, top lawyer and three directors to answer the Senate Banking Committee. They must testify within six weeks or face subpoenas.</li></ul><p>Sources:</p><ol><li><a href=\"https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/\">TechCrunch</a>: What the rule would require, Dec 17 (Press)</li><li><a href=\"https://www.yahoo.com/news/politics/articles/kill-switch-rule-coming-bricks-170357526.html\">Yahoo News</a>: Lutnick&#x27;s testimony on the off switch (Press)</li><li><a href=\"https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/\">Time</a>: The hearing and the Megaspeed shipments (Press)</li><li><a href=\"https://theinference.org/article/lutnick-promises-senate-a-kill-switch-rule-to-brick-smuggled-ai-chips-within-a-month\">The Inference</a>: Penalty totals and the rule&#x27;s scope (Press)</li><li><a href=\"https://www.yahoo.com/news/politics/articles/u-plays-down-shift-chips-130317391.html\">NBC News via Yahoo</a>: US official: no change in export policy (Press)</li><li><a href=\"https://theinference.org/article/senators-summon-nvidia-s-board-and-top-lawyer-to-testify-on-china-chips\">The Inference</a>: The Senate&#x27;s letters to Nvidia&#x27;s board (Press)</li></ol><p>Confidence: Testimony, via press</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/chip-kill-switch.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/micron-q1/",
+   "url": "https://receiptswire.com/e/2026-12-18/micron-q1/",
+   "title": "Micron's quarterly revenue more than quadruples to $63.6B as AI demand lifts memory chip sales",
+   "summary": "Customers are now putting down billions in deposits for future supply. The shares still slipped after hours.",
+   "content_html": "<p>Customers are now putting down billions in deposits for future supply. The shares still slipped after hours.</p><ul><li><b>$63.61B</b> was revenue in the quarter ended Dec 3, up from $13.64B a year earlier and $54.23B the quarter before.</li><li><b>$47.21B</b> was net income. Micron kept 86.7% of revenue as gross profit.</li><li><b>$68B</b> is the revenue Micron expects this quarter, give or take $1.5B. Analysts expected about $67.4B.</li><li><b>$26.6B</b> is what customers now hold in deposits with Micron, including $13.7B added in the quarter.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm\">Micron</a>: Results filed with the SEC, Dec 17 (Filing)</li><li><a href=\"https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html\">Yahoo Finance</a>: Analyst estimates and the share move (Press)</li><li><a href=\"https://theinference.org/article/micron-posts-record-63-6-billion-quarter-backed-by-26-6-billion-in-customer-deposits\">The Inference</a>: Customer deposits and the price outlook (Press)</li></ol><p>Confidence: SEC filing</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/micron-q1.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/reverse-acquihires/",
+   "url": "https://receiptswire.com/e/2026-12-18/reverse-acquihires/",
+   "title": "US says AI deals that license a startup's technology and hire its team need antitrust review",
+   "summary": "Big tech firms have used such deals to take a startup's people and technology without buying the company.",
+   "content_html": "<p>Big tech firms have used such deals to take a startup&#x27;s people and technology without buying the company.</p><ul><li><b>30 days</b> of notice to the Federal Trade Commission and Justice Department is required before a qualifying deal can close.</li><li><b>2 parts</b> trigger it together: a transfer of technology and a transfer of key people. A license alone or hiring alone falls outside the guidance.</li><li><b>5%</b> ownership is enough to make an employee count as key. So are founders, officers or most of the technical team behind the technology.</li><li><b>1</b> recent deal, involving an unnamed superintelligence company, was reported only after FTC staff recommended an enforcement action.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires\">Federal Trade Commission</a>: Joint statement with the Justice Department, Dec 17 (Filing)</li><li><a href=\"https://www.lw.com/en/insights/ftc-and-doj-issue-joint-policy-statement-advising-reverse-acquihire-transactions-are-hsr-reportable\">Latham &amp; Watkins</a>: Law firm&#x27;s reading of the statement (Press)</li><li><a href=\"https://theinference.org/article/ftc-and-doj-require-30-days-antitrust-review-before-ai-talent-and-technology-deals-close\">The Inference</a>: What falls inside and outside the guidance (Press)</li></ol><p>Confidence: Regulator</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/reverse-acquihires.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/states-sue-ai-labs/",
+   "url": "https://receiptswire.com/e/2026-12-18/states-sue-ai-labs/",
+   "title": "Four states sue nine AI companies to halt high-risk models until outside monitors clear them",
+   "summary": "Two Republican and two Democratic attorneys general want independent sign-off before the riskiest models are trained or released.",
+   "content_html": "<p>Two Republican and two Democratic attorneys general want independent sign-off before the riskiest models are trained or released.</p><ul><li><b>9</b> companies are named: OpenAI, Anthropic, Google, Meta and SpaceX, plus DeepSeek, Alibaba, Moonshot AI and Z.ai of China.</li><li><b>4</b> states filed in federal court in Rhode Island: Rhode Island, New Mexico, Kentucky and New Hampshire. Their emergency motion covers only the five US companies.</li><li><b>10%</b> of computing power, at least, would have to go to safety research under the complaint. The states&#x27; emergency motion leaves that demand out. They seek no money.</li><li><b>8</b> companies are now in a separate, voluntary White House safety accord, after Amazon and Microsoft joined. Plans from the first six are due Dec 31.</li></ul><p>Sources:</p><ol><li><a href=\"https://techtimes.com/articles/332684/20261217/state-attorneys-general-sue-five-us-ai-labs-emergency-motion-skips-four-chinese-developers.htm\">Tech Times</a>: The complaint and emergency motion, Dec 17 (Press)</li><li><a href=\"https://nbcmontana.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity\">NBC Montana</a>: Claims, court and parties, Dec 16 (Press)</li><li><a href=\"https://www.techspot.com/news/115007-four-states-sue-ai-giants-over-extinction-risks.html\">TechSpot</a>: Remedies sought and company responses (Press)</li><li><a href=\"https://chipdispatch.com/articles/amazon-and-microsoft-join-white-house-super-intelligence-accord-pact-now-eight-f\">Chip Dispatch</a>: Amazon and Microsoft join the accord (Press)</li><li><a href=\"https://trendandticker.com/news/technology/2026-12-17/four-states-sue-ai-labs-high-risk-models\">Trend &amp; Ticker</a>: Case number, motion and next steps (Press)</li></ol><p>Confidence: Court papers, via press</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/states-sue-ai-labs.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/openai-round/",
+   "url": "https://receiptswire.com/e/2026-12-18/openai-round/",
+   "title": "OpenAI has closed $11B of a private round of up to $20B, an investor tells Fortune",
+   "summary": "Investors cite weak sales growth, heavy cash burn and a listed rival. Some banks are wary of lending it more.",
+   "content_html": "<p>Investors cite weak sales growth, heavy cash burn and a listed rival. Some banks are wary of lending it more.</p><ul><li><b>$11B</b> of the round closed in early November, one investor told Fortune. OpenAI is seeking up to $20B.</li><li><b>$1.25T</b> is the valuation, down from an earlier target of at least $1.4T.</li><li><b>$50B</b> a year, about, was OpenAI&#x27;s revenue pace at the end of November, nearly a fifth below its own forecast, the Wall Street Journal reported.</li><li><b>$5.2B</b> is the unused credit line OpenAI wants to expand. Some banks are resisting, Reuters reported.</li></ul><p>Sources:</p><ol><li><a href=\"https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/\">Fortune</a>: Investors on the round, Dec 16 (Press)</li><li><a href=\"https://finance.yahoo.com/technology/ai/articles/openai-said-face-bank-resistance-154604515.html\">Investing.com via Yahoo</a>: Summary of the Reuters report, Dec 16 (Press)</li><li><a href=\"https://longbridge.com/en/news/308955226\">Longbridge</a>: Terms of the credit line and cash burn (Press)</li><li><a href=\"https://www.benzinga.com/markets/private-markets/26/12/64227841/banks-are-reportedly-getting-cold-feet-on-lending-openai-more-money\">Benzinga</a>: Sourcing and the $15B round figure (Press)</li></ol><p>Confidence: Press report</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/openai-round.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/meta-louisiana-gas/",
+   "url": "https://receiptswire.com/e/2026-12-18/meta-louisiana-gas/",
+   "title": "Louisiana approves seven gas plants, a $16B project, to power a Meta data center campus",
+   "summary": "The plants raise the local utility's generating fleet by about half, to serve one company's campus.",
+   "content_html": "<p>The plants raise the local utility&#x27;s generating fleet by about half, to serve one company&#x27;s campus.</p><ul><li><b>$16B</b> is the project&#x27;s cost. Meta is putting in more than $4B toward power lines and substations.</li><li><b>5.3 GW</b> is the combined size of the seven plants. Meta plans a 5 GW campus in Richland Parish.</li><li><b>4-1</b> was the vote at the state&#x27;s Public Service Commission on Dec 16.</li><li><b>20 years</b> is the term of the contract, which sets minimum payments by a Meta subsidiary.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/\">Utility Dive</a>: Vote, terms and objections, Dec 17 (Press)</li><li><a href=\"https://www.wafb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/\">WAFB</a>: Local report on the vote, Dec 16 (Press)</li></ol><p>Confidence: Regulator, via press</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/meta-louisiana-gas.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/google-ftc-gemini/",
+   "url": "https://receiptswire.com/e/2026-12-18/google-ftc-gemini/",
+   "title": "Google to pay $1B over opening Gemini to children under 13, the largest US deal of its kind",
+   "summary": "Google is also dropping a plan that would have cut off Search at schools that turned its AI features off.",
+   "content_html": "<p>Google is also dropping a plan that would have cut off Search at schools that turned its AI features off.</p><ul><li><b>$1B</b> settles US Federal Trade Commission claims that Google gave under-13s Gemini without getting parental consent first.</li><li><b>2.5x</b> is how it compares with the previous record under the same children&#x27;s privacy law, TikTok&#x27;s $400M in August (derived: $1B over $400M).</li><li><b>No AI</b> is the idea of a new web search mode for schools and parents, which drops AI Overviews, AI Mode and Lens.</li><li><b>120 days</b> after a judge signs the order, Gemini must be off by default for new child accounts unless a parent or school opts in.</li></ul><p>Sources:</p><ol><li><a href=\"https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/\">Fortune</a>: Terms, past settlements and who gets the money (Press)</li><li><a href=\"https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/\">TechCrunch</a>: Settlement and Google&#x27;s statement (Press)</li><li><a href=\"https://hol.org/blog/ftc-google-gemini-coppa-settlement\">HOL</a>: The proposed order, read clause by clause (Press)</li></ol><p>Confidence: Regulator, via press</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/google-ftc-gemini.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/samsung-texas/",
+   "url": "https://receiptswire.com/e/2026-12-18/samsung-texas/",
+   "title": "TSMC confirms a $22.6B Texas chip factory, a day after Samsung lifts its plan there to $133B",
+   "summary": "Two of the world's biggest chipmakers are committing to advanced US production, but most of it is years away.",
+   "content_html": "<p>Two of the world&#x27;s biggest chipmakers are committing to advanced US production, but most of it is years away.</p><ul><li><b>$22.6B</b> is TSMC&#x27;s estimated spending on a 2-nanometer factory in Brazos County. It has begun buying land and ordering equipment.</li><li><b>2031</b> is when TSMC&#x27;s Texas factory is due to start commercial operations, by its application for local tax breaks.</li><li><b>$133B</b> is the most Samsung may now invest in Texas, up from over $37B, including three more factories for chips at 2 nanometers and below.</li><li><b>2027</b> is the target for mass production at Samsung&#x27;s first factory in Taylor. Its second is due to start in 2030.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm\">TSMC</a>: Announcement filed with the SEC, Dec 17 (Filing)</li><li><a href=\"https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031\">Tom&#x27;s Hardware</a>: TSMC&#x27;s timeline and tax breaks, Nov 26 (Press)</li><li><a href=\"https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor\">US Commerce Department</a>: Announcement, Dec 16 (Filing)</li><li><a href=\"https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil\">Korea Times</a>: Factory timeline and the tax credit (Press)</li></ol><p>Confidence: Government + SEC</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/samsung-texas.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/anthropic-chip-loan/",
+   "url": "https://receiptswire.com/e/2026-12-18/anthropic-chip-loan/",
+   "title": "Anthropic nears a $17B deal for Nvidia chips and helps pay 10.25% interest on a data center",
+   "summary": "Both show what AI computing costs to finance: lenders want guarantees, or double-digit interest.",
+   "content_html": "<p>Both show what AI computing costs to finance: lenders want guarantees, or double-digit interest.</p><ul><li><b>$17B</b> is the chip sale Nvidia is close to agreeing, the Financial Times reports, paid for with debt that Goldman Sachs, Apollo and Blackstone are helping to arrange.</li><li><b>25%</b> of the chips&#x27; leftover value is the most Nvidia would guarantee to lenders.</li><li><b>$5.25B</b> of notes at 10.25% were sold by a unit of TeraWulf for a Kentucky campus leased to Anthropic, which pays about $89M a year of the interest.</li><li><b>$137.50</b> was Anthropic&#x27;s share price at Thursday&#x27;s close, up 4.64% for a fifth straight gain. Its November IPO price was $83.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.marketscreener.com/news/goldman-apollo-in-talks-for-anthropic-s-17-billion-chip-financing-bloomberg-news-reports-ce7850dcda89fe23\">Reuters via MarketScreener</a>: Summary of the Bloomberg report, Dec 16 (Press)</li><li><a href=\"https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone\">The Next Web</a>: Lenders and the state of Nvidia&#x27;s plan (Press)</li><li><a href=\"https://investinglive.com/stocks/nvidia-eyes-17-billion-anthropic-chip-deal-but-the-stock-is-still-below-key-levels/\">investingLive</a>: Summary of the Financial Times report, Dec 16 (Press)</li><li><a href=\"https://www.tipranks.com/news/company-announcements/terawulf-prices-5-25-billion-senior-secured-notes-due-2031\">TipRanks</a>: TeraWulf&#x27;s note filing, Dec 16 (Press)</li><li><a href=\"https://www.theenergymag.com/news/market-news/terawulf-bond-ai-anthopic-cover-interest\">TheEnergyMag</a>: Anthropic&#x27;s share of the interest, Dec 17 (Press)</li><li><a href=\"https://financefeeds.com/anthropic-ant-stock-137-friday-index-funds-buy-at-close-nasdaq-100-entry-monday-bull-148-bear-116/\">FinanceFeeds</a>: Dec 17 close and coming dates (Press)</li></ol><p>Confidence: Press report</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/anthropic-chip-loan.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/hsbc-blocks-agents/",
+   "url": "https://receiptswire.com/e/2026-12-18/hsbc-blocks-agents/",
+   "title": "HSBC blocks AI agents from customer accounts, as no major UK bank lets them connect",
+   "summary": "Agents that shop and pay still need a way into bank accounts, and the biggest banks are keeping them out.",
+   "content_html": "<p>Agents that shop and pay still need a way into bank accounts, and the biggest banks are keeping them out.</p><ul><li><b>41M</b> customers worldwide are covered by HSBC&#x27;s block. It names the risk that an agent acting for a customer could go astray.</li><li><b>0</b> major UK banks have let agents such as Meta&#x27;s Muse or OpenAI&#x27;s dots connect to customer accounts, the Guardian reports.</li><li><b>4</b> of the largest US banks have blocked them too: Citigroup, Bank of America, Wells Fargo and JPMorgan.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.aol.co.uk/articles/hsbc-prevents-ai-agents-accessing-133305000.html\">The Guardian via AOL</a>: HSBC&#x27;s decision and other UK banks, Dec 17 (Press)</li><li><a href=\"https://startupfortune.com/hsbc-bars-third-party-ai-agents-from-logging-into-customer-accounts/\">Startup Fortune</a>: US comparisons and what is unclear (Press)</li></ol><p>Confidence: Company, via press</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/hsbc-blocks-agents.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/google-ad-agents/",
+   "url": "https://receiptswire.com/e/2026-12-18/google-ad-agents/",
+   "title": "Google will bar AI agents from six of its ad platforms from January unless it gives permission",
+   "summary": "Ad agencies that use agents to run campaigns would have to switch to Google's official connections.",
+   "content_html": "<p>Ad agencies that use agents to run campaigns would have to switch to Google&#x27;s official connections.</p><ul><li><b>Jan 2027</b> is when the rule starts. Google has not given a day in the reports.</li><li><b>6</b> products are covered: Authorized Buyers, Ad Manager, Ad Manager 360, Campaign Manager 360, Search Ads 360, and Display &amp; Video 360.</li><li><b>Read or edit</b> makes no difference: tools that only look at accounts or ad data need permission as well as those that change them.</li></ul><p>Sources:</p><ol><li><a href=\"https://news.sulat.com/2026/12/18/google-ad-platform-ai-agents/\">Sulat</a>: Products covered and what is left out, Dec 18 (Press)</li><li><a href=\"https://aiagentnews.io/stories/google-to-bar-ai-agents-and-autonomous-browsers-from-its-ad-platforms-in-january\">AI Agent News</a>: Summary of the policy change (Press)</li><li><a href=\"https://zmedia.co/news/google-to-require-permission-for-ai-agents-on-its-ad-platforms-from/\">Zmedia</a>: What is restricted and approved routes (Press)</li></ol><p>Confidence: Policy, via press</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/google-ad-agents.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2026-12-18/goldman-ai-jobs/",
+   "url": "https://receiptswire.com/e/2026-12-18/goldman-ai-jobs/",
+   "title": "AI is slowing US hiring by about 5,000 jobs a month, Goldman says, not the 16,000 it estimated",
+   "summary": "The lower figure comes from a new method, not a stronger job market. Goldman finds slower hiring rather than layoffs.",
+   "content_html": "<p>The lower figure comes from a new method, not a stronger job market. Goldman finds slower hiring rather than layoffs.</p><ul><li><b>5,000</b> jobs a month is AI&#x27;s drag on US payroll growth, with no net effect on the unemployment rate.</li><li><b>-2%</b> is the change in jobs in the industries AI can most easily replace since ChatGPT launched. Where AI mostly assists workers, jobs rose about 5%.</li><li><b>142,393</b> US job cuts were blamed on AI by employers from January to November, up 160% from a year earlier, by outplacement firm Challenger&#x27;s count.</li><li><b>19%</b> is how far employment of workers aged 22 to 25 in exposed jobs runs below the expected level, per a separate Stanford study.</li></ul><p>Sources:</p><ol><li><a href=\"https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap\">Fortune</a>: Goldman&#x27;s note and method, Dec 16 (Press)</li><li><a href=\"https://www.benzinga.com/markets/tech/26/12/64196037/ai-could-reduce-us-payroll-growth-by-5000-jobs-a-month-goldman-sachs-warns-with-back-office-roles-most-exposed\">Benzinga</a>: Goldman&#x27;s note and the Stanford study (Press)</li><li><a href=\"https://fortune.com/2026/12/17/deel-termination-service-layoffs-as-a-service-backlash-party-emoji\">Fortune</a>: Challenger&#x27;s count of job cuts, Dec 17 (Press)</li></ol><p>Confidence: Research, via press</p>",
+   "date_published": "2026-12-18T06:01-06:00",
+   "tags": [
+    "Jobs"
+   ],
+   "image": "https://receiptswire.com/og/2026-12-18/goldman-ai-jobs.png"
+  },
+  {
    "id": "https://receiptswire.com/e/2026-12-17/states-sue-ai-labs/",
    "url": "https://receiptswire.com/e/2026-12-17/states-sue-ai-labs/",
    "title": "Four states sue nine AI companies to halt high-risk models until outside monitors clear them",
@@ -882,150 +1026,6 @@
     "Jobs"
    ],
    "image": "https://receiptswire.com/og/2026-12-12/spotify-cuts.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/broadcom-q4/",
-   "url": "https://receiptswire.com/e/2026-12-11/broadcom-q4/",
-   "title": "Broadcom's quarterly revenue nearly doubles to $35.4B as AI chip sales reach $22.3B",
-   "summary": "It guides to $38.7B next quarter, double a year earlier, with $26.0B of that from AI chips.",
-   "content_html": "<p>It guides to $38.7B next quarter, double a year earlier, with $26.0B of that from AI chips.</p><ul><li><b>$35.4B</b> was revenue in the quarter ended Nov 1, up 97% from $18.0B a year earlier.</li><li><b>$22.3B</b> came from AI semiconductors, up 245% from a year earlier, according to CEO Hock Tan.</li><li><b>$38.7B</b> is the revenue guide for the current quarter, double a year earlier, including $26.0B of AI chip sales.</li><li><b>$106.5B</b> was revenue for fiscal 2026, up 67%. The quarterly dividend rises 11% to $0.72 a share.</li></ul><p>Sources:</p><ol><li><a href=\"https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026\">Broadcom</a>: Q4 and fiscal 2026 results, Dec 9 (Company)</li><li><a href=\"https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm\">Broadcom 8-K</a>: Results exhibit filed with the SEC (Filing)</li></ol><p>Confidence: Company + SEC</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/broadcom-q4.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/nscale-pause/",
-   "url": "https://receiptswire.com/e/2026-12-11/nscale-pause/",
-   "title": "Nscale pauses work on the West Virginia campus behind a $45B Anthropic compute deal",
-   "summary": "The neocloud says financing is not yet secured and expects to restart in Q1 2027. It also dropped a $1.65B acquisition.",
-   "content_html": "<p>The neocloud says financing is not yet secured and expects to restart in Q1 2027. It also dropped a $1.65B acquisition.</p><ul><li><b>$45B</b> is Anthropic&#x27;s six-year contract for compute from the first part of the Monarch campus; Bloomberg reports Anthropic can walk away if delivery is late.</li><li><b>Q1 2027</b> is when Nscale expects to close financing and resume building. It is winding down work in stages and keeping essential crews.</li><li><b>$30B+</b> is what Nscale expects to spend to finish the campus, per IPO paperwork cited by Bloomberg. Its debt is $5.5B.</li><li><b>-5.6%</b> was Nebius&#x27;s move Thursday morning; CoreWeave fell over 3% and Applied Digital 4%.</li></ul><p>Sources:</p><ol><li><a href=\"https://finance.yahoo.com/technology/ai/articles/nscale-pauses-anthropic-data-center-160000050.html\">Yahoo Finance</a>: Pause, statement, stock moves, Dec 10 (Press)</li><li><a href=\"https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends\">The Next Web</a>: Deal terms and Anyscale exit, Dec 10 (Press)</li></ol><p>Confidence: Company + press</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/nscale-pause.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/nvidia-10q/",
-   "url": "https://receiptswire.com/e/2026-12-11/nvidia-10q/",
-   "title": "Nvidia will keep ownership of systems it supplies to regional clouds, Huang tells lawmakers",
-   "summary": "The change follows a 10-Q that found controls not effective. Nvidia says it wants to see where every system is and who uses it.",
-   "content_html": "<p>The change follows a 10-Q that found controls not effective. Nvidia says it wants to see where every system is and who uses it.</p><ul><li><b>Lifetime</b> ownership: Nvidia will supply complete systems to non-US regional cloud providers and keep them for their useful life, per remarks it shared.</li><li><b>$115.8B</b> was revenue in the quarter ended Oct 25, up from $57.0B a year earlier, in the 10-Q filed Dec 9.</li><li><b>2</b> material weaknesses, including senior managers not reporting relationships as policy requires.</li><li><b>4</b> agencies are investigating, per the filing as reported: the SEC, Justice, Commerce and state authorities.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm\">Nvidia 10-Q</a>: Quarterly report, filed Dec 9 (Filing)</li><li><a href=\"https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580\">Investing.com</a>: Filing summary, Dec 9 (Press)</li><li><a href=\"https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/\">OPB / NPR</a>: Huang&#x27;s House testimony, Dec 10 (Press)</li></ol><p>Confidence: Company + SEC</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/nvidia-10q.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/chip-curbs/",
-   "url": "https://receiptswire.com/e/2026-12-11/chip-curbs/",
-   "title": "House rejects defense bill rule 197-224, stalling three China chip curbs",
-   "summary": "The curbs, including an 18-month Blackwell ban, are not law. Leaders plan another try before Democrats take the House Jan 3.",
-   "content_html": "<p>The curbs, including an 18-month Blackwell ban, are not law. Leaders plan another try before Democrats take the House Jan 3.</p><ul><li><b>197-224</b> was the Dec 10 vote on the rule to bring the NDAA and a Section 702 renewal to the floor.</li><li><b>14</b> Republicans joined Democrats against it, mostly over renewing Section 702 surveillance without a warrant rule.</li><li><b>18 months</b> is the minimum Blackwell-class ban for China in the AI Overwatch Act, one of three chip bills folded into the NDAA.</li><li><b>Jan 3</b> is when the new Congress starts; bills that fail this year start over.</li></ul><p>Sources:</p><ol><li><a href=\"https://political.org/2026/12/10/house-rule-vote-fails-197-224-stalling-defense-bill-and-fisa-section-702-renewal-as-gop-control-winds-down/\">Political.org</a>: Vote report, Dec 10 (Press)</li><li><a href=\"https://chipdispatch.com/articles/house-vote-197-224-leaves-china-chip-curbs-stranded-in-ndaa\">Chip Dispatch</a>: What the vote means for chip curbs (Press)</li><li><a href=\"https://en.sedaily.com/world/2026/12/09/us-congress-advances-chip-3-bills-with-5-year-exemption-for\">Seoul Economic Daily</a>: Details of the final text, Dec 9 (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/chip-curbs.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/deepseek-ipo/",
-   "url": "https://receiptswire.com/e/2026-12-11/deepseek-ipo/",
-   "title": "DeepSeek weighs a Shanghai IPO at about $250B, nearly triple its October value, Reuters says",
-   "summary": "The Chinese lab would file by early February and list around mid-2027, people familiar told Reuters.",
-   "content_html": "<p>The Chinese lab would file by early February and list around mid-2027, people familiar told Reuters.</p><ul><li><b>~$250B</b> is the valuation DeepSeek is discussing for a STAR Market listing, according to two people cited by Reuters.</li><li><b>$90B+</b> was its valuation in an October round that raised over 100 billion yuan, about $15B.</li><li><b>$52B</b> was its valuation in June, when it raised $7.4B in its first outside funding.</li><li><b>Feb 6</b> is the target date for the IPO filing, with a debut possible around mid-2027.</li></ul><p>Sources:</p><ol><li><a href=\"https://qz.com/deepseek-shanghai-ipo-250-billion-valuation-121026\">Quartz</a>: Summary of Reuters report, Dec 10 (Press)</li><li><a href=\"https://finance.yahoo.com/technology/ai/articles/deepseek-reportedly-targets-250b-valuation-120213782.html\">Yahoo Finance</a>: Prior rounds and timing, Dec 10 (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/deepseek-ipo.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/anthropic-ipo/",
-   "url": "https://receiptswire.com/e/2026-12-11/anthropic-ipo/",
-   "title": "Anthropic fell 1.92% to $116.20 Thursday as a key data center partner paused construction",
-   "summary": "About 300 million insider shares can be sold from Dec 15, and the stock joins the Nasdaq-100 on Dec 21.",
-   "content_html": "<p>About 300 million insider shares can be sold from Dec 15, and the stock joins the Nasdaq-100 on Dec 21.</p><ul><li><b>$116.20</b> was ANT&#x27;s Dec 10 close, down 1.92%, after Nscale paused its Anthropic campus; it fell further in overnight trading.</li><li><b>$116.80</b> was the Dec 8 close, about 20% above the first close of $97.17 on Nov 19.</li><li><b>~300M</b> insider shares can be sold from Dec 15, the first major unlock. Anthropic joins the Nasdaq-100 before the open on Dec 21.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause\">Benzinga</a>: Dec 10 close and overnight move (Press)</li><li><a href=\"https://stockanalysis.com/stocks/ant/history/\">Stock Analysis</a>: ANT daily closes (Data)</li><li><a href=\"https://247wallst.com/investing/2026/12/08/anthropic-has-jumped-20-since-its-first-close-in-november-giving-it-a-market-value-near-905-billion-can-ant-stock-reach-150-by-2027/\">24/7 Wall St.</a>: ANT and peer prices to Dec 8 (Press)</li><li><a href=\"https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-falling-today-163916093.html\">The Motley Fool via Yahoo</a>: Why the stock fell, unlock date (Press)</li><li><a href=\"https://www.globenewswire.com/news-release/2026/12/04/3415341/0/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html\">Nasdaq</a>: Index announcement, Dec 3 (Company)</li></ol><p>Confidence: Company + press</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/anthropic-ipo.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/samsung-modexus/",
-   "url": "https://receiptswire.com/e/2026-12-11/samsung-modexus/",
-   "title": "Samsung agrees to buy data center cooling firm Modexus for $14.5B, or $267.35 a share in cash",
-   "summary": "A memory chipmaker is buying into the cooling gear that dense AI data centers need. The deal is expected to close in mid-2027.",
-   "content_html": "<p>A memory chipmaker is buying into the cooling gear that dense AI data centers need. The deal is expected to close in mid-2027.</p><ul><li><b>$14.5B</b> is the approximate equity value of the deal, announced Dec 8.</li><li><b>$267.35</b> per Modexus share, paid in cash.</li><li><b>Mid-2027</b> is when the companies expect the deal to close.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm\">Modexus 8-K</a>: Merger announcement, Dec 8 (Filing)</li></ol><p>Confidence: SEC filing</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/samsung-modexus.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/gemini-minis/",
-   "url": "https://receiptswire.com/e/2026-12-11/gemini-minis/",
-   "title": "Google rolls out its Gemini agent in Workspace; each team mini gets its own email account",
-   "summary": "Google's office agents act across Gmail, Docs and Drive, putting it up against Microsoft and Anthropic for workplace agents.",
-   "content_html": "<p>Google&#x27;s office agents act across Gmail, Docs and Drive, putting it up against Microsoft and Anthropic for workplace agents.</p><ul><li><b>4 plans</b> get it: Business Standard and Plus, Enterprise Standard and Plus. An admin must switch on Gemini Beta; personal and education accounts are left out.</li><li><b>Claude 5.5</b> Opus and Sonnet can be switched on by admins alongside Gemini 4 models; OpenAI models were expected in preview a week later.</li><li><b>0 seats</b> Minis do not count as extra paid seats. Each gets its own company email, calendar and storage, with access set by the business.</li><li><b>Jan 31</b> is when higher launch usage limits end. The beta has no service-level agreement.</li></ul><p>Sources:</p><ol><li><a href=\"https://pasqualepillitteri.it/en/news/41164/gemini-agent-minis-workspace-launch\">Pasquale Pillitteri</a>: Launch details from Google&#x27;s posts (Press)</li><li><a href=\"https://www.gurufocus.com/news/9248173/alphabet-googl-launches-gemini-ai-agents-and-minis-for-enterprise-teams\">GuruFocus</a>: Launch report, Dec 9 (Press)</li></ol><p>Confidence: Company, via press</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Agents"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/gemini-minis.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/kimi-aisi/",
-   "url": "https://receiptswire.com/e/2026-12-11/kimi-aisi/",
-   "title": "UK tests: open-weight Kimi K3.1 Pro solved 3 of 10 cyber-range runs; Claude Mythos 5 solved 2",
-   "summary": "A Chinese model anyone can download now does about as well as a top US model at simulated network attacks, and refused no tasks.",
-   "content_html": "<p>A Chinese model anyone can download now does about as well as a top US model at simulated network attacks, and refused no tasks.</p><ul><li><b>3 of 10</b> full solves of the 23-step Doing Life range for Kimi K3.1 Pro, against 2 of 10 for Mythos 5 with its safeguards off. Neither solved the harder Zero Energy range.</li><li><b>~$42</b> was the average API cost of each of Kimi&#x27;s four successful runs.</li><li><b>4-7 months</b> was AISI&#x27;s July estimate of how far open models trail closed ones, down from 6 to 10 months through most of 2025.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\">UK AI Security Institute</a>: Cyber range results, Dec 8 (Data)</li></ol><p>Confidence: Government test</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Models"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/kimi-aisi.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/exa-series-d/",
-   "url": "https://receiptswire.com/e/2026-12-11/exa-series-d/",
-   "title": "Exa, a search engine built for AI agents, raises $500M at a $7B valuation, Fortune reports",
-   "summary": "Its valuation more than tripled in about seven months, a sign of what investors will pay for tools agents use.",
-   "content_html": "<p>Its valuation more than tripled in about seven months, a sign of what investors will pay for tools agents use.</p><ul><li><b>$7B</b> valuation, up from $2.2B at its $250M Series C seven months earlier.</li><li><b>$500M</b> Series D led by Menlo Ventures, with TCV, Tiger Global, Madrona and Sapphire Ventures.</li><li><b>7,000+</b> customers, including Amazon Web Services, Cognition, Vercel and Mercor.</li></ul><p>Sources:</p><ol><li><a href=\"https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d\">Fortune</a>: Exclusive on the round, Dec 9 (Press)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/exa-series-d.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/spotify-cuts/",
-   "url": "https://receiptswire.com/e/2026-12-11/spotify-cuts/",
-   "title": "Spotify cuts about 400 jobs, 5% of staff, as its co-CEOs point to AI",
-   "summary": "About 250 more roles may be affected in 2027, and the company expects further cuts next year.",
-   "content_html": "<p>About 250 more roles may be affected in 2027, and the company expects further cuts next year.</p><ul><li><b>~400</b> jobs, about 5% of the workforce, the co-CEOs told staff on Dec 9.</li><li><b>~250</b> roles may be affected in 2027 by proposed changes in some countries.</li><li><b>$5.4B</b> was third-quarter revenue, up 16%, with premium subscribers up 9% to 306 million: the cuts come during growth.</li></ul><p>Sources:</p><ol><li><a href=\"https://finance.yahoo.com/media-advertising/articles/spotify-cut-5-workforce-150603654.html\">UPI via Yahoo Finance</a>: Report on the staff memo, Dec 9 (Press)</li></ol><p>Confidence: Company, via press</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Jobs"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/spotify-cuts.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-11/ai-job-cuts/",
-   "url": "https://receiptswire.com/e/2026-12-11/ai-job-cuts/",
-   "title": "Employers cited AI for 20,992 US job cuts in November, 28% of the month's total",
-   "summary": "AI-linked cuts this year are 2.6 times last year's. Government data out Dec 4 showed payrolls slipping by 6,000.",
-   "content_html": "<p>AI-linked cuts this year are 2.6 times last year&#x27;s. Government data out Dec 4 showed payrolls slipping by 6,000.</p><ul><li><b>75,321</b> announced US job cuts in November, up 71% from October and the most for a November since 2022, per Challenger, Gray &amp; Christmas.</li><li><b>20,992</b> of those cuts were attributed to AI, 28% of the total, up from 1,265 in October.</li><li><b>142,393</b> AI-cited cuts so far in 2026, up 160% from 54,694 at this point in 2025 and about 21% of all cuts this year.</li><li><b>-6,000</b> US payroll change in November in the government&#x27;s count, with unemployment at 4.0%; September and October were revised down by 78,000 combined.</li></ul><p>Sources:</p><ol><li><a href=\"https://pro.thestreet.com/market-commentary/challenger-job-cuts-the-most-for-a-november-since-2022-as-ai-reductions-return\">TheStreet Pro</a>: Summary of Challenger&#x27;s November report (Press)</li><li><a href=\"https://trendandticker.com/news/markets/capital-markets/2026-12-03/challenger-november-job-cuts-75321-ai-layoffs\">Trend and Ticker</a>: Challenger November figures, by sector (Press)</li><li><a href=\"https://www.bls.gov/news.release/empsit.htm\">Bureau of Labor Statistics</a>: November employment report, Dec 4 (Data)</li></ol><p>Confidence: Challenger data, via press</p>",
-   "date_published": "2026-12-11T05:54-06:00",
-   "tags": [
-    "Jobs"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-11/ai-job-cuts.png"
   }
  ]
 }
