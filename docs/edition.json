@@ -1,97 +1,105 @@
 {
- "date": "2026-12-18",
- "published_at": "2026-12-18T06:01-06:00",
- "url": "https://receiptswire.com/e/2026-12-18/",
+ "date": "2026-12-19",
+ "published_at": "2026-12-19T06:14-06:00",
+ "url": "https://receiptswire.com/e/2026-12-19/",
  "stories": [
   {
    "id": "chip-kill-switch",
    "topic": "Chips",
-   "date": "Dec 17",
+   "date": "Dec 18",
    "tier": "warn",
-   "evidence": "Testimony, via press",
-   "headline": "US plans a rule to shut down banned AI chips that reach China, due within about a month",
-   "dek": "Chipmakers would have to build in the off switch. Senators have also ordered Nvidia directors to testify.",
+   "evidence": "Regulator, via press",
+   "headline": "US blacklists 47 entities in a push against AI chip smuggling, after seven earlier this year",
+   "dek": "A day earlier, senators pressed the commerce secretary on slow enforcement. He also plans a rule to shut off smuggled chips.",
    "facts": [
     {
-     "stat": "1 month",
-     "text": "or so is when Commerce Secretary Howard Lutnick told senators to expect the rule. It would cover chipmakers generally, not only Nvidia.",
+     "stat": "47",
+     "text": "names joined the US trade blacklist on Dec 18, across 12 destinations. Sales to them now need a license that is presumed denied.",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "Megaspeed",
+     "text": "is hit again: its Indonesian arm was added, after the Singapore-based cloud firm was first listed in November. It says its activities are lawful.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "$787M",
-     "text": "of Nvidia chips went to a Malaysian unit of Megaspeed, a Singapore firm the US has since blacklisted, from July 2025 to February 2026.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "20x",
-     "text": "is about how much US export control penalties grew, by Lutnick's count: from $16M in 2024 to $324M in 2025.",
+     "stat": "1 month",
+     "text": "or so is when Commerce Secretary Howard Lutnick told senators to expect a rule making chipmakers build in a way to shut down banned chips that reach China.",
      "s": [
       4
      ]
     },
     {
-     "stat": "Dec 31",
-     "text": "is the deadline for Nvidia's chair, top lawyer and three directors to answer the Senate Banking Committee. They must testify within six weeks or face subpoenas.",
+     "stat": "494",
+     "text": "were added in 2024, by Senator Chris Van Hollen's count, against seven in 2026 before Friday.",
      "s": [
-      6
+      1
      ]
     }
    ],
    "open": {
-    "label": "No text, and mixed signals",
-    "text": "The rule is not published, and these reports carry no response to it from Nvidia. After Beijing said Trump offered to export more chips, a US official said export policy has not changed.",
+    "label": "Does it reach the buyers",
+    "text": "Lutnick says he expects indictments soon, but none were reported. Nvidia directors' answers to the Senate are due Dec 31. A few of the 47 are listed over other matters, such as aircraft parts sent on to Russia.",
     "s": [
-     1,
      2,
+     3,
      5
     ]
    },
    "chart": {
-    "type": "diagram",
-    "title": "How the planned rule would work",
-    "zone": "Banned AI chip",
-    "nodes": [
-     "Location check",
-     "Enters China"
-    ],
-    "target": "Shuts off",
-    "target_sub": "remotely"
+    "type": "hbars",
+    "title": "Names added to the US trade blacklist",
+    "data": [
+     [
+      "2024, full year",
+      494,
+      "494",
+      "ctx"
+     ],
+     [
+      "2026, before Dec 18",
+      7,
+      "7",
+      "ctx"
+     ],
+     [
+      "Dec 18 alone",
+      47,
+      "47",
+      "main"
+     ]
+    ]
    },
    "sources": [
+    {
+     "name": "International Business Times via Yahoo",
+     "kind": "Press",
+     "desc": "The listings and the hearing, Dec 18",
+     "url": "https://www.yahoo.com/news/politics/articles/commerce-department-blacklists-dozens-entities-194758196.html"
+    },
+    {
+     "name": "Astig",
+     "kind": "Press",
+     "desc": "Entries by destination and terms of the rule",
+     "url": "https://astig.ph/us-entity-list-47-megaspeed-indonesia-nvidia-chip-diversion-2026/"
+    },
+    {
+     "name": "CASRAI",
+     "kind": "Press",
+     "desc": "The rule read group by group",
+     "url": "https://casrai.org/news/us-adds-47-entities-entity-list-ai-chip-diversion-2026"
+    },
     {
      "name": "TechCrunch",
      "kind": "Press",
      "desc": "What the rule would require, Dec 17",
      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-    },
-    {
-     "name": "Yahoo News",
-     "kind": "Press",
-     "desc": "Lutnick's testimony on the off switch",
-     "url": "https://www.yahoo.com/news/politics/articles/kill-switch-rule-coming-bricks-170357526.html"
-    },
-    {
-     "name": "Time",
-     "kind": "Press",
-     "desc": "The hearing and the Megaspeed shipments",
-     "url": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/"
-    },
-    {
-     "name": "The Inference",
-     "kind": "Press",
-     "desc": "Penalty totals and the rule's scope",
-     "url": "https://theinference.org/article/lutnick-promises-senate-a-kill-switch-rule-to-brick-smuggled-ai-chips-within-a-month"
-    },
-    {
-     "name": "NBC News via Yahoo",
-     "kind": "Press",
-     "desc": "US official: no change in export policy",
-     "url": "https://www.yahoo.com/news/politics/articles/u-plays-down-shift-chips-130317391.html"
     },
     {
      "name": "The Inference",
@@ -100,7 +108,7 @@
      "url": "https://theinference.org/article/senators-summon-nvidia-s-board-and-top-lawyer-to-testify-on-china-chips"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-18/chip-kill-switch/"
+   "url": "https://receiptswire.com/e/2026-12-19/chip-kill-switch/"
   },
   {
    "id": "micron-q1",
@@ -109,18 +117,11 @@
    "tier": "ok",
    "evidence": "SEC filing",
    "headline": "Micron's quarterly revenue more than quadruples to $63.6B as AI demand lifts memory chip sales",
-   "dek": "Customers are now putting down billions in deposits for future supply. The shares still slipped after hours.",
+   "dek": "Customers have put down billions in deposits for future supply, and Micron plans a $25B packaging plant in New York.",
    "facts": [
     {
      "stat": "$63.61B",
      "text": "was revenue in the quarter ended Dec 3, up from $13.64B a year earlier and $54.23B the quarter before.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$47.21B",
-     "text": "was net income. Micron kept 86.7% of revenue as gross profit.",
      "s": [
       1
      ]
@@ -134,10 +135,17 @@
      ]
     },
     {
-     "stat": "$26.6B",
-     "text": "is what customers now hold in deposits with Micron, including $13.7B added in the quarter.",
+     "stat": "$26.7B",
+     "text": "is what customers now hold in deposits with Micron, up from $12.9B three months earlier. Nearly all is due to be repaid between 2028 and 2033.",
      "s": [
-      3
+      4
+     ]
+    },
+    {
+     "stat": "$25B",
+     "text": "is the planned cost of its first US site for packaging high-bandwidth memory, the kind used with AI chips. Production there starts in 2031.",
+     "s": [
+      5
      ]
     }
    ],
@@ -196,9 +204,109 @@
      "kind": "Press",
      "desc": "Customer deposits and the price outlook",
      "url": "https://theinference.org/article/micron-posts-record-63-6-billion-quarter-backed-by-26-6-billion-in-customer-deposits"
+    },
+    {
+     "name": "Micron",
+     "kind": "Filing",
+     "desc": "Quarterly report, note on customer deposits",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000044/mu-20261203.htm"
+    },
+    {
+     "name": "Micron via Yahoo Finance",
+     "kind": "Company",
+     "desc": "New York packaging site announcement, Dec 17",
+     "url": "https://finance.yahoo.com/technology/articles/micron-invest-25-billion-marcy-142000465.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-18/micron-q1/"
+   "url": "https://receiptswire.com/e/2026-12-19/micron-q1/"
+  },
+  {
+   "id": "pjm-data-centers",
+   "topic": "Chips",
+   "date": "Dec 16",
+   "tier": "warn",
+   "evidence": "Grid operator, via press",
+   "headline": "Largest US grid may cut power to data centers next summer to spare homes near Washington",
+   "dek": "PJM says controlled outages could come as early as summer 2027 in parts of Maryland, Washington and Northern Virginia.",
+   "facts": [
+    {
+     "stat": "65M",
+     "text": "people from the mid-Atlantic to Illinois are served by PJM. It wants data centers cut before residential customers.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "6.6 GW",
+     "text": "is how far PJM's supply auction for 2027-28 fell short of its target (derived: 152.4 GW needed less 145.8 GW secured).",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "47 GW",
+     "text": "of new generation has signed connection agreements but is not online, across about 400 projects.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$5B to $10B",
+     "text": "is what consumer advocates in five states say PJM's latest auction would add to customers' bills.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Power it has never used",
+    "text": "Federal emergency orders let PJM direct data centers off the grid or onto backup power, but it has not yet done so. Results of its next auction, for 2029-30, are scheduled for Dec 22.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "PJM supply for 2027-28, GW",
+    "data": [
+     [
+      "Needed to meet the target",
+      152.4,
+      "152.4",
+      "ctx"
+     ],
+     [
+      "Secured at auction",
+      145.8,
+      "145.8",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "AP via NBC Washington",
+     "kind": "Press",
+     "desc": "The warning, bills and utilities affected, Dec 17",
+     "url": "https://nbcwashington.com/news/national-international/cutting-power-data-centers-prevent-rolling-outages-grid-agency/4197388"
+    },
+    {
+     "name": "MLQ",
+     "kind": "Press",
+     "desc": "PJM's statement and steps before outages",
+     "url": "https://mlq.ai/news/pjm-may-cut-power-to-data-centers-next-summer-to-avoid-dc-area-outages/"
+    },
+    {
+     "name": "CTOL Digital Solutions",
+     "kind": "Press",
+     "desc": "PJM auction figures and dates",
+     "url": "https://www.ctol.digital/news/pjm-2027-blackout-risk-ai-data-centers-savitar-45-million-funding/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-19/pjm-data-centers/"
   },
   {
    "id": "reverse-acquihires",
@@ -277,7 +385,190 @@
      "url": "https://theinference.org/article/ftc-and-doj-require-30-days-antitrust-review-before-ai-talent-and-technology-deals-close"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-18/reverse-acquihires/"
+   "url": "https://receiptswire.com/e/2026-12-19/reverse-acquihires/"
+  },
+  {
+   "id": "anthropic-2-trillion",
+   "topic": "Money",
+   "date": "Dec 18",
+   "tier": "warn",
+   "evidence": "Market data, via press",
+   "disclosure": true,
+   "headline": "Anthropic closes above $2 trillion for the first time, a month after its IPO",
+   "dek": "The shares rose 12.8% on Friday, the last session before the company joins the Nasdaq-100 index.",
+   "facts": [
+    {
+     "stat": "$155.07",
+     "text": "was Friday's record close, 87% above the $83 IPO price (derived from those two prices).",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$81B",
+     "text": "was raised in the November IPO. The shares then fell as low as $73.85 within days.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$23.29B",
+     "text": "was the net loss in the third quarter, on revenue of $16.96B.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "$17B",
+     "text": "of debt to buy Nvidia chips is under discussion, Bloomberg reports. No deal has been announced.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much is index buying",
+    "text": "Funds that track the Nasdaq-100 have to buy the stock. JPMorgan's estimate of that buying is given as $18.7B in one report and $12.7B in another. More locked-up shares can be sold from Jan 5.",
+    "s": [
+     2,
+     3,
+     4
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Anthropic share price, $",
+    "data": [
+     [
+      "IPO price",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Nov low",
+      73.85,
+      "$73.85",
+      "ctx"
+     ],
+     [
+      "Dec 17",
+      137.5,
+      "$137.50",
+      "ctx"
+     ],
+     [
+      "Dec 18",
+      155.07,
+      "$155.07",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "kind": "Press",
+     "desc": "Friday's close and the wider market, Dec 18",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+    },
+    {
+     "name": "Nacionale",
+     "kind": "Press",
+     "desc": "Price history, share releases and the debt talks",
+     "url": "https://www.nacionale.com/en/articles/why-is-anthropic-stock-up-today-december-18-2-trillion-market-cap-nasdaq-100"
+    },
+    {
+     "name": "The Inference",
+     "kind": "Press",
+     "desc": "Results and JPMorgan's index estimate, Dec 18",
+     "url": "https://theinference.org/article/index-funds-must-buy-18-7-billion-of-anthropic-before-monday-s-open"
+    },
+    {
+     "name": "FinanceFeeds",
+     "kind": "Press",
+     "desc": "Earlier JPMorgan estimate, Dec 15",
+     "url": "https://financefeeds.com/anthropic-ant-stock-129-wednesday-record-close-after-share-unlock-bull-148-bear-117/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-19/anthropic-2-trillion/"
+  },
+  {
+   "id": "claude-pretraining-block",
+   "topic": "Models",
+   "date": "Dec 18",
+   "tier": "ok",
+   "evidence": "Company",
+   "disclosure": true,
+   "headline": "Anthropic will block its next Opus model from helping build other large language models",
+   "dek": "The limits apply to all customers but not to Anthropic's own research models. It says the aim is to slow risky progress.",
+   "facts": [
+    {
+     "stat": "All sizes",
+     "text": "of model are covered. Blocked work includes pretraining data, tokenizers, model architectures, optimizers and scaling.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Visible",
+     "text": "blocks will hand the request to an earlier Claude model in Anthropic's own apps. Developers using the API can opt in to that.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Opus 5.5",
+     "text": "is roughly the level at which Anthropic wants public models to stay in this kind of research. It has changed training to slow their gains.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "6 weeks",
+     "text": "at least is how long Anthropic has also delayed its own next major pretraining run.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Safety or self-interest",
+    "text": "A critic at XDA calls it pulling up the ladder behind a market leader. Anthropic says the limits cost it business. It admits the blocks will sometimes catch work they are not meant to.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "What the next Opus model will refuse",
+    "zone": "Work on language models",
+    "nodes": [
+     "Pretraining data",
+     "Architectures",
+     "Optimizers"
+    ],
+    "target": "Blocked",
+    "target_sub": "for customers"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Policy post by its responsible scaling officer, Dec 18",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "name": "XDA",
+     "kind": "Press",
+     "desc": "Report and criticism, Dec 19",
+     "url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-19/claude-pretraining-block/"
   },
   {
    "id": "states-sue-ai-labs",
@@ -370,7 +661,7 @@
     }
    ],
    "disclosure": true,
-   "url": "https://receiptswire.com/e/2026-12-18/states-sue-ai-labs/"
+   "url": "https://receiptswire.com/e/2026-12-19/states-sue-ai-labs/"
   },
   {
    "id": "openai-round",
@@ -379,7 +670,7 @@
    "tier": "warn",
    "evidence": "Press report",
    "headline": "OpenAI has closed $11B of a private round of up to $20B, an investor tells Fortune",
-   "dek": "Investors cite weak sales growth, heavy cash burn and a listed rival. Some banks are wary of lending it more.",
+   "dek": "Investors cite weak sales growth, heavy cash burn and a listed rival. OpenAI is reported to be aiming for a spring 2027 IPO.",
    "facts": [
     {
      "stat": "$11B",
@@ -403,11 +694,10 @@
      ]
     },
     {
-     "stat": "$5.2B",
-     "text": "is the unused credit line OpenAI wants to expand. Some banks are resisting, Reuters reported.",
+     "stat": "Late Feb",
+     "text": "is when executives have discussed filing IPO documents for a spring listing, The Information reported. Timing could change.",
      "s": [
-      2,
-      3
+      2
      ]
     }
    ],
@@ -416,7 +706,7 @@
     "text": "Another report put the November total at about $15B. OpenAI did not respond to Fortune. Its president said subscriptions and ad sales picked up this quarter.",
     "s": [
      1,
-     4
+     3
     ]
    },
    "chart": {
@@ -445,16 +735,10 @@
      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/"
     },
     {
-     "name": "Investing.com via Yahoo",
+     "name": "Yahoo Finance",
      "kind": "Press",
-     "desc": "Summary of the Reuters report, Dec 16",
-     "url": "https://finance.yahoo.com/technology/ai/articles/openai-said-face-bank-resistance-154604515.html"
-    },
-    {
-     "name": "Longbridge",
-     "kind": "Press",
-     "desc": "Terms of the credit line and cash burn",
-     "url": "https://longbridge.com/en/news/308955226"
+     "desc": "Summary of The Information's IPO report, Dec 16",
+     "url": "https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html"
     },
     {
      "name": "Benzinga",
@@ -464,541 +748,268 @@
     }
    ],
    "disclosure": true,
-   "url": "https://receiptswire.com/e/2026-12-18/openai-round/"
+   "url": "https://receiptswire.com/e/2026-12-19/openai-round/"
   },
   {
-   "id": "meta-louisiana-gas",
-   "topic": "Chips",
-   "date": "Dec 16",
-   "tier": "warn",
-   "evidence": "Regulator, via press",
-   "headline": "Louisiana approves seven gas plants, a $16B project, to power a Meta data center campus",
-   "dek": "The plants raise the local utility's generating fleet by about half, to serve one company's campus.",
-   "facts": [
-    {
-     "stat": "$16B",
-     "text": "is the project's cost. Meta is putting in more than $4B toward power lines and substations.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "5.3 GW",
-     "text": "is the combined size of the seven plants. Meta plans a 5 GW campus in Richland Parish.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "4-1",
-     "text": "was the vote at the state's Public Service Commission on Dec 16.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "20 years",
-     "text": "is the term of the contract, which sets minimum payments by a Meta subsidiary.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Who pays if it goes wrong",
-    "text": "The dissenting commissioner said existing customers would be the backstop, citing $3.85B of plant costs that could be left unpaid. Commission staff estimated customers come out $480M ahead even in a worst case.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "The Louisiana power project, $B",
-    "data": [
-     [
-      "Total cost",
-      16,
-      "$16B",
-      "main"
-     ],
-     [
-      "Meta's share of lines and substations",
-      4,
-      "$4B+",
-      "ctx"
-     ],
-     [
-      "Costs at risk, per the dissenter",
-      3.85,
-      "$3.85B",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Utility Dive",
-     "kind": "Press",
-     "desc": "Vote, terms and objections, Dec 17",
-     "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/"
-    },
-    {
-     "name": "WAFB",
-     "kind": "Press",
-     "desc": "Local report on the vote, Dec 16",
-     "url": "https://www.wafb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-18/meta-louisiana-gas/"
-  },
-  {
-   "id": "google-ftc-gemini",
+   "id": "gemini-helium",
    "topic": "Models",
-   "date": "Dec 16",
-   "tier": "warn",
-   "evidence": "Regulator, via press",
-   "headline": "Google to pay $1B over opening Gemini to children under 13, the largest US deal of its kind",
-   "dek": "Google is also dropping a plan that would have cut off Search at schools that turned its AI features off.",
-   "facts": [
-    {
-     "stat": "$1B",
-     "text": "settles US Federal Trade Commission claims that Google gave under-13s Gemini without getting parental consent first.",
-     "s": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "2.5x",
-     "text": "is how it compares with the previous record under the same children's privacy law, TikTok's $400M in August (derived: $1B over $400M).",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "No AI",
-     "text": "is the idea of a new web search mode for schools and parents, which drops AI Overviews, AI Mode and Lens.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "120 days",
-     "text": "after a judge signs the order, Gemini must be off by default for new child accounts unless a parent or school opts in.",
-     "s": [
-      3
-     ]
-    }
-   ],
-   "open": {
-    "label": "Still needs a judge",
-    "text": "The order takes effect only when a federal judge in California signs it. Google neither admits nor denies the claims. A separate class action by parents in Texas continues.",
-    "s": [
-     3
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Children's privacy settlements, $M",
-    "data": [
-     [
-      "Google, Gemini, 2026",
-      1000,
-      "$1B",
-      "main"
-     ],
-     [
-      "TikTok, 2026",
-      400,
-      "$400M",
-      "ctx"
-     ],
-     [
-      "Google and YouTube, 2019",
-      170,
-      "$170M",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Fortune",
-     "kind": "Press",
-     "desc": "Terms, past settlements and who gets the money",
-     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
-    },
-    {
-     "name": "TechCrunch",
-     "kind": "Press",
-     "desc": "Settlement and Google's statement",
-     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-    },
-    {
-     "name": "HOL",
-     "kind": "Press",
-     "desc": "The proposed order, read clause by clause",
-     "url": "https://hol.org/blog/ftc-google-gemini-coppa-settlement"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-18/google-ftc-gemini/"
-  },
-  {
-   "id": "samsung-texas",
-   "topic": "Chips",
-   "date": "Dec 17",
+   "date": "Dec 18",
    "tier": "ok",
-   "evidence": "Government + SEC",
-   "headline": "TSMC confirms a $22.6B Texas chip factory, a day after Samsung lifts its plan there to $133B",
-   "dek": "Two of the world's biggest chipmakers are committing to advanced US production, but most of it is years away.",
-   "facts": [
-    {
-     "stat": "$22.6B",
-     "text": "is TSMC's estimated spending on a 2-nanometer factory in Brazos County. It has begun buying land and ordering equipment.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "2031",
-     "text": "is when TSMC's Texas factory is due to start commercial operations, by its application for local tax breaks.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "$133B",
-     "text": "is the most Samsung may now invest in Texas, up from over $37B, including three more factories for chips at 2 nanometers and below.",
-     "s": [
-      3,
-      4
-     ]
-    },
-    {
-     "stat": "2027",
-     "text": "is the target for mass production at Samsung's first factory in Taylor. Its second is due to start in 2030.",
-     "s": [
-      4
-     ]
-    }
-   ],
-   "open": {
-    "label": "The tax credit clock",
-    "text": "A US tax credit for chip factories expires on Dec 31 unless it is extended. TSMC's application projected construction starting in 2027. Samsung's figure is a maximum.",
-    "s": [
-     2,
-     3,
-     4
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Planned chip investment in Texas, $B",
-    "data": [
-     [
-      "Samsung, new ceiling",
-      133,
-      "up to $133B",
-      "ctx"
-     ],
-     [
-      "Samsung, earlier plan",
-      37,
-      "$37B+",
-      "ctx"
-     ],
-     [
-      "TSMC, Brazos County",
-      22.6,
-      "$22.6B",
-      "main"
-     ]
-    ],
-    "max": 165
-   },
-   "sources": [
-    {
-     "name": "TSMC",
-     "kind": "Filing",
-     "desc": "Announcement filed with the SEC, Dec 17",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm"
-    },
-    {
-     "name": "Tom's Hardware",
-     "kind": "Press",
-     "desc": "TSMC's timeline and tax breaks, Nov 26",
-     "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031"
-    },
-    {
-     "name": "US Commerce Department",
-     "kind": "Filing",
-     "desc": "Announcement, Dec 16",
-     "url": "https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor"
-    },
-    {
-     "name": "Korea Times",
-     "kind": "Press",
-     "desc": "Factory timeline and the tax credit",
-     "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-18/samsung-texas/"
-  },
-  {
-   "id": "anthropic-chip-loan",
-   "topic": "Money",
-   "date": "Dec 16",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "Anthropic nears a $17B deal for Nvidia chips and helps pay 10.25% interest on a data center",
-   "dek": "Both show what AI computing costs to finance: lenders want guarantees, or double-digit interest.",
-   "facts": [
-    {
-     "stat": "$17B",
-     "text": "is the chip sale Nvidia is close to agreeing, the Financial Times reports, paid for with debt that Goldman Sachs, Apollo and Blackstone are helping to arrange.",
-     "s": [
-      1,
-      3
-     ]
-    },
-    {
-     "stat": "25%",
-     "text": "of the chips' leftover value is the most Nvidia would guarantee to lenders.",
-     "s": [
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "$5.25B",
-     "text": "of notes at 10.25% were sold by a unit of TeraWulf for a Kentucky campus leased to Anthropic, which pays about $89M a year of the interest.",
-     "s": [
-      4,
-      5
-     ]
-    },
-    {
-     "stat": "$137.50",
-     "text": "was Anthropic's share price at Thursday's close, up 4.64% for a fifth straight gain. Its November IPO price was $83.",
-     "s": [
-      6
-     ]
-    }
-   ],
-   "open": {
-    "label": "Will it close",
-    "text": "The chip talks are not final, and the size and structure could change. Anthropic declined to comment. TeraWulf's sale is due to close on Dec 28.",
-    "s": [
-     1,
-     2,
-     4
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Who pays the 10.25% interest on TeraWulf's notes",
-    "data": [
-     [
-      "TeraWulf, the landlord",
-      8.5625,
-      "8.56 points",
-      "ctx"
-     ],
-     [
-      "Anthropic, the tenant",
-      1.6875,
-      "1.69 points",
-      "main"
-     ]
-    ],
-    "max": 10.25
-   },
-   "sources": [
-    {
-     "name": "Reuters via MarketScreener",
-     "kind": "Press",
-     "desc": "Summary of the Bloomberg report, Dec 16",
-     "url": "https://www.marketscreener.com/news/goldman-apollo-in-talks-for-anthropic-s-17-billion-chip-financing-bloomberg-news-reports-ce7850dcda89fe23"
-    },
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "Lenders and the state of Nvidia's plan",
-     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
-    },
-    {
-     "name": "investingLive",
-     "kind": "Press",
-     "desc": "Summary of the Financial Times report, Dec 16",
-     "url": "https://investinglive.com/stocks/nvidia-eyes-17-billion-anthropic-chip-deal-but-the-stock-is-still-below-key-levels/"
-    },
-    {
-     "name": "TipRanks",
-     "kind": "Press",
-     "desc": "TeraWulf's note filing, Dec 16",
-     "url": "https://www.tipranks.com/news/company-announcements/terawulf-prices-5-25-billion-senior-secured-notes-due-2031"
-    },
-    {
-     "name": "TheEnergyMag",
-     "kind": "Press",
-     "desc": "Anthropic's share of the interest, Dec 17",
-     "url": "https://www.theenergymag.com/news/market-news/terawulf-bond-ai-anthopic-cover-interest"
-    },
-    {
-     "name": "FinanceFeeds",
-     "kind": "Press",
-     "desc": "Dec 17 close and coming dates",
-     "url": "https://financefeeds.com/anthropic-ant-stock-137-friday-index-funds-buy-at-close-nasdaq-100-entry-monday-bull-148-bear-116/"
-    }
-   ],
+   "evidence": "Independent test",
    "disclosure": true,
-   "url": "https://receiptswire.com/e/2026-12-18/anthropic-chip-loan/"
-  },
-  {
-   "id": "hsbc-blocks-agents",
-   "topic": "Agents",
-   "date": "Dec 17",
-   "tier": "warn",
-   "evidence": "Company, via press",
-   "headline": "HSBC blocks AI agents from customer accounts, as no major UK bank lets them connect",
-   "dek": "Agents that shop and pay still need a way into bank accounts, and the biggest banks are keeping them out.",
+   "headline": "Google's Gemini Helium ties Claude Opus 5.5 on an independent index at a third of the cost",
+   "dek": "Its list price is the same as the model it replaces, so developers get a higher score without paying a higher rate.",
    "facts": [
     {
-     "stat": "41M",
-     "text": "customers worldwide are covered by HSBC's block. It names the risk that an agent acting for a customer could go astray.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "0",
-     "text": "major UK banks have let agents such as Meta's Muse or OpenAI's dots connect to customer accounts, the Guardian reports.",
+     "stat": "55",
+     "text": "is Helium's score on the Artificial Analysis Intelligence Index, level with Opus 5.5 and up from 50 for Google's previous model, Hydrogen.",
      "s": [
       1
      ]
     },
     {
-     "stat": "4",
-     "text": "of the largest US banks have blocked them too: Citigroup, Bank of America, Wells Fargo and JPMorgan.",
+     "stat": "$3.80",
+     "text": "is its cost per task on the index, against $11.99 for Opus 5.5. The list price is $1.50 per million tokens in and $7.50 out.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "18%",
+     "text": "is its hallucination rate on a related test, up from 8% for Hydrogen but below 50% for Opus 5.5.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2x",
+     "text": "is how much Google's older Gemini 3.8 Flash goes up on Jan 1, to match Helium's price.",
      "s": [
       2
      ]
     }
    ],
    "open": {
-    "label": "What would change it",
-    "text": "HSBC wants shared standards on identity, consent and who is liable, but gave no date. Reports do not say whether the block is technical or only a term of service.",
+    "label": "Top score, top setting",
+    "text": "The tie holds at Helium's highest effort setting. At its default setting it scores 50. On a test of command-line work, Claude Sonnet 5.5 still leads it, 65.2% to 61.6%.",
     "s": [
      1,
      2
     ]
    },
    "chart": {
-    "type": "diagram",
-    "title": "What HSBC is stopping",
-    "zone": "Acting for a customer",
-    "nodes": [
-     "Meta's Muse",
-     "OpenAI's dots"
-    ],
-    "target": "HSBC",
-    "target_sub": "blocked"
+    "type": "hbars",
+    "title": "Cost per index task, Artificial Analysis",
+    "data": [
+     [
+      "Gemini 4 Hydrogen (score 50)",
+      3.61,
+      "$3.61",
+      "ctx"
+     ],
+     [
+      "Gemini Helium (score 55)",
+      3.8,
+      "$3.80",
+      "main"
+     ],
+     [
+      "Claude Opus 5.5 (score 55)",
+      11.99,
+      "$11.99",
+      "ctx"
+     ]
+    ]
    },
    "sources": [
     {
-     "name": "The Guardian via AOL",
-     "kind": "Press",
-     "desc": "HSBC's decision and other UK banks, Dec 17",
-     "url": "https://www.aol.co.uk/articles/hsbc-prevents-ai-agents-accessing-133305000.html"
+     "name": "Artificial Analysis",
+     "kind": "Data",
+     "desc": "Independent test results, Dec 18",
+     "url": "https://artificialanalysis.ai/articles/gemini-helium"
     },
     {
-     "name": "Startup Fortune",
+     "name": "XenoSpectrum",
      "kind": "Press",
-     "desc": "US comparisons and what is unclear",
-     "url": "https://startupfortune.com/hsbc-bars-third-party-ai-agents-from-logging-into-customer-accounts/"
+     "desc": "Price changes and benchmark comparison",
+     "url": "https://xenospectrum.com/en/gemini-helium-benchmark-price-comparison/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-18/hsbc-blocks-agents/"
+   "url": "https://receiptswire.com/e/2026-12-19/gemini-helium/"
   },
   {
-   "id": "google-ad-agents",
+   "id": "stripe-agent-fees",
    "topic": "Agents",
-   "date": "Dec 17",
+   "date": "Dec 18",
    "tier": "warn",
-   "evidence": "Policy, via press",
-   "headline": "Google will bar AI agents from six of its ad platforms from January unless it gives permission",
-   "dek": "Ad agencies that use agents to run campaigns would have to switch to Google's official connections.",
+   "evidence": "Press report",
+   "headline": "Stripe tests letting AI shopping agents charge stores a fee of up to 50% of a sale",
+   "dek": "A cut of each sale would give an agent a financial stake in which store it picks for the shopper.",
    "facts": [
     {
-     "stat": "Jan 2027",
-     "text": "is when the rule starts. Google has not given a day in the reports.",
+     "stat": "50%",
+     "text": "of the purchase price is the cap. The AI company and the store agree on the rate, and stores must opt in first.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$20M",
+     "text": "or so of orders were placed by agents through Stripe's Link wallet from Black Friday to Cyber Monday, the New York Times reported.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5% to 10%",
+     "text": "is the typical referral fee in fashion today, Fortune reported in 2025.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "80%",
+     "text": "of 60 US online retail executives surveyed expect to pay fees on sales completed by agents.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Still a private test",
+    "text": "Stripe has not said which stores are taking part or when it might launch. One review of its documents says fees are not returned when a purchase is refunded during the test.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Fees for sending a shopper to a store, % of sale",
+    "data": [
+     [
+      "Typical fashion referral, top of range",
+      10,
+      "10%",
+      "ctx"
+     ],
+     [
+      "Daydream, AI shopping app",
+      20,
+      "20%",
+      "ctx"
+     ],
+     [
+      "Stripe's cap for agents",
+      50,
+      "up to 50%",
+      "main"
+     ]
+    ],
+    "max": 60
+   },
+   "sources": [
+    {
+     "name": "PYMNTS",
+     "kind": "Press",
+     "desc": "The Information's report and fee comparisons, Dec 18",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/"
+    },
+    {
+     "name": "AI Matter",
+     "kind": "Press",
+     "desc": "How billing works and what is undisclosed",
+     "url": "https://aimatter.in/2026/12/18/stripe-tests-a-fee-of-50-at-most-for/"
+    },
+    {
+     "name": "Ecommerce Paradise",
+     "kind": "Press",
+     "desc": "Reading of Stripe's documents on refunds",
+     "url": "https://ecommerceparadise.com/stripe-tests-ai-agent-fees/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-19/stripe-agent-fees/"
+  },
+  {
+   "id": "skill-rotsquatting",
+   "topic": "Agents",
+   "date": "Dec 15",
+   "tier": "warn",
+   "evidence": "Vendor research",
+   "headline": "Harmless packages planted to test AI agent skills are downloaded 200,000 times in 48 hours",
+   "dek": "Skills are instruction files that agents follow. Many point to software names that nobody owns, so an attacker could claim them.",
+   "facts": [
+    {
+     "stat": "2,692",
+     "text": "software, account and domain names used in public agent skills could be registered by anyone, Bloom Security found.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5,183",
+     "text": "skills point to at least one of those names. Bloom scanned more than a million skills on GitHub and five marketplaces.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "6",
-     "text": "products are covered: Authorized Buyers, Ad Manager, Ad Manager 360, Campaign Manager 360, Search Ads 360, and Display & Video 360.",
+     "stat": "6%",
+     "text": "of the software installs that agents attempt are for packages that do not exist, by Bloom's own monitoring.",
      "s": [
       1
      ]
     },
     {
-     "stat": "Read or edit",
-     "text": "makes no difference: tools that only look at accounts or ad data need permission as well as those that change them.",
+     "stat": "870+",
+     "text": "of the names were claimed by Bloom to keep them out of attackers' hands.",
      "s": [
-      2,
-      3
+      1
      ]
     }
    ],
    "open": {
-    "label": "How to get permission",
-    "text": "The reports do not say how to ask for it or what the penalties are. Google Ads, the product most advertisers use directly, is not on the list and has its own terms.",
+    "label": "Downloads are not victims",
+    "text": "No malicious use has been reported. The count may include automated mirrors and scanners, and Bloom, which sells security tools, has not published how it tied downloads to company agents.",
     "s": [
-     1,
-     3
+     2
     ]
    },
    "chart": {
-    "type": "diagram",
-    "title": "What will need Google's permission",
-    "zone": "Working in the web page",
-    "nodes": [
-     "AI agents",
-     "Custom scripts",
-     "Cloud machines"
-    ],
-    "target": "Ad tools",
-    "target_sub": "by permission"
+    "type": "hbars",
+    "title": "Agent skills that point to missing software",
+    "data": [
+     [
+      "Any broken reference",
+      10185,
+      "10,185",
+      "ctx"
+     ],
+     [
+      "A name anyone can register",
+      5183,
+      "5,183",
+      "main"
+     ]
+    ]
    },
    "sources": [
     {
-     "name": "Sulat",
-     "kind": "Press",
-     "desc": "Products covered and what is left out, Dec 18",
-     "url": "https://news.sulat.com/2026/12/18/google-ad-platform-ai-agents/"
+     "name": "Bloom Security",
+     "kind": "Company",
+     "desc": "Its research and method, Dec 15",
+     "url": "https://bloom.security/blog/skill-rotsquatting"
     },
     {
-     "name": "AI Agent News",
-     "kind": "Press",
-     "desc": "Summary of the policy change",
-     "url": "https://aiagentnews.io/stories/google-to-bar-ai-agents-and-autonomous-browsers-from-its-ad-platforms-in-january"
-    },
-    {
-     "name": "Zmedia",
-     "kind": "Press",
-     "desc": "What is restricted and approved routes",
-     "url": "https://zmedia.co/news/google-to-require-permission-for-ai-agents-on-its-ad-platforms-from/"
+     "name": "Cloud Security Alliance",
+     "kind": "Data",
+     "desc": "Independent review and caveats",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-skill-rotsquatting-agent-supply-chain-2026/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-18/google-ad-agents/"
+   "url": "https://receiptswire.com/e/2026-12-19/skill-rotsquatting/"
   },
   {
    "id": "goldman-ai-jobs",
@@ -1088,39 +1099,39 @@
      "url": "https://fortune.com/2026/12/17/deel-termination-service-layoffs-as-a-service-backlash-party-emoji"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-18/goldman-ai-jobs/"
+   "url": "https://receiptswire.com/e/2026-12-19/goldman-ai-jobs/"
   }
  ],
  "brief": [
   {
    "id": "chip-kill-switch",
    "kick": "Chips",
-   "big": "1 month",
-   "line": "Roughly when the US expects to publish a rule that would shut down banned AI chips in China."
+   "big": "47",
+   "line": "Entities the US blacklisted in one day, in a push against AI chip smuggling."
   },
   {
    "id": "micron-q1",
    "kick": "Chips",
    "big": "$63.6B",
-   "line": "Micron's record quarterly revenue, up from $13.6B a year earlier."
+   "line": "Micron's quarterly revenue, up from $13.6B a year earlier."
   },
   {
-   "id": "reverse-acquihires",
+   "id": "pjm-data-centers",
+   "kick": "Chips",
+   "big": "65M",
+   "line": "People on the US grid that may cut off data centers next summer to keep homes powered."
+  },
+  {
+   "id": "anthropic-2-trillion",
    "kick": "Money",
-   "big": "30 days",
-   "line": "The notice US regulators want before deals that license a startup's technology and hire its team."
+   "big": "$2T",
+   "line": "The market value Anthropic closed above for the first time, a month after its IPO."
   },
   {
-   "id": "openai-round",
-   "kick": "Money",
-   "big": "$11B",
-   "line": "What OpenAI has closed of a private round of up to $20B, an investor told Fortune."
-  },
-  {
-   "id": "hsbc-blocks-agents",
+   "id": "stripe-agent-fees",
    "kick": "Agents",
-   "big": "41M",
-   "line": "HSBC customers whose accounts are closed to outside AI agents."
+   "big": "50%",
+   "line": "The most an AI shopping agent could charge a store per sale in a Stripe test."
   }
  ],
  "coming": [
@@ -1128,13 +1139,13 @@
    "Mon",
    "Dec 21",
    "Anthropic joins the Nasdaq-100",
-   "anthropic-chip-loan"
+   "anthropic-2-trillion"
   ],
   [
-   "Mon",
-   "Dec 28",
-   "TeraWulf's $5.25B note sale is due to close",
-   "anthropic-chip-loan"
+   "Tue",
+   "Dec 22",
+   "PJM's power auction results for 2029-30",
+   "pjm-data-centers"
   ],
   [
    "Thu",
@@ -1149,10 +1160,10 @@
    "states-sue-ai-labs"
   ],
   [
-   "Thu",
-   "Dec 31",
-   "US chip factory tax credit expires",
-   "samsung-texas"
+   "Fri",
+   "Jan 1",
+   "Gemini 3.8 Flash prices double",
+   "gemini-helium"
   ]
  ]
 }
