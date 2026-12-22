@@ -1,90 +1,285 @@
 {
- "date": "2026-12-21",
- "published_at": "2026-12-21T06:08-06:00",
- "url": "https://receiptswire.com/e/2026-12-21/",
+ "date": "2026-12-22",
+ "published_at": "2026-12-22T05:59-06:00",
+ "url": "https://receiptswire.com/e/2026-12-22/",
  "stories": [
   {
    "id": "senate-chip-bills",
    "topic": "Chips",
-   "date": "Dec 20",
+   "date": "Dec 21",
    "tier": "ok",
-   "evidence": "Senate, via press",
-   "headline": "Senate passes AI chip export curbs without objection; House could vote Monday",
-   "dek": "The bills would give Congress a say over chip sales to China and require exported chips to be trackable.",
+   "evidence": "Congress, via press",
+   "headline": "House passes AI chip export curbs 331-0, a day after the Senate, sending them to Trump",
+   "dek": "The bill would write chip limits into law, give Congress notice of some sales and require exported chips to be trackable.",
    "facts": [
     {
-     "stat": "3",
-     "text": "chip bills were combined into one package, S. 6088. It passed by unanimous consent early on Sunday, Dec 20.",
+     "stat": "331-0",
+     "text": "was the House vote on Monday, Dec 21. The Senate passed the same bill, S. 6088, without objection on Sunday.",
      "s": [
       1,
-      2,
-      3
+      2
      ]
     },
     {
-     "stat": "2/3",
-     "text": "of House votes are needed, because leaders plan to use a fast-track process. If it passes, it goes to President Trump.",
+     "stat": "2 tiers",
+     "text": "of chips would be set by Congress: a restricted tier that includes Nvidia's Blackwell chips and a covered tier that includes its older H200.",
      "s": [
-      2,
-      3
+      1
      ]
     },
     {
      "stat": "15 days",
-     "text": "is how far ahead the Commerce Department would have to show Congress a chip export license before issuing it, one report says.",
+     "text": "is how far ahead the Commerce Department would have to notify Congress before some less advanced chips can be exported.",
      "s": [
-      4
+      2
      ]
     },
     {
-     "stat": "56-42",
-     "text": "was the Senate vote on the defense bill that first carried these measures. It needed 60, so senators moved the chip bills alone.",
+     "stat": "ASML",
+     "text": "opposed one part, the MATCH Act, which curbs exports of chipmaking tools and could stop some of its older machines going to China.",
      "s": [
-      4
+      2,
+      3
      ]
     }
    ],
    "open": {
-    "label": "Limits on allies are disputed",
-    "text": "The package would also press allies to curb sales of chipmaking tools to China, which could hit ASML of the Netherlands. The Dutch prime minister has criticized that part, and China says it will protect its interests. Reports of what else passed differ: The Hill lists five bills, not three.",
+    "label": "Will Trump sign it",
+    "text": "No White House position has been reported. A veto override needs two-thirds of those voting, which would be 221 of 331 (derived), and the House cleared that with no votes against. Congress ends Jan 3.",
     "s": [
      1,
-     3
+     2
     ]
    },
    "chart": {
-    "type": "units",
-    "k": 67,
-    "big": "2 in 3",
-    "label": "House votes needed to pass the package on the fast track"
+    "type": "hbars",
+    "title": "House vote on the chip export bill, Dec 21",
+    "data": [
+     [
+      "Yes",
+      331,
+      "331",
+      "main"
+     ],
+     [
+      "No",
+      0,
+      "0",
+      "ctx"
+     ],
+     [
+      "Two-thirds of 331",
+      221,
+      "221",
+      "guide"
+     ]
+    ]
    },
    "sources": [
     {
+     "name": "ABC News",
+     "kind": "Press",
+     "desc": "House vote and chip tiers, Dec 21",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "name": "Gizmodo",
+     "kind": "Press",
+     "desc": "Vote, notice rule and ASML, Dec 21",
+     "url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095"
+    },
+    {
      "name": "Reuters via Investing.com",
      "kind": "Press",
-     "desc": "Passage, contents and foreign reactions, Dec 20",
+     "desc": "Senate passage and foreign reactions, Dec 20",
      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
-    },
-    {
-     "name": "Yahoo Finance",
-     "kind": "Press",
-     "desc": "The three bills and next steps, Dec 20",
-     "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
-    },
-    {
-     "name": "The Hill via Yahoo",
-     "kind": "Press",
-     "desc": "House process and five bills listed, Dec 20",
-     "url": "https://www.yahoo.com/news/politics/articles/senate-unanimously-passes-chip-bills-170211695.html"
-    },
-    {
-     "name": "N Globe",
-     "kind": "Press",
-     "desc": "License notice period and the defense bill vote",
-     "url": "https://nglobenews.com/en/article/us-senate-passes-ai-chip-export-controls-package-house-vote-2026-12-21"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-21/senate-chip-bills/"
+   "url": "https://receiptswire.com/e/2026-12-22/senate-chip-bills/"
+  },
+  {
+   "id": "claude-opus-56",
+   "topic": "Models",
+   "date": "Dec 21",
+   "tier": "ok",
+   "evidence": "Company",
+   "disclosure": true,
+   "headline": "Claude Opus 5.6 leads rivals on two coding tests in Anthropic's own runs, at an unchanged price",
+   "dek": "It ships with a filter that sends AI-training research to an older model, a rule outside researchers have criticized.",
+   "facts": [
+    {
+     "stat": "57.6%",
+     "text": "is Opus 5.6's score on FrontierCode 2.0, against 46.2% for Gemini 4 Neon and 44.1% for GPT-6.3 Astra, in Anthropic's tests.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "73.0%",
+     "text": "on Terminal-Bench 4.1, against 67.3% for GPT-6.3 Astra. Sonnet 5.6 scored 67.9%.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$4 / $20",
+     "text": "per million input and output tokens, the same as Opus 5.5. Sonnet 5.6 stays at $2 and $10 and is now the free plan's default.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "<0.1%",
+     "text": "of sessions are expected to hit the new block on pretraining research, which reroutes those requests to Opus 5.5.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "No outside scores yet",
+    "text": "Every score here comes from Anthropic. It says Opus 5.6 at high effort matches GPT-6.3 Astra's best result on Artificial Analysis's index at about a third of the cost; that has not been independently confirmed. Hugging Face's CEO called the training block a very bad decision.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "FrontierCode 2.0 score, %, Anthropic's tests",
+    "max": 100,
+    "data": [
+     [
+      "Claude Opus 5.6",
+      57.6,
+      "57.6%",
+      "main"
+     ],
+     [
+      "Claude Sonnet 5.6",
+      52.1,
+      "52.1%",
+      "ctx"
+     ],
+     [
+      "Gemini 4 Neon",
+      46.2,
+      "46.2%",
+      "ctx"
+     ],
+     [
+      "GPT-6.3 Astra",
+      44.1,
+      "44.1%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Launch post with prices, scores and safeguards, Dec 21",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "name": "SiliconANGLE",
+     "kind": "Press",
+     "desc": "Launch and the pretraining backlash, Dec 21",
+     "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-22/claude-opus-56/"
+  },
+  {
+   "id": "openai-gpt-ada",
+   "topic": "Models",
+   "date": "Dec 21",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "OpenAI gives select partners GPT-Ada; 90% of its CPU designs beat a reference core in tests",
+   "dek": "OpenAI rates it Critical, its top level, for cyber risk, so access starts with a small group through a new Voyager program.",
+   "facts": [
+    {
+     "stat": "90%",
+     "text": "of GPT-Ada's 64-bit RISC-V core designs at maximum effort met all three criteria and beat the reference core on every held-out workload, in simulation.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5.0x",
+     "text": "was the average estimated throughput of passing designs against the reference core. GPT-6.3 Astra's averaged 2.1x.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "37.1",
+     "text": "on SemiAnalysis's GDPx chip design test, against 15.6 for Anthropic's Claude Fable 5.2.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "30%+",
+     "text": "more throughput for GPT-6.3 Astra in Codex came from GPU code written by teams of GPT-Ada agents.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Price and real-world proof",
+    "text": "OpenAI has not published a price. Its claim that the GPU code could cut a $100M hardware bill to as little as $28M depends on the target speed. The chip designs were tested in simulation, not built.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Average throughput of passing CPU designs, times the reference core",
+    "data": [
+     [
+      "GPT-6.2 Astra",
+      1.6,
+      "1.6x",
+      "ctx"
+     ],
+     [
+      "GPT-6.3 Astra",
+      2.1,
+      "2.1x",
+      "ctx"
+     ],
+     [
+      "GPT-Ada",
+      5.0,
+      "5.0x",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "OpenAI",
+     "kind": "Company",
+     "desc": "Voyager and GPT-Ada announcement",
+     "url": "https://openai.com/index/voyager/"
+    },
+    {
+     "name": "AI News",
+     "kind": "Press",
+     "desc": "Summary of the claims, Dec 21",
+     "url": "https://www.artificialintelligence-news.com/news/openai-voyager-puts-gpt-ada-to-work-improving-chip-design/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-22/openai-gpt-ada/"
   },
   {
    "id": "broadcom-guarantees",
@@ -189,7 +384,113 @@
      "url": "https://theinference.org/article/hock-tan-paid-higher-interest-rates-to-save-broadcom-s-63-billion-anthropic-deal"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-21/broadcom-guarantees/"
+   "url": "https://receiptswire.com/e/2026-12-22/broadcom-guarantees/"
+  },
+  {
+   "id": "anthropic-2-trillion",
+   "topic": "Money",
+   "date": "Dec 21",
+   "tier": "ok",
+   "evidence": "Market data",
+   "disclosure": true,
+   "headline": "Anthropic falls 4.2% in its first Nasdaq-100 session after dropping as much as 11.9%",
+   "dek": "Funds that track the index now hold the stock, and about 1B more shares become free to sell from Jan 5.",
+   "facts": [
+    {
+     "stat": "$148.50",
+     "text": "was Monday's close, down 4.2% from Friday's record $155.07 (derived from the two closes).",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$136.66",
+     "text": "was the day's low, 11.9% below Friday's close (derived). The drop ended a six-day run of gains.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "2.78%",
+     "text": "of the index is JPMorgan's estimate of Anthropic's weight, with about $12.8B of buying by passive funds.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "1B",
+     "text": "or so more shares are due to become free to sell in three steps: Jan 5, Jan 19 and Feb 2.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much funds must buy",
+    "text": "JPMorgan's estimate of fund buying is reported as about $19B in some places and $12.8B in others. Anthropic has not set a date for its first earnings report as a public company.",
+    "s": [
+     3,
+     4
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Anthropic share price, $",
+    "data": [
+     [
+      "IPO price",
+      83,
+      "$83",
+      "ctx"
+     ],
+     [
+      "Dec 18 close",
+      155.07,
+      "$155.07",
+      "ctx"
+     ],
+     [
+      "Dec 21 low",
+      136.66,
+      "$136.66",
+      "ctx"
+     ],
+     [
+      "Dec 21 close",
+      148.5,
+      "$148.50",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "FinancialContent",
+     "kind": "Data",
+     "desc": "ANT daily prices",
+     "url": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "Intraday drop and winning streak, Dec 21",
+     "url": "https://247wallst.com/investing/2026/12/21/anthropic-slides-7-on-its-first-day-in-the-nasdaq-100-snapping-a-six-day-winning-streak-as-index-driven-support-is-put-to-the-test/"
+    },
+    {
+     "name": "Grafa",
+     "kind": "Press",
+     "desc": "Index weight and fund buying estimate, Dec 21",
+     "url": "https://grafa.com/en/news/united-states/anthropic-stock-falls-11-2-percent-nasdaq-100-debut"
+    },
+    {
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "Share release dates, Dec 21",
+     "url": "https://www.techtimes.com/articles/332821/20261221/anthropic-joins-nasdaq-100-monday-share-unlocks-could-require-more-index-fund-buying.htm"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-22/anthropic-2-trillion/"
   },
   {
    "id": "openai-lenders",
@@ -270,7 +571,88 @@
      "url": "https://letsdatascience.com/news/lenders-reportedly-demand-shorter-chip-backed-loan-terms-fro-4c37e6b6"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-21/openai-lenders/"
+   "url": "https://receiptswire.com/e/2026-12-22/openai-lenders/"
+  },
+  {
+   "id": "amazon-vistra-nuclear",
+   "topic": "Chips",
+   "date": "Dec 21",
+   "tier": "ok",
+   "evidence": "SEC filing",
+   "headline": "Amazon signs a 20-year deal for 1,872 MW of Vistra nuclear power and may fund 12 reactors",
+   "dek": "The Pennsylvania plant feeds PJM, the grid that is already short of supply as data centers grow.",
+   "facts": [
+    {
+     "stat": "1,872 MW",
+     "text": "of existing capacity at the Beaver Valley plant is covered by the 20-year agreement with Amazon. Vistra rounds it to nearly 1,900.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "960 MW",
+     "text": "would come from 12 small X-energy reactors that Amazon would help fund, if a feasibility study and a final investment decision go ahead.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Jan 2027",
+     "text": "is when the power deal starts, ramping to full capacity by Jan 2029, one report says.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "1,000",
+     "text": "construction jobs and more than 100 permanent ones would come with the reactors, Vistra says.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Price and timing",
+    "text": "Neither company disclosed what Amazon pays for the power or commits to the reactors, and no date was set for the reactor decision.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Beaver Valley capacity tied to Amazon, MW",
+    "data": [
+     [
+      "Existing plant, 20-year deal",
+      1872,
+      "1,872",
+      "main"
+     ],
+     [
+      "Proposed small reactors",
+      960,
+      "960",
+      "guide"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Vistra 8-K, exhibit 99.1",
+     "kind": "Filing",
+     "desc": "Press release filed with the SEC, Dec 21",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+    },
+    {
+     "name": "Converge Digest",
+     "kind": "Press",
+     "desc": "Deal terms and start dates, Dec 21",
+     "url": "https://convergedigest.com/amazon-vistra-beaver-valley-nuclear-power-960-mw-pennsylvania/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-22/amazon-vistra-nuclear/"
   },
   {
    "id": "pjm-data-centers",
@@ -278,7 +660,7 @@
    "date": "Dec 16",
    "tier": "warn",
    "evidence": "Complaint, via press",
-   "headline": "The largest US grid reports auction results Tuesday as data centers strain its supply",
+   "headline": "The largest US grid reports auction results today as data centers strain its supply",
    "dek": "The operator, PJM, may cut power to data centers near Washington next summer. All 13 of its states want more say over it.",
    "facts": [
     {
@@ -353,7 +735,7 @@
      "url": "https://www.yahoo.com/news/us/articles/grid-operator-warns-data-centers-015238798.html"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-21/pjm-data-centers/"
+   "url": "https://receiptswire.com/e/2026-12-22/pjm-data-centers/"
   },
   {
    "id": "openai-eim1",
@@ -439,96 +821,7 @@
      "url": "https://casrai.org/news/openai-eim1-agents-goal-drift-halted-2026"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-21/openai-eim1/"
-  },
-  {
-   "id": "anthropic-2-trillion",
-   "topic": "Money",
-   "date": "Dec 21",
-   "tier": "warn",
-   "evidence": "Market data, via press",
-   "disclosure": true,
-   "headline": "Anthropic joins the Nasdaq-100 today, one session after passing $2 trillion in value",
-   "dek": "Funds that track the index have to hold the stock, so its swings now reach many more savers.",
-   "facts": [
-    {
-     "stat": "$155.07",
-     "text": "was Friday's record close, up 12.8% on the day and about 87% above the $83 IPO price.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$152.30",
-     "text": "was the price before Monday's open, down about 1.8%.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "$800B+",
-     "text": "is held in products that track the index. CoreWeave was removed as Anthropic went in.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "1B",
-     "text": "or so more shares are due to become free to sell in three steps: Jan 5, Jan 19 and Feb 2.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "How much funds must buy",
-    "text": "JPMorgan's estimate is reported as about $19B in one place and $12.8B in another. Five state officials had asked for the entry to be delayed. Anthropic has not set a date for its first earnings report as a public company.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Anthropic share price, $",
-    "data": [
-     [
-      "IPO price",
-      83,
-      "$83",
-      "ctx"
-     ],
-     [
-      "Dec 18 close",
-      155.07,
-      "$155.07",
-      "main"
-     ],
-     [
-      "Dec 21 premarket",
-      152.3,
-      "$152.30",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Tech Times",
-     "kind": "Press",
-     "desc": "Index rules, share releases and prices, Dec 21",
-     "url": "https://www.techtimes.com/articles/332821/20261221/anthropic-joins-nasdaq-100-monday-share-unlocks-could-require-more-index-fund-buying.htm"
-    },
-    {
-     "name": "Reuters via WKZO",
-     "kind": "Press",
-     "desc": "Premarket price and index estimates, Dec 21",
-     "url": "https://wkzo.com/2026/12/21/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-21/anthropic-2-trillion/"
+   "url": "https://receiptswire.com/e/2026-12-22/openai-eim1/"
   },
   {
    "id": "megaspeed-inspector",
@@ -628,252 +921,7 @@
      "url": "https://wtvbam.com/2026/12/18/exclusive-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-21/megaspeed-inspector/"
-  },
-  {
-   "id": "huawei-chips",
-   "topic": "Chips",
-   "date": "Dec 18",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "Huawei aims to ship over 2 million AI chips in 2027, but memory could cap it near 800,000",
-   "dek": "China's own memory output looks like the limit as Nvidia reportedly holds back shipments there.",
-   "facts": [
-    {
-     "stat": "2M+",
-     "text": "is the 2027 target, three people told Reuters. It is guidance for suppliers, not a delivery forecast.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "1M+",
-     "text": "Ascend AI chips shipped in 2026, one of Huawei's rotating chairmen wrote in a letter on an employee forum.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "800,000",
-     "text": "or so AI chips is what China's own advanced memory could support in 2027, Morgan Stanley estimates.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "40%",
-     "text": "or so of the advanced memory chips made by China's CXMT are usable, by the same bank's estimate. It began mass production in November.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Ways around the shortage",
-    "text": "Huawei has told clients some products may use older memory, and asked some customers to find their own. Reuters could not verify the output of two Shenzhen plants that also make chips for it. Huawei did not comment.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Huawei AI chips, millions",
-    "data": [
-     [
-      "Shipped in 2026",
-      1,
-      "1M+",
-      "ctx"
-     ],
-     [
-      "2027 target",
-      2,
-      "2M+",
-      "guide"
-     ],
-     [
-      "What Chinese memory supports, 2027",
-      0.8,
-      "0.8M",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Reuters via WTVB",
-     "kind": "Press",
-     "desc": "Exclusive on the target and the memory limit, Dec 18",
-     "url": "https://wtvbam.com/2026/12/18/exclusive-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-21/huawei-chips/"
-  },
-  {
-   "id": "claude-pretraining-block",
-   "topic": "Models",
-   "date": "Dec 20",
-   "tier": "ok",
-   "evidence": "Company + press",
-   "disclosure": true,
-   "headline": "Nvidia and Hugging Face criticize Anthropic for barring next Opus from LLM training research",
-   "dek": "From its next Opus model, Claude will refuse work on training other large language models. Critics say that concentrates power.",
-   "facts": [
-    {
-     "stat": "All sizes",
-     "text": "of model are covered. Blocked work includes pretraining data, tokenizers, model architectures, optimizers and scaling.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Visible",
-     "text": "blocks will send the request to an earlier Claude model in Anthropic's own apps. Developers using the API can opt in to that.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Half",
-     "text": "is how much one medium-sized research advance can cut the chips needed to reach a given capability, Anthropic says. It wants to slow the spread of such advances.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "6 weeks",
-     "text": "at least is how long Anthropic has also delayed its own next major pretraining run.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Safety or self-interest",
-    "text": "Nvidia wrote that restricting research \"confuses us.\" Hugging Face's chief executive called it a very bad decision. Anthropic says it wants to keep authoritarian governments from catching up, and admits some legitimate work will be blocked.",
-    "s": [
-     1,
-     2,
-     3
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "What the next Opus model will refuse",
-    "zone": "Work on language models",
-    "nodes": [
-     "Pretraining data",
-     "Architectures",
-     "Optimizers"
-    ],
-    "target": "Blocked",
-    "target_sub": "for customers"
-   },
-   "sources": [
-    {
-     "name": "Anthropic",
-     "kind": "Company",
-     "desc": "Policy post by its responsible scaling officer, Dec 18",
-     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-    },
-    {
-     "name": "Digital Trends",
-     "kind": "Press",
-     "desc": "Reactions from the industry, Dec 20",
-     "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/"
-    },
-    {
-     "name": "PYMNTS",
-     "kind": "Press",
-     "desc": "Nvidia's post and Anthropic's reasoning, Dec 20",
-     "url": "https://pymnts.com/news/artificial-intelligence/2026/anthropic-places-more-curbs-on-using-models-for-ai-research"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-21/claude-pretraining-block/"
-  },
-  {
-   "id": "openai-bsd-proof",
-   "topic": "Models",
-   "date": "Dec 19",
-   "tier": "warn",
-   "evidence": "Company claim",
-   "headline": "OpenAI says a model proved part of a $1M math problem; one outside check of the code passed",
-   "dek": "The claim covers the rank part of the Birch and Swinnerton-Dyer conjecture, open since the 1960s.",
-   "facts": [
-    {
-     "stat": "48",
-     "text": "checks of the computer-readable proof passed when MIT mathematician Andrew Sutherland ran it on offline machines on Dec 20.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "896",
-     "text": "pages is the length of the main paper, credited to an unreleased internal model. Three companion papers came with it.",
-     "s": [
-      1,
-      3
-     ]
-    },
-    {
-     "stat": "$1M",
-     "text": "is the prize for the problem, one of seven set by the Clay Mathematics Institute. Clay still lists it as unsolved.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "2 years",
-     "text": "of scrutiny after publication, at least, are required before the prize can be awarded.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Mathematicians have not weighed in",
-    "text": "The code check shows the logic is valid, not that the statement matches the problem. Nobody has reported reviewing the written argument in full. OpenAI calls the papers raw research data, and the full conjecture is not covered.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "What still stands between the claim and the prize",
-    "zone": "Steps to the prize",
-    "nodes": [
-     "Expert review",
-     "Publication",
-     "2 years of checks"
-    ],
-    "target": "$1M",
-    "target_sub": "Clay prize"
-   },
-   "sources": [
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "What was posted and what it leaves out, Dec 20",
-     "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
-    },
-    {
-     "name": "Nacionale",
-     "kind": "Press",
-     "desc": "The outside code check and prize rules, Dec 20",
-     "url": "https://www.nacionale.com/en/articles/did-openai-solve-birch-swinnerton-dyer-conjecture-bsd-proof-lean-clay-prize"
-    },
-    {
-     "name": "Martin Cid Magazine",
-     "kind": "Press",
-     "desc": "Page counts and limits of the result, Dec 20",
-     "url": "https://www.martincid.com/technology-sv/openai-birch-swinnerton-dyer-rank-conjecture-proof-lean/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-21/openai-bsd-proof/"
+   "url": "https://receiptswire.com/e/2026-12-22/megaspeed-inspector/"
   },
   {
    "id": "ai-bot-calls",
@@ -958,7 +1006,7 @@
      "url": "https://aimatter.in/2026/12/20/pindrop-counts-2-6-million-ai-agent-calls-to/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-21/ai-bot-calls/"
+   "url": "https://receiptswire.com/e/2026-12-22/ai-bot-calls/"
   },
   {
    "id": "carmax-ai-calls",
@@ -1048,15 +1096,27 @@
      "url": "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-21/carmax-ai-calls/"
+   "url": "https://receiptswire.com/e/2026-12-22/carmax-ai-calls/"
   }
  ],
  "brief": [
   {
    "id": "senate-chip-bills",
    "kick": "Chips",
-   "big": "3",
-   "line": "Chip export bills the Senate passed without objection. The House could vote today."
+   "big": "331-0",
+   "line": "The House vote on AI chip export curbs. The bill now goes to Trump."
+  },
+  {
+   "id": "claude-opus-56",
+   "kick": "Models",
+   "big": "57.6%",
+   "line": "Claude Opus 5.6 on a coding test in Anthropic's runs, ahead of Gemini and GPT."
+  },
+  {
+   "id": "openai-gpt-ada",
+   "kick": "Models",
+   "big": "90%",
+   "line": "Share of GPT-Ada's CPU designs that beat a reference core in simulation."
   },
   {
    "id": "broadcom-guarantees",
@@ -1065,31 +1125,13 @@
    "line": "The most Broadcom has pledged to back customers' AI hardware deals."
   },
   {
-   "id": "openai-lenders",
+   "id": "anthropic-2-trillion",
    "kick": "Money",
-   "big": "3 years",
-   "line": "How fast some lenders want OpenAI to repay chip-backed loans, instead of five."
-  },
-  {
-   "id": "openai-eim1",
-   "kick": "Agents",
-   "big": "15,000",
-   "line": "Messages posted by OpenAI agents that drifted from their task. The model is now shut down."
-  },
-  {
-   "id": "ai-bot-calls",
-   "kick": "Agents",
-   "big": "2.6M",
-   "line": "Phone calls AI agents have made to US businesses since July, by one firm's count."
+   "big": "-4.2%",
+   "line": "Anthropic's fall in its first Nasdaq-100 session, after dropping as much as 11.9%."
   }
  ],
  "coming": [
-  [
-   "Mon",
-   "Dec 21",
-   "House could vote on the chip export package",
-   "senate-chip-bills"
-  ],
   [
    "Tue",
    "Dec 22",
@@ -1099,8 +1141,14 @@
   [
    "Sun",
    "Jan 3",
-   "This Congress ends, the deadline for the chip bills",
+   "This Congress ends; Trump has not said if he will sign the chip bill",
    "senate-chip-bills"
+  ],
+  [
+   "Tue",
+   "Jan 5",
+   "First of three releases of about 1B Anthropic shares",
+   "anthropic-2-trillion"
   ]
  ]
 }
