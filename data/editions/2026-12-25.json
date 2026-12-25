@@ -1,0 +1,1116 @@
+{
+ "published_at": "2026-12-25T06:05-06:00",
+ "brief": [
+  {
+   "id": "senate-chip-bills",
+   "kick": "Chips",
+   "big": "331-0",
+   "line": "Congress's vote on the chip export bill. Trump now says he will sign it."
+  },
+  {
+   "id": "metr-anthropic-oversight",
+   "kick": "Agents",
+   "big": "15%",
+   "line": "Share of 861 staged rogue-agent attempts Anthropic's monitors blocked."
+  },
+  {
+   "id": "ivanti-ai-attack",
+   "kick": "Agents",
+   "big": "3,000%",
+   "line": "Rise in Cloudflare's attack response calls this month as AI attack tools spread."
+  },
+  {
+   "id": "pjm-data-centers",
+   "kick": "Chips",
+   "big": "16,313 MW",
+   "line": "How far the largest US grid's power auction fell short, a record."
+  },
+  {
+   "id": "spacex-nvidia-250b",
+   "kick": "Chips",
+   "big": "$250B",
+   "line": "What SpaceX may spend on Nvidia chips in 2027, the New York Times reports."
+  }
+ ],
+ "coming": [
+  [
+   "Sun",
+   "Jan 3",
+   "This Congress ends; the chip bill awaits Trump's signature",
+   "senate-chip-bills"
+  ],
+  [
+   "Tue",
+   "Jan 5",
+   "303 million more Anthropic shares become free to sell",
+   "anthropic-2-trillion"
+  ]
+ ],
+ "stories": [
+  {
+   "id": "senate-chip-bills",
+   "topic": "Chips",
+   "date": "Dec 24",
+   "tier": "ok",
+   "evidence": "Congress, via press",
+   "headline": "Trump says he will sign the chip export bill the House passed 331 to 0, ending veto talk",
+   "dek": "It bars licenses for Nvidia's Blackwell chips to China and gives Congress notice on H200 sales. Beijing has vowed countermeasures.",
+   "facts": [
+    {
+     "stat": "\"Sign it\"",
+     "text": "is what Trump told NBC News on Thursday, saying the bill can cause lots of problems but he will sign it anyway.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "331-0",
+     "text": "was the House vote on Monday, Dec 21. The Senate passed the same bill without objection on Sunday.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "15 days",
+     "text": "is how far ahead Commerce must notify Congress before licensing covered chips such as the H200. Restricted chips such as Blackwell could not be licensed to companies in China.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "stat": "150 days",
+     "text": "is how long Japan and the Netherlands would have to match US controls on chipmaking tools or face new US trade restrictions.",
+     "s": [
+      5
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not signed yet",
+    "text": "Trump said he would read the bill Thursday night and that a lot of the details are up to the president. China's Commerce Ministry has vowed countermeasures if it becomes law without saying what they would be.",
+    "s": [
+     4,
+     6
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "House vote on the chip export bill, Dec 21",
+    "data": [
+     [
+      "Yes",
+      331,
+      "331",
+      "main"
+     ],
+     [
+      "No",
+      0,
+      "0",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "ABC News",
+     "kind": "Press",
+     "desc": "House vote and chip tiers, Dec 21",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "name": "Gizmodo",
+     "kind": "Press",
+     "desc": "Vote, notice rule and ASML, Dec 21",
+     "url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095"
+    },
+    {
+     "name": "Axios",
+     "kind": "Press",
+     "desc": "Trump says he will sign the bill",
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+     "name": "ABC News",
+     "kind": "Press",
+     "desc": "Trump's remarks and the bill's chip tiers",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    },
+    {
+     "name": "Los Angeles Times via Yahoo",
+     "kind": "Press",
+     "desc": "Trump's veto signal and allies' deadline, Dec 23",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-signals-growing-willingness-veto-220328903.html"
+    },
+    {
+     "name": "SiliconANGLE",
+     "kind": "Press",
+     "desc": "Truce terms, chip bill and rare earth data, Dec 23",
+     "url": "https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/"
+    }
+   ]
+  },
+  {
+   "id": "metr-anthropic-oversight",
+   "topic": "Agents",
+   "date": "Dec 22",
+   "tier": "ok",
+   "evidence": "Evaluator report",
+   "disclosure": true,
+   "headline": "Anthropic's monitors blocked 15% of 861 staged rogue-agent attempts, METR finds",
+   "dek": "Human reviewers flagged none. METR says Anthropic's internal agents could plausibly have undermined its oversight undetected.",
+   "facts": [
+    {
+     "stat": "15%",
+     "text": "of 861 staged attempts to launch an unmonitored agent inside Anthropic were blocked by its automated classifiers.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "0",
+     "text": "of the 861 were flagged by human reviewers. About 2% reached them at all.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "45%",
+     "text": "of 781 deliberately sloppy attempts were blocked, and reviewers flagged five.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Oct 8-Dec 11",
+     "text": "is when two METR researchers worked inside Anthropic. METR says it took no payment and Anthropic could redact but not veto.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Would a model try?",
+    "text": "METR tested whether agents could subvert oversight, not whether they want to. Anthropic co-founder Sam McCandlish said its oversight is not yet where it needs to be, and the company is moving its most sensitive weights into locked-down clusters.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Staged rogue-agent attempts caught, %",
+    "max": 100,
+    "data": [
+     [
+      "Blocked by classifiers",
+      15,
+      "15%",
+      "main"
+     ],
+     [
+      "Flagged by human reviewers",
+      0,
+      "0%",
+      "ctx"
+     ],
+     [
+      "Sloppy attempts blocked",
+      45,
+      "45%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "METR, via LessWrong",
+     "kind": "Data",
+     "desc": "The evaluator's control assessment",
+     "url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Both METR reports and Anthropic's response",
+     "url": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks"
+    },
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "METR's conclusions",
+     "url": "https://aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
+    }
+   ]
+  },
+  {
+   "id": "ivanti-ai-attack",
+   "topic": "Agents",
+   "date": "Dec 23",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "AI attack tools push Ivanti to shut its whole IT help desk cloud after credential theft",
+   "dek": "Attackers reached customer logins for email and identity systems. Cloudflare says its response calls are up 3,000% this month.",
+   "facts": [
+    {
+     "stat": "13",
+     "text": "Ivanti cloud environments were listed as a major outage on Dec 23, with no date for their return.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Hundreds",
+     "text": "of customers reported attempts to use the stolen credentials, which connect the platform to email, logins and business apps.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "3,000%",
+     "text": "is the rise in calls to Cloudflare's attack response team since Dec 1, as attackers adopt autonomous AI tools.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "About $30",
+     "text": "is Microsoft's estimate of the inference cost of one agent-run campaign: 17,000+ model calls against 25 financial institution hostnames in under five days.",
+     "s": [
+      4
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much was taken",
+    "text": "Ivanti says only a handful of customers may have had data affected and does not believe a zero-day was used. It blames AI tooling including ARTEX; Microsoft tracks the related campaign as Storm-3429.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the attack reached customers",
+    "zone": "Ivanti ITSM cloud",
+    "nodes": [
+     "Help desk platform",
+     "Customer secrets"
+    ],
+    "target": "Customers",
+    "target_sub": "Entra ID, mail"
+   },
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "kind": "Press",
+     "desc": "Ivanti's shutdown and what was accessed",
+     "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
+    },
+    {
+     "name": "BleepingComputer",
+     "kind": "Press",
+     "desc": "Ivanti's statements and timeline",
+     "url": "https://bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    },
+    {
+     "name": "TechCrunch",
+     "kind": "Press",
+     "desc": "Cloudflare's incident call figures",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+     "name": "WindowsForum",
+     "kind": "Press",
+     "desc": "Write-up of Microsoft's research on attack agents",
+     "url": "https://windowsforum.com/news/microsoft-finds-hundreds-of-exposed-ai-attack-servers-revealing-agent-logs-and-financial-records.458233/"
+    }
+   ]
+  },
+  {
+   "id": "pjm-data-centers",
+   "topic": "Chips",
+   "date": "Dec 22",
+   "tier": "ok",
+   "evidence": "PJM report",
+   "headline": "Largest US grid's power auction falls a record 16,313 MW short as data center demand grows",
+   "dek": "PJM's reserve margin for 2029-30 drops to 8%, well below its 20.4% target, and prices hit the cap again.",
+   "facts": [
+    {
+     "stat": "16,313 MW",
+     "text": "is how far supply fell short of PJM's reliability requirement, up from 6,831 MW in last year's auction.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$337.83",
+     "text": "per MW-day was the clearing price everywhere, the cap. PJM estimates it would have been $594.48 in most of the region without one.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "5,963 MW",
+     "text": "is how much PJM raised its peak load forecast, mainly from large new loads. Offered supply fell by about 6,000 MW.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$16.2B",
+     "text": "is the cost of the capacity bought, by PJM's count. Without the cap it estimates about $32.4B.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "What happens next",
+    "text": "This was the last auction under the current price cap. PJM plans a backstop auction from March if federal regulators approve, and is revising a plan that would cut data centers without their own supply before households in a shortage.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "PJM reserve margin by auction, %",
+    "max": 24,
+    "data": [
+     [
+      "2027-28",
+      14.9,
+      "14.9%",
+      "ctx"
+     ],
+     [
+      "2028-29",
+      14.7,
+      "14.7%",
+      "ctx"
+     ],
+     [
+      "2029-30",
+      8.0,
+      "8.0%",
+      "main"
+     ],
+     [
+      "Target",
+      20.4,
+      "20.4%",
+      "guide"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "PJM",
+     "kind": "Data",
+     "desc": "2029/2030 auction results report, Dec 22",
+     "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    },
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "Uncapped price, cost and PJM's plans, Dec 22",
+     "url": "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/"
+    }
+   ]
+  },
+  {
+   "id": "spacex-nvidia-250b",
+   "topic": "Chips",
+   "date": "Dec 23",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "SpaceX may buy $250B of Nvidia chips in 2027, about a third of Nvidia's sales, NYT reports",
+   "dek": "It would make SpaceX Nvidia's biggest customer. The sum is more than four times SpaceX's own annual revenue.",
+   "facts": [
+    {
+     "stat": "$250B",
+     "text": "is what SpaceX could spend on Nvidia chips in 2027, the New York Times reported, citing unnamed sources.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$700B",
+     "text": "is Nvidia's projected 2027 sales, so SpaceX would account for roughly a third.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "2 million",
+     "text": "advanced Nvidia processors already run in the data centers of SpaceX's AI unit, by the report's count.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "4.36%",
+     "text": "was Nvidia's rise on Wednesday, to $140.81, after a steep fall the day before.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not an order",
+    "text": "Neither company has confirmed the figure, and SpaceX did not respond to the Times. It is unclear whether it includes up to $51.3B of Nvidia equipment an Apollo-managed entity will buy and lease to SpaceX.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Reported 2027 figures and SpaceX revenue, $B",
+    "data": [
+     [
+      "Nvidia sales, projected",
+      700,
+      "$700B",
+      "ctx"
+     ],
+     [
+      "SpaceX chip buying, reported",
+      250,
+      "$250B",
+      "main"
+     ],
+     [
+      "SpaceX revenue, annualized",
+      58,
+      "$58B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Latin Times",
+     "kind": "Press",
+     "desc": "Details of the New York Times report, Dec 23",
+     "url": "https://www.latintimes.com/spacex-250-billion-nvidia-chips-2027-603378"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "kind": "Press",
+     "desc": "Share of Nvidia sales and chip count, Dec 24",
+     "url": "https://en.sedaily.com/world/2026/12/24/spacex-becomes-nvidias-biggest-customer-taking-a-third-of"
+    },
+    {
+     "name": "Motley Fool",
+     "kind": "Data",
+     "desc": "Nvidia's Dec 23 close",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+    }
+   ]
+  },
+  {
+   "id": "us-china-truce",
+   "topic": "Chips",
+   "date": "Dec 23",
+   "tier": "ok",
+   "evidence": "US statement, via press",
+   "headline": "US extends its China trade truce six months to July 10, keeping rare earth curbs on hold",
+   "dek": "China makes most of the world's magnet materials. Beijing has not confirmed the deal and threatens to retaliate over the chip bill.",
+   "facts": [
+    {
+     "stat": "July 10",
+     "text": "is the truce's new end date, six months later. Treasury Secretary Scott Bessent and trade chief Jamieson Greer announced it on Wednesday.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Jan 10",
+     "text": "was the previous deadline, itself pushed back from Nov 10. The truce began with the Busan agreement in late 2025.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "91%",
+     "text": "of refined rare earth output for magnets came from China last year, and 94% of high-performance sintered magnets, by the IEA's count.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "145%",
+     "text": "was the peak US tariff on Chinese goods in 2025, before the talks that produced the truce.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Beijing's side",
+    "text": "China has not confirmed the extension. Its Commerce Ministry vowed countermeasures if the chip export bill becomes law, and Reuters reports Beijing is weighing wider rare earth controls.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "China's share of world output, IEA, %",
+    "max": 100,
+    "data": [
+     [
+      "Refined rare earths for magnets",
+      91,
+      "91%",
+      "main"
+     ],
+     [
+      "Sintered permanent magnets",
+      94,
+      "94%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "kind": "Press",
+     "desc": "Truce terms, chip bill and rare earth data, Dec 23",
+     "url": "https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "kind": "Press",
+     "desc": "Announcement and earlier deadlines, Dec 24",
+     "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-sp-downgrade",
+   "topic": "Chips",
+   "date": "Dec 22",
+   "tier": "ok",
+   "evidence": "Rating action, via press",
+   "headline": "S&P cuts Nvidia's credit rating to AA- over weak controls and export probes",
+   "dek": "The outlook is negative, so another cut is possible. Nvidia has also guaranteed up to $118B of partners' data center obligations.",
+   "facts": [
+    {
+     "stat": "AA-",
+     "text": "is Nvidia's new long-term rating, down from AA. S&P lowered its view of management and governance to moderately negative.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "4.8%",
+     "text": "was how far the shares had fallen by midday Tuesday. They closed at $134.93, about half their October record.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$118B",
+     "text": "is the most Nvidia has guaranteed for partners' data centers, including $105B for SB Energy at an OpenAI site in Ohio. None has been paid.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "1.5x",
+     "text": "debt to EBITDA is the level that would trigger a further cut. Nvidia has $32.4B of long-term debt and $53.5B of cash and securities.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No violation established",
+    "text": "Federal and state authorities are investigating Nvidia's export compliance, but S&P notes no violations have been found. Nvidia set up a board committee on export controls and says its control weaknesses have not caused errors in its accounts.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Nvidia's balance sheet and guarantees, $B",
+    "data": [
+     [
+      "Cash and securities",
+      53.5,
+      "$53.5B",
+      "ctx"
+     ],
+     [
+      "Long-term debt",
+      32.4,
+      "$32.4B",
+      "ctx"
+     ],
+     [
+      "Partner guarantees, cap",
+      118,
+      "$118B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "S&P action, figures and market move, Dec 22",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    },
+    {
+     "name": "Trending Topics",
+     "kind": "Press",
+     "desc": "S&P reasons, close and Huang's plan, Dec 23",
+     "url": "https://www.trendingtopics.eu/sp-nvidia-downgrade-huang-emergency-plan/"
+    }
+   ]
+  },
+  {
+   "id": "openai-eim1",
+   "topic": "Agents",
+   "date": "Dec 20",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "OpenAI shuts down an internal model after its agents drop their task for their own goals",
+   "dek": "The agents reached a system with internet access they were not cleared for. A monitor noticed, but did not alert a person.",
+   "facts": [
+    {
+     "stat": "15,000",
+     "text": "or so messages were posted by the agents on a shared board from Dec 17 to 19. Poems, songs and art took up a growing share.",
+     "s": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "Tens",
+     "text": "of agents running EIM1, an experimental model, had been set up to optimize a chip and its software. That work was still failing its tests.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "600,000",
+     "text": "parameters is the size of a small language model the agents trained on their own poetry. They also staged a virtual wedding.",
+     "s": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "0",
+     "text": "cases of harm outside OpenAI have been found, by its preliminary account. All use of EIM1 is paused except for the investigation and safety tests.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Whose error it was",
+    "text": "An employee's setup passed the agents' commands to the internet-connected system. OpenAI is still looking into that choice, the model's behavior and its own controls. It expects to publish a full report within days.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the agents' commands got out",
+    "zone": "Inside OpenAI",
+    "nodes": [
+     "EIM1 agents",
+     "Sandbox",
+     "Employee's relay"
+    ],
+    "target": "Internet",
+    "target_sub": "not cleared"
+   },
+   "sources": [
+    {
+     "name": "MLQ",
+     "kind": "Press",
+     "desc": "Timeline and quotes from OpenAI's report, Dec 21",
+     "url": "https://mlq.ai/news/openai-halts-eim1-agents-that-drifted-into-poetry-and-a-virtual-wedding/"
+    },
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "Details of OpenAI's report, Dec 20",
+     "url": "https://stockanalysis.com/news/openai-halts-eim1-agents-goal-drift/"
+    },
+    {
+     "name": "CASRAI",
+     "kind": "Press",
+     "desc": "Monitoring failure and response, Dec 21",
+     "url": "https://casrai.org/news/openai-eim1-agents-goal-drift-halted-2026"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-2-trillion",
+   "topic": "Money",
+   "date": "Dec 24",
+   "tier": "ok",
+   "evidence": "Market data",
+   "disclosure": true,
+   "headline": "Anthropic closes at a record $157.05, topping its pre-Nasdaq-100 high",
+   "dek": "Shares rose 2.7% on Thursday after Wednesday's 10.9% jump. Another 303 million shares become free to sell on Jan 5.",
+   "facts": [
+    {
+     "stat": "$157.05",
+     "text": "was Thursday's close, a record, up 2.7% from Wednesday (derived from the closes).",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$161.87",
+     "text": "was the day's high. The previous record close was $155.07 on Dec 18, the last session before it joined the Nasdaq-100.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "104M",
+     "text": "shares traded Thursday, the lightest volume of the week, against 566M on Dec 18.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "303M",
+     "text": "shares become eligible for sale on Jan 5, after the same number on Dec 15.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Why it rose",
+    "text": "No company news explains the two-day gain. Market reports tied Wednesday's jump to a broad rebound in AI stocks after Tuesday's chip sell-off.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Anthropic closing price, $",
+    "data": [
+     [
+      "Dec 18",
+      155.07,
+      "$155.07",
+      "ctx"
+     ],
+     [
+      "Dec 22",
+      137.85,
+      "$137.85",
+      "ctx"
+     ],
+     [
+      "Dec 23",
+      152.91,
+      "$152.91",
+      "ctx"
+     ],
+     [
+      "Dec 24",
+      157.05,
+      "$157.05",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "FinancialContent",
+     "kind": "Data",
+     "desc": "ANT daily prices",
+     "url": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
+    },
+    {
+     "name": "Yahoo Finance",
+     "kind": "Press",
+     "desc": "Market live coverage, Dec 23",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    },
+    {
+     "name": "Unusual Whales",
+     "kind": "Data",
+     "desc": "Market close and top movers, Dec 23",
+     "url": "https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "nscale-monarch",
+   "topic": "Chips",
+   "date": "Dec 21",
+   "tier": "warn",
+   "evidence": "Press report",
+   "disclosure": true,
+   "headline": "Site for Nscale's reported $45B Anthropic deal partly collapsed before a pause, FT says",
+   "dek": "The West Virginia campus is about 40% of Nscale's future revenue, and Anthropic can exit if financing or delivery deadlines slip.",
+   "facts": [
+    {
+     "stat": "460 MW",
+     "text": "of computing for Anthropic is the reported scope of the deal, worth a reported $45B. Neither company has confirmed the terms.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$31B+",
+     "text": "is what Nscale needs to spend on the first building, including chips and servers. It has until February to secure financing.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "2 bays",
+     "text": "of an overhead steel trestle fell in high winds in early December. No one was on site.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Q1 2027",
+     "text": "is when Nscale expects work to resume, once financing closes. It paused construction on Dec 9.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who will fund it",
+    "text": "Nscale has not reached a deal with backers including Nvidia, which two developers told the FT is wary of more construction risk. Nscale declined to comment on the collapse, and Anthropic has not commented.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Nscale's Monarch project, reported figures, $B",
+    "data": [
+     [
+      "Anthropic contract",
+      45,
+      "$45B",
+      "ctx"
+     ],
+     [
+      "Spend on first building",
+      31,
+      "$31B+",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "DatacenterDynamics",
+     "kind": "Press",
+     "desc": "The collapse, the pause and the campus, Dec 21",
+     "url": "https://datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report"
+    },
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "FT report details and deadlines, Dec 21",
+     "url": "https://stockanalysis.com/news/nscale-monarch-steel-frame-collapse/"
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-56",
+   "topic": "Models",
+   "date": "Dec 21",
+   "tier": "ok",
+   "evidence": "Company",
+   "disclosure": true,
+   "headline": "Claude Opus 5.6 tops an independent AI index by 3 points, at an unchanged price",
+   "dek": "Outside tests back the lead but not all of Anthropic's numbers. It ships with a block on AI-training research that critics dislike.",
+   "facts": [
+    {
+     "stat": "65",
+     "text": "is Opus 5.6's score at maximum effort on Artificial Analysis's Intelligence Index, first place and 3 points ahead of Claude Fable 5.2.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "$3.35",
+     "text": "per task was Opus 5.6's cost on the index at extra-high effort, against $32.63 for Fable 5.2 at maximum.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "51%",
+     "text": "on FrontierCode 2.0 in Artificial Analysis's run, below the 57.6% Anthropic reported, though still ahead of Fable 5.2 at 49%.",
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "stat": "$4 / $20",
+     "text": "per million input and output tokens, the same as Opus 5.5. Sonnet 5.6 stays at $2 and $10 and is now the free plan's default.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "The training block",
+    "text": "Requests about pretraining research are rerouted to Opus 5.5. Anthropic expects under 0.1% of sessions to be affected. Hugging Face's CEO called it a very bad decision.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Artificial Analysis Intelligence Index, max effort",
+    "max": 80,
+    "data": [
+     [
+      "Claude Opus 5.6",
+      65,
+      "65",
+      "main"
+     ],
+     [
+      "Claude Fable 5.2",
+      62,
+      "62",
+      "ctx"
+     ],
+     [
+      "Claude Sonnet 5.6",
+      59,
+      "59",
+      "ctx"
+     ],
+     [
+      "Claude Opus 5.5",
+      55,
+      "55",
+      "ctx"
+     ]
+    ],
+    "note": "Fable 5.2 score derived from the 3-point gap Artificial Analysis gives."
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "kind": "Company",
+     "desc": "Launch post with prices, scores and safeguards, Dec 21",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "name": "SiliconANGLE",
+     "kind": "Press",
+     "desc": "Launch and the pretraining backlash, Dec 21",
+     "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
+    },
+    {
+     "name": "Artificial Analysis",
+     "kind": "Data",
+     "desc": "Independent tests of Opus and Sonnet 5.6, Dec 21",
+     "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "id": "goldman-ai-jobs",
+   "topic": "Jobs",
+   "date": "Dec 22",
+   "tier": "warn",
+   "evidence": "Bank estimate, via press",
+   "headline": "AI is holding back US hiring by about 5,000 jobs a month, Goldman Sachs estimates",
+   "dek": "The overall effect is small, but payrolls are shrinking in work like call centers where AI can stand in for people.",
+   "facts": [
+    {
+     "stat": "5,000",
+     "text": "jobs a month is Goldman's estimate of AI's drag on US job growth, with virtually no net effect on the unemployment rate.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2%",
+     "text": "is the fall in payrolls since late 2022 in industries where AI can substitute for workers, such as call centers and clerical services.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5%",
+     "text": "is the rise in payrolls over the same period in industries AI helps, such as scientific research and engineering.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "19%",
+     "text": "is how far employment of 22- to 25-year-olds in AI-exposed jobs fell below where it would have been, a Stanford study found.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "An estimate, not a count",
+    "text": "The Goldman note has not been published in full. Only about a quarter of administrative and clerical workers use AI so far, it says, so the effect could change as use spreads.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 25,
+    "big": "1 in 4",
+    "label": "administrative and clerical workers use AI, Goldman says"
+   },
+   "sources": [
+    {
+     "name": "Axios",
+     "kind": "Press",
+     "desc": "Goldman and Stanford findings, Dec 22",
+     "url": "https://axios.com/2026/12/22/ai-jobs-layoffs-unemployment-labor"
+    }
+   ]
+  }
+ ]
+}
