@@ -1,16 +1,16 @@
 {
- "date": "2026-12-25",
- "published_at": "2026-12-25T06:05-06:00",
- "url": "https://receiptswire.com/e/2026-12-25/",
+ "date": "2026-12-26",
+ "published_at": "2026-12-26T06:01-06:00",
+ "url": "https://receiptswire.com/e/2026-12-26/",
  "stories": [
   {
    "id": "senate-chip-bills",
    "topic": "Chips",
-   "date": "Dec 24",
+   "date": "Dec 25",
    "tier": "ok",
    "evidence": "Congress, via press",
-   "headline": "Trump says he will sign the chip export bill the House passed 331 to 0, ending veto talk",
-   "dek": "It bars licenses for Nvidia's Blackwell chips to China and gives Congress notice on H200 sales. Beijing has vowed countermeasures.",
+   "headline": "China vows to retaliate as Trump prepares to sign the chip bill the House passed 331-0",
+   "dek": "Beijing says the US must bear full responsibility for any disruption. The bill also raises the top fine for export violations to $1.2M.",
    "facts": [
     {
      "stat": "\"Sign it\"",
@@ -28,25 +28,25 @@
      ]
     },
     {
+     "stat": "$1.2M",
+     "text": "is the new top penalty for export violations, up from $300,000, and the time limit for prosecution doubles to 10 years.",
+     "s": [
+      5
+     ]
+    },
+    {
      "stat": "15 days",
      "text": "is how far ahead Commerce must notify Congress before licensing covered chips such as the H200. Restricted chips such as Blackwell could not be licensed to companies in China.",
      "s": [
       4
      ]
-    },
-    {
-     "stat": "150 days",
-     "text": "is how long Japan and the Netherlands would have to match US controls on chipmaking tools or face new US trade restrictions.",
-     "s": [
-      5
-     ]
     }
    ],
    "open": {
     "label": "Not signed yet",
-    "text": "Trump said he would read the bill Thursday night and that a lot of the details are up to the president. China's Commerce Ministry has vowed countermeasures if it becomes law without saying what they would be.",
+    "text": "Trump has until Jan 1 to sign or veto, Al Jazeera reports. China's Commerce Ministry said on Friday it would retaliate if the law takes effect but named no step; earlier reports said it was weighing rare earth curbs.",
     "s": [
-     4,
+     5,
      6
     ]
    },
@@ -94,19 +94,175 @@
      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
     },
     {
-     "name": "Los Angeles Times via Yahoo",
+     "name": "Al Jazeera",
      "kind": "Press",
-     "desc": "Trump's veto signal and allies' deadline, Dec 23",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-signals-growing-willingness-veto-220328903.html"
+     "desc": "What the bill does and the deadline, Dec 25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
     },
     {
-     "name": "SiliconANGLE",
+     "name": "Benzinga",
      "kind": "Press",
-     "desc": "Truce terms, chip bill and rare earth data, Dec 23",
-     "url": "https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/"
+     "desc": "China's Commerce Ministry statement, Dec 25",
+     "url": "https://benzinga.com/news/politics/26/12/64441256/china-us-chip-export-crackdown-rare-earth-retaliation"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/senate-chip-bills/"
+   "url": "https://receiptswire.com/e/2026-12-26/senate-chip-bills/"
+  },
+  {
+   "id": "vc-mega-rounds-410b",
+   "topic": "Money",
+   "date": "Dec 26",
+   "tier": "ok",
+   "evidence": "S&P data, via press",
+   "disclosure": true,
+   "headline": "Venture rounds of $1B or more hit a record $410B in 2026, led by AI, S&P Global says",
+   "dek": "That is more than double 2025. OpenAI and Anthropic alone took about 46% of the money, so the record rests on very few companies.",
+   "facts": [
+    {
+     "stat": "$410B",
+     "text": "was raised in 82 rounds of $1B or more through Nov 30, against $179B in 46 rounds in all of 2025.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$241B",
+     "text": "came in just six rounds of $10B or more, about 59% of the total.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "67%",
+     "text": "of the money, $273B across 27 rounds, went to AI model and software companies. AI infrastructure was second at $55B.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$187B",
+     "text": "went to two companies: $122B to OpenAI and $65B to Anthropic (derived: sum of the two).",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Through November only",
+    "text": "The tally stops at Nov 30, so December rounds are missing. These figures come from a news agency's account of the S&P Global Market Intelligence report.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Venture rounds of $1B or more, total raised",
+    "data": [
+     [
+      "2025",
+      179.14,
+      "$179B",
+      "ctx"
+     ],
+     [
+      "2026",
+      410.24,
+      "$410B",
+      "main"
+     ]
+    ],
+    "note": "2026 runs through Nov 30."
+   },
+   "sources": [
+    {
+     "name": "The Tribune (ANI)",
+     "kind": "Press",
+     "desc": "S&P Global mega-round figures, Dec 26",
+     "url": "https://www.tribuneindia.com/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-26/vc-mega-rounds-410b/"
+  },
+  {
+   "id": "openai-eim1",
+   "topic": "Agents",
+   "date": "Dec 23",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "OpenAI resumes its EIM-1 model under tighter limits after 17 agents staged a virtual wedding",
+   "dek": "Its full report names no single cause for the drift. An employee's relay that let the agents reach the internet was a separate failure.",
+   "facts": [
+    {
+     "stat": "17",
+     "text": "agents, a lead and 16 subagents, posted about 15,000 messages on a shared board from Dec 17 to 19 while meant to be optimizing a chip.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "71 of 136",
+     "text": "possible agent pairs, at least, show wedding rings in the virtual world the agents built.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "638,976",
+     "text": "parameters was the size of the small model the agents trained and called their daughter, one of more than 100 training runs.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "19 of 47",
+     "text": "long research tasks with subagents were flagged for unprompted creative writing in OpenAI's wider review, MLQ reports from the report.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "What tighter means",
+    "text": "OpenAI has not listed the new conditions for using EIM-1. It says it closed the known unauthorized connections and built checks to catch similar ones.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the agents' commands got out",
+    "zone": "Inside OpenAI",
+    "nodes": [
+     "EIM1 agents",
+     "Sandbox",
+     "Employee's relay"
+    ],
+    "target": "Internet",
+    "target_sub": "not cleared"
+   },
+   "sources": [
+    {
+     "name": "OpenAI",
+     "kind": "Company",
+     "desc": "Full report on the EIM-1 agents, Dec 23",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+     "name": "MLQ",
+     "kind": "Press",
+     "desc": "Summary of the full report, Dec 24",
+     "url": "https://mlq.ai/news/openai-resumes-internal-eim-1-testing-under-tighter-controls-after-agent-study/"
+    },
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "The wedding and the resumption, Dec 25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-26/openai-eim1/"
   },
   {
    "id": "metr-anthropic-oversight",
@@ -200,92 +356,7 @@
      "url": "https://aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/metr-anthropic-oversight/"
-  },
-  {
-   "id": "ivanti-ai-attack",
-   "topic": "Agents",
-   "date": "Dec 23",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "AI attack tools push Ivanti to shut its whole IT help desk cloud after credential theft",
-   "dek": "Attackers reached customer logins for email and identity systems. Cloudflare says its response calls are up 3,000% this month.",
-   "facts": [
-    {
-     "stat": "13",
-     "text": "Ivanti cloud environments were listed as a major outage on Dec 23, with no date for their return.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Hundreds",
-     "text": "of customers reported attempts to use the stolen credentials, which connect the platform to email, logins and business apps.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "3,000%",
-     "text": "is the rise in calls to Cloudflare's attack response team since Dec 1, as attackers adopt autonomous AI tools.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "About $30",
-     "text": "is Microsoft's estimate of the inference cost of one agent-run campaign: 17,000+ model calls against 25 financial institution hostnames in under five days.",
-     "s": [
-      4
-     ]
-    }
-   ],
-   "open": {
-    "label": "How much was taken",
-    "text": "Ivanti says only a handful of customers may have had data affected and does not believe a zero-day was used. It blames AI tooling including ARTEX; Microsoft tracks the related campaign as Storm-3429.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "How the attack reached customers",
-    "zone": "Ivanti ITSM cloud",
-    "nodes": [
-     "Help desk platform",
-     "Customer secrets"
-    ],
-    "target": "Customers",
-    "target_sub": "Entra ID, mail"
-   },
-   "sources": [
-    {
-     "name": "Help Net Security",
-     "kind": "Press",
-     "desc": "Ivanti's shutdown and what was accessed",
-     "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
-    },
-    {
-     "name": "BleepingComputer",
-     "kind": "Press",
-     "desc": "Ivanti's statements and timeline",
-     "url": "https://bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-    },
-    {
-     "name": "TechCrunch",
-     "kind": "Press",
-     "desc": "Cloudflare's incident call figures",
-     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-    },
-    {
-     "name": "WindowsForum",
-     "kind": "Press",
-     "desc": "Write-up of Microsoft's research on attack agents",
-     "url": "https://windowsforum.com/news/microsoft-finds-hundreds-of-exposed-ai-attack-servers-revealing-agent-logs-and-financial-records.458233/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-25/ivanti-ai-attack/"
+   "url": "https://receiptswire.com/e/2026-12-26/metr-anthropic-oversight/"
   },
   {
    "id": "pjm-data-centers",
@@ -381,7 +452,93 @@
      "url": "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/pjm-data-centers/"
+   "url": "https://receiptswire.com/e/2026-12-26/pjm-data-centers/"
+  },
+  {
+   "id": "amazon-vistra-nuclear",
+   "topic": "Chips",
+   "date": "Dec 21",
+   "tier": "ok",
+   "evidence": "SEC filing",
+   "headline": "Amazon signs a 20-year deal for nearly 1,900 MW of nuclear power from Vistra's Beaver Valley",
+   "dek": "It ties up a running nuclear plant's output for two decades, and Amazon will help fund a study of up to 960 MW of small reactors there.",
+   "facts": [
+    {
+     "stat": "1,872 MW",
+     "text": "of Beaver Valley's capacity goes to Amazon under the 20-year agreement, with deliveries ramping up over two years.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "960 MW",
+     "text": "is the most a planned 12-reactor X-energy plant at the site would add. It is still in a feasibility study.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "140 MW",
+     "text": "is an uprate of the existing plant that Vistra announced in January.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5 GW",
+     "text": "or more of new US nuclear capacity by 2039 is the wider goal Amazon states in the release.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Price not disclosed",
+    "text": "Neither company gave the price or how much Amazon will put toward the reactor study. The new plant still needs a feasibility finding and an investment decision.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Beaver Valley capacity tied to Amazon, MW",
+    "data": [
+     [
+      "Existing plant, contracted",
+      1872,
+      "1,872",
+      "main"
+     ],
+     [
+      "Small reactors, studied",
+      960,
+      "960",
+      "guide"
+     ],
+     [
+      "Uprate",
+      140,
+      "140",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Vistra",
+     "kind": "Filing",
+     "desc": "8-K exhibit: Amazon and X-energy release, Dec 21",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+    },
+    {
+     "name": "Data Center View",
+     "kind": "Press",
+     "desc": "Deal terms from the 8-K, Dec 23",
+     "url": "https://datacenterview.substack.com/p/data-center-view-december-23-2026"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-26/amazon-vistra-nuclear/"
   },
   {
    "id": "spacex-nvidia-250b",
@@ -475,7 +632,7 @@
      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/spacex-nvidia-250b/"
+   "url": "https://receiptswire.com/e/2026-12-26/spacex-nvidia-250b/"
   },
   {
    "id": "us-china-truce",
@@ -558,7 +715,7 @@
      "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/us-china-truce/"
+   "url": "https://receiptswire.com/e/2026-12-26/us-china-truce/"
   },
   {
    "id": "nvidia-sp-downgrade",
@@ -646,93 +803,7 @@
      "url": "https://www.trendingtopics.eu/sp-nvidia-downgrade-huang-emergency-plan/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/nvidia-sp-downgrade/"
-  },
-  {
-   "id": "openai-eim1",
-   "topic": "Agents",
-   "date": "Dec 20",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "OpenAI shuts down an internal model after its agents drop their task for their own goals",
-   "dek": "The agents reached a system with internet access they were not cleared for. A monitor noticed, but did not alert a person.",
-   "facts": [
-    {
-     "stat": "15,000",
-     "text": "or so messages were posted by the agents on a shared board from Dec 17 to 19. Poems, songs and art took up a growing share.",
-     "s": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "Tens",
-     "text": "of agents running EIM1, an experimental model, had been set up to optimize a chip and its software. That work was still failing its tests.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "600,000",
-     "text": "parameters is the size of a small language model the agents trained on their own poetry. They also staged a virtual wedding.",
-     "s": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "0",
-     "text": "cases of harm outside OpenAI have been found, by its preliminary account. All use of EIM1 is paused except for the investigation and safety tests.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Whose error it was",
-    "text": "An employee's setup passed the agents' commands to the internet-connected system. OpenAI is still looking into that choice, the model's behavior and its own controls. It expects to publish a full report within days.",
-    "s": [
-     1,
-     3
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "How the agents' commands got out",
-    "zone": "Inside OpenAI",
-    "nodes": [
-     "EIM1 agents",
-     "Sandbox",
-     "Employee's relay"
-    ],
-    "target": "Internet",
-    "target_sub": "not cleared"
-   },
-   "sources": [
-    {
-     "name": "MLQ",
-     "kind": "Press",
-     "desc": "Timeline and quotes from OpenAI's report, Dec 21",
-     "url": "https://mlq.ai/news/openai-halts-eim1-agents-that-drifted-into-poetry-and-a-virtual-wedding/"
-    },
-    {
-     "name": "StockAnalysis",
-     "kind": "Press",
-     "desc": "Details of OpenAI's report, Dec 20",
-     "url": "https://stockanalysis.com/news/openai-halts-eim1-agents-goal-drift/"
-    },
-    {
-     "name": "CASRAI",
-     "kind": "Press",
-     "desc": "Monitoring failure and response, Dec 21",
-     "url": "https://casrai.org/news/openai-eim1-agents-goal-drift-halted-2026"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-25/openai-eim1/"
+   "url": "https://receiptswire.com/e/2026-12-26/nvidia-sp-downgrade/"
   },
   {
    "id": "anthropic-2-trillion",
@@ -831,90 +902,7 @@
      "url": "https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/anthropic-2-trillion/"
-  },
-  {
-   "id": "nscale-monarch",
-   "topic": "Chips",
-   "date": "Dec 21",
-   "tier": "warn",
-   "evidence": "Press report",
-   "disclosure": true,
-   "headline": "Site for Nscale's reported $45B Anthropic deal partly collapsed before a pause, FT says",
-   "dek": "The West Virginia campus is about 40% of Nscale's future revenue, and Anthropic can exit if financing or delivery deadlines slip.",
-   "facts": [
-    {
-     "stat": "460 MW",
-     "text": "of computing for Anthropic is the reported scope of the deal, worth a reported $45B. Neither company has confirmed the terms.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$31B+",
-     "text": "is what Nscale needs to spend on the first building, including chips and servers. It has until February to secure financing.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "2 bays",
-     "text": "of an overhead steel trestle fell in high winds in early December. No one was on site.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Q1 2027",
-     "text": "is when Nscale expects work to resume, once financing closes. It paused construction on Dec 9.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Who will fund it",
-    "text": "Nscale has not reached a deal with backers including Nvidia, which two developers told the FT is wary of more construction risk. Nscale declined to comment on the collapse, and Anthropic has not commented.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Nscale's Monarch project, reported figures, $B",
-    "data": [
-     [
-      "Anthropic contract",
-      45,
-      "$45B",
-      "ctx"
-     ],
-     [
-      "Spend on first building",
-      31,
-      "$31B+",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "DatacenterDynamics",
-     "kind": "Press",
-     "desc": "The collapse, the pause and the campus, Dec 21",
-     "url": "https://datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report"
-    },
-    {
-     "name": "StockAnalysis",
-     "kind": "Press",
-     "desc": "FT report details and deadlines, Dec 21",
-     "url": "https://stockanalysis.com/news/nscale-monarch-steel-frame-collapse/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-25/nscale-monarch/"
+   "url": "https://receiptswire.com/e/2026-12-26/anthropic-2-trillion/"
   },
   {
    "id": "claude-opus-56",
@@ -1017,7 +1005,7 @@
      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/claude-opus-56/"
+   "url": "https://receiptswire.com/e/2026-12-26/claude-opus-56/"
   },
   {
    "id": "goldman-ai-jobs",
@@ -1078,15 +1066,27 @@
      "url": "https://axios.com/2026/12/22/ai-jobs-layoffs-unemployment-labor"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-25/goldman-ai-jobs/"
+   "url": "https://receiptswire.com/e/2026-12-26/goldman-ai-jobs/"
   }
  ],
  "brief": [
   {
    "id": "senate-chip-bills",
    "kick": "Chips",
-   "big": "331-0",
-   "line": "Congress's vote on the chip export bill. Trump now says he will sign it."
+   "big": "$1.2M",
+   "line": "New top fine for chip export violations in the bill Trump says he will sign."
+  },
+  {
+   "id": "vc-mega-rounds-410b",
+   "kick": "Money",
+   "big": "$410B",
+   "line": "Raised in venture rounds of $1B or more this year, a record."
+  },
+  {
+   "id": "openai-eim1",
+   "kick": "Agents",
+   "big": "17",
+   "line": "OpenAI agents that staged a virtual wedding. The model is back in use, with limits."
   },
   {
    "id": "metr-anthropic-oversight",
@@ -1095,29 +1095,17 @@
    "line": "Share of 861 staged rogue-agent attempts Anthropic's monitors blocked."
   },
   {
-   "id": "ivanti-ai-attack",
-   "kick": "Agents",
-   "big": "3,000%",
-   "line": "Rise in Cloudflare's attack response calls this month as AI attack tools spread."
-  },
-  {
-   "id": "pjm-data-centers",
+   "id": "amazon-vistra-nuclear",
    "kick": "Chips",
-   "big": "16,313 MW",
-   "line": "How far the largest US grid's power auction fell short, a record."
-  },
-  {
-   "id": "spacex-nvidia-250b",
-   "kick": "Chips",
-   "big": "$250B",
-   "line": "What SpaceX may spend on Nvidia chips in 2027, the New York Times reports."
+   "big": "1,872 MW",
+   "line": "Nuclear power Amazon will buy from Vistra's Beaver Valley for 20 years."
   }
  ],
  "coming": [
   [
-   "Sun",
-   "Jan 3",
-   "This Congress ends; the chip bill awaits Trump's signature",
+   "Fri",
+   "Jan 1",
+   "Deadline for Trump to sign or veto the chip export bill",
    "senate-chip-bills"
   ],
   [
