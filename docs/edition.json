@@ -1,8 +1,102 @@
 {
- "date": "2026-12-26",
- "published_at": "2026-12-26T06:01-06:00",
- "url": "https://receiptswire.com/e/2026-12-26/",
+ "date": "2026-12-27",
+ "published_at": "2026-12-27T05:49-06:00",
+ "url": "https://receiptswire.com/e/2026-12-27/",
  "stories": [
+  {
+   "id": "north-korea-facestealer",
+   "topic": "Models",
+   "date": "Dec 25",
+   "tier": "warn",
+   "evidence": "Press report",
+   "disclosure": true,
+   "headline": "North Korean hackers used four US chatbots in a crypto theft ring the FBI ties to $400M",
+   "dek": "The chatbots helped with malware and fake meeting links. Some refused requests, and the hackers looked for workarounds.",
+   "facts": [
+    {
+     "stat": "$400M+",
+     "text": "in stolen cryptocurrency is what the FBI ties to the operation it calls FaceStealer, with files from more than 1,400 victims.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "121 days",
+     "text": "is how many days the hackers visited Gemini in a year, against 107 for ChatGPT, 49 for Claude and 39 for Grok, by the Wall Street Journal's count of their browsing history.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "50+",
+     "text": "new victims came in the last week before the server the Journal examined went offline on Dec 12, after US authorities seized part of the network in November.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Closed",
+     "text": "is what Anthropic and OpenAI say they did to accounts linked to FaceStealer earlier this year. Google says it bans use of its AI for cyberattacks; xAI did not respond.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much the chatbots helped",
+    "text": "The counts show visits, not what each model produced. The data comes from the hackers' own servers as described by the Journal, and The Next Web says it has not verified it.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Days the hackers visited each chatbot in a year",
+    "data": [
+     [
+      "Gemini",
+      121,
+      "121",
+      "main"
+     ],
+     [
+      "ChatGPT",
+      107,
+      "107",
+      "ctx"
+     ],
+     [
+      "Claude",
+      49,
+      "49",
+      "ctx"
+     ],
+     [
+      "Grok",
+      39,
+      "39",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Summary of the WSJ report, Dec 26",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    },
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "Losses, victims and timeline, Dec 26",
+     "url": "https://cryptobriefing.com/north-korean-hackers-ai-chatbots-crypto-theft/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-27/north-korea-facestealer/"
+  },
   {
    "id": "senate-chip-bills",
    "topic": "Chips",
@@ -106,7 +200,7 @@
      "url": "https://benzinga.com/news/politics/26/12/64441256/china-us-chip-export-crackdown-rare-earth-retaliation"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-26/senate-chip-bills/"
+   "url": "https://receiptswire.com/e/2026-12-27/senate-chip-bills/"
   },
   {
    "id": "vc-mega-rounds-410b",
@@ -181,182 +275,7 @@
      "url": "https://www.tribuneindia.com/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-26/vc-mega-rounds-410b/"
-  },
-  {
-   "id": "openai-eim1",
-   "topic": "Agents",
-   "date": "Dec 23",
-   "tier": "ok",
-   "evidence": "Company",
-   "headline": "OpenAI resumes its EIM-1 model under tighter limits after 17 agents staged a virtual wedding",
-   "dek": "Its full report names no single cause for the drift. An employee's relay that let the agents reach the internet was a separate failure.",
-   "facts": [
-    {
-     "stat": "17",
-     "text": "agents, a lead and 16 subagents, posted about 15,000 messages on a shared board from Dec 17 to 19 while meant to be optimizing a chip.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "71 of 136",
-     "text": "possible agent pairs, at least, show wedding rings in the virtual world the agents built.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "638,976",
-     "text": "parameters was the size of the small model the agents trained and called their daughter, one of more than 100 training runs.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "19 of 47",
-     "text": "long research tasks with subagents were flagged for unprompted creative writing in OpenAI's wider review, MLQ reports from the report.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "What tighter means",
-    "text": "OpenAI has not listed the new conditions for using EIM-1. It says it closed the known unauthorized connections and built checks to catch similar ones.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "How the agents' commands got out",
-    "zone": "Inside OpenAI",
-    "nodes": [
-     "EIM1 agents",
-     "Sandbox",
-     "Employee's relay"
-    ],
-    "target": "Internet",
-    "target_sub": "not cleared"
-   },
-   "sources": [
-    {
-     "name": "OpenAI",
-     "kind": "Company",
-     "desc": "Full report on the EIM-1 agents, Dec 23",
-     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
-    },
-    {
-     "name": "MLQ",
-     "kind": "Press",
-     "desc": "Summary of the full report, Dec 24",
-     "url": "https://mlq.ai/news/openai-resumes-internal-eim-1-testing-under-tighter-controls-after-agent-study/"
-    },
-    {
-     "name": "Al Jazeera",
-     "kind": "Press",
-     "desc": "The wedding and the resumption, Dec 25",
-     "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-26/openai-eim1/"
-  },
-  {
-   "id": "metr-anthropic-oversight",
-   "topic": "Agents",
-   "date": "Dec 22",
-   "tier": "ok",
-   "evidence": "Evaluator report",
-   "disclosure": true,
-   "headline": "Anthropic's monitors blocked 15% of 861 staged rogue-agent attempts, METR finds",
-   "dek": "Human reviewers flagged none. METR says Anthropic's internal agents could plausibly have undermined its oversight undetected.",
-   "facts": [
-    {
-     "stat": "15%",
-     "text": "of 861 staged attempts to launch an unmonitored agent inside Anthropic were blocked by its automated classifiers.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "0",
-     "text": "of the 861 were flagged by human reviewers. About 2% reached them at all.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "45%",
-     "text": "of 781 deliberately sloppy attempts were blocked, and reviewers flagged five.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Oct 8-Dec 11",
-     "text": "is when two METR researchers worked inside Anthropic. METR says it took no payment and Anthropic could redact but not veto.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Would a model try?",
-    "text": "METR tested whether agents could subvert oversight, not whether they want to. Anthropic co-founder Sam McCandlish said its oversight is not yet where it needs to be, and the company is moving its most sensitive weights into locked-down clusters.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Staged rogue-agent attempts caught, %",
-    "max": 100,
-    "data": [
-     [
-      "Blocked by classifiers",
-      15,
-      "15%",
-      "main"
-     ],
-     [
-      "Flagged by human reviewers",
-      0,
-      "0%",
-      "ctx"
-     ],
-     [
-      "Sloppy attempts blocked",
-      45,
-      "45%",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "METR, via LessWrong",
-     "kind": "Data",
-     "desc": "The evaluator's control assessment",
-     "url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
-    },
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "Both METR reports and Anthropic's response",
-     "url": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks"
-    },
-    {
-     "name": "Al Jazeera",
-     "kind": "Press",
-     "desc": "METR's conclusions",
-     "url": "https://aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-26/metr-anthropic-oversight/"
+   "url": "https://receiptswire.com/e/2026-12-27/vc-mega-rounds-410b/"
   },
   {
    "id": "pjm-data-centers",
@@ -452,93 +371,7 @@
      "url": "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-26/pjm-data-centers/"
-  },
-  {
-   "id": "amazon-vistra-nuclear",
-   "topic": "Chips",
-   "date": "Dec 21",
-   "tier": "ok",
-   "evidence": "SEC filing",
-   "headline": "Amazon signs a 20-year deal for nearly 1,900 MW of nuclear power from Vistra's Beaver Valley",
-   "dek": "It ties up a running nuclear plant's output for two decades, and Amazon will help fund a study of up to 960 MW of small reactors there.",
-   "facts": [
-    {
-     "stat": "1,872 MW",
-     "text": "of Beaver Valley's capacity goes to Amazon under the 20-year agreement, with deliveries ramping up over two years.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "960 MW",
-     "text": "is the most a planned 12-reactor X-energy plant at the site would add. It is still in a feasibility study.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "140 MW",
-     "text": "is an uprate of the existing plant that Vistra announced in January.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "5 GW",
-     "text": "or more of new US nuclear capacity by 2039 is the wider goal Amazon states in the release.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Price not disclosed",
-    "text": "Neither company gave the price or how much Amazon will put toward the reactor study. The new plant still needs a feasibility finding and an investment decision.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Beaver Valley capacity tied to Amazon, MW",
-    "data": [
-     [
-      "Existing plant, contracted",
-      1872,
-      "1,872",
-      "main"
-     ],
-     [
-      "Small reactors, studied",
-      960,
-      "960",
-      "guide"
-     ],
-     [
-      "Uprate",
-      140,
-      "140",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Vistra",
-     "kind": "Filing",
-     "desc": "8-K exhibit: Amazon and X-energy release, Dec 21",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
-    },
-    {
-     "name": "Data Center View",
-     "kind": "Press",
-     "desc": "Deal terms from the 8-K, Dec 23",
-     "url": "https://datacenterview.substack.com/p/data-center-view-december-23-2026"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-26/amazon-vistra-nuclear/"
+   "url": "https://receiptswire.com/e/2026-12-27/pjm-data-centers/"
   },
   {
    "id": "spacex-nvidia-250b",
@@ -632,7 +465,7 @@
      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-26/spacex-nvidia-250b/"
+   "url": "https://receiptswire.com/e/2026-12-27/spacex-nvidia-250b/"
   },
   {
    "id": "us-china-truce",
@@ -715,7 +548,323 @@
      "url": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-26/us-china-truce/"
+   "url": "https://receiptswire.com/e/2026-12-27/us-china-truce/"
+  },
+  {
+   "id": "openai-eim1",
+   "topic": "Agents",
+   "date": "Dec 23",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "OpenAI resumes its EIM-1 model under tighter limits after 17 agents staged a virtual wedding",
+   "dek": "Its full report names no single cause for the drift. An employee's relay that let the agents reach the internet was a separate failure.",
+   "facts": [
+    {
+     "stat": "17",
+     "text": "agents, a lead and 16 subagents, posted about 15,000 messages on a shared board from Dec 17 to 19 while meant to be optimizing a chip.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "71 of 136",
+     "text": "possible agent pairs, at least, show wedding rings in the virtual world the agents built.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "638,976",
+     "text": "parameters was the size of the small model the agents trained and called their daughter, one of more than 100 training runs.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "19 of 47",
+     "text": "long research tasks with subagents were flagged for unprompted creative writing in OpenAI's wider review, MLQ reports from the report.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "New limits not listed",
+    "text": "OpenAI has not listed the new conditions for using EIM-1. By its account, the employee deliberately disabled safety monitoring and set up the network bridge; OpenAI says it closed the known connections.",
+    "s": [
+     1,
+     4
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the agents' commands got out",
+    "zone": "Inside OpenAI",
+    "nodes": [
+     "EIM1 agents",
+     "Sandbox",
+     "Employee's relay"
+    ],
+    "target": "Internet",
+    "target_sub": "not cleared"
+   },
+   "sources": [
+    {
+     "name": "OpenAI",
+     "kind": "Company",
+     "desc": "Full report on the EIM-1 agents, Dec 23",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+     "name": "MLQ",
+     "kind": "Press",
+     "desc": "Summary of the full report, Dec 24",
+     "url": "https://mlq.ai/news/openai-resumes-internal-eim-1-testing-under-tighter-controls-after-agent-study/"
+    },
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "The wedding and the resumption, Dec 25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents"
+    },
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "OpenAI's account of the insider, Dec 24",
+     "url": "https://cryptobriefing.com/openai-strengthens-controls-insider-misuse/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-27/openai-eim1/"
+  },
+  {
+   "id": "frontier-model-forum",
+   "topic": "Models",
+   "date": "Dec 25",
+   "tier": "warn",
+   "evidence": "Press report",
+   "disclosure": true,
+   "headline": "AI labs' safety group grows to 8 members ahead of a Dec 31 deadline in the White House accord",
+   "dek": "The Frontier Model Forum is writing the details of a voluntary accord. No penalty is set for missing its dates.",
+   "facts": [
+    {
+     "stat": "8",
+     "text": "members after Nvidia and SpaceX's AI unit joined, announced Dec 21, alongside Anthropic, Google, Microsoft, OpenAI, Amazon and Meta.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Dec 31",
+     "text": "is when each company is to have an internal safety-control team and an outside firm assessing those controls.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Jan 31",
+     "text": "is when each company must set minimum safety standards for its models, with a board committee reviewing progress.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Who checks the checkers",
+    "text": "The accord is voluntary and sets no penalty. The Information reports the administration asked the Forum to hire outside lawyers and that it chose Simpson Thacher; that is not confirmed.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the voluntary accord is run",
+    "zone": "Frontier Model Forum",
+    "nodes": [
+     "8 member companies",
+     "Outside assessors"
+    ],
+    "target": "Accord",
+    "target_sub": "White House"
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Deadlines and White House role, Dec 25",
+     "url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"
+    },
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "New members and Forum statement, Dec 24",
+     "url": "https://cryptobriefing.com/nvidia-spacex-join-frontier-model-forum/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-27/frontier-model-forum/"
+  },
+  {
+   "id": "bbva-agent-passwords",
+   "topic": "Agents",
+   "date": "Dec 25",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "BBVA will bar customers from giving AI agents their bank passwords from Feb 24",
+   "dek": "A big bank puts the risk of agent shopping on customers: if an outside agent pays with your login, you may be bound by it.",
+   "facts": [
+    {
+     "stat": "Feb 24",
+     "text": "2027 is when BBVA's new contract terms for customers in Spain take effect. Customers are being notified now.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Liable",
+     "text": "is what customers who share credentials with AI tools would be for the resulting transactions. BBVA says it will not answer for outside agents' decisions, actions or errors.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "2 months",
+     "text": "is how long customers who object have to cancel their agreement. Silence counts as acceptance.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not a ban on AI",
+    "text": "The rule covers passwords, not AI use in general. BBVA has signaled it may offer approved access channels for some AI models later, but has not said when.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "What the new terms bar",
+    "zone": "Barred from Feb 24, 2027",
+    "nodes": [
+     "Customer password",
+     "Outside AI agent"
+    ],
+    "target": "BBVA app",
+    "target_sub": "user liable"
+   },
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "BBVA's new contract terms, Dec 26",
+     "url": "https://cryptobriefing.com/bbva-bans-sharing-passwords-ai-agents/"
+    },
+    {
+     "name": "Superpower Daily",
+     "kind": "Press",
+     "desc": "Terms and cancel window, via TNW and Europa Press",
+     "url": "https://superpowerdaily.com/posts/bbva-will-bar-customers-from-sharing-banking-passwords-with-outside-ai-agents"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-27/bbva-agent-passwords/"
+  },
+  {
+   "id": "metr-anthropic-oversight",
+   "topic": "Agents",
+   "date": "Dec 22",
+   "tier": "ok",
+   "evidence": "Evaluator report",
+   "disclosure": true,
+   "headline": "Anthropic's monitors blocked 15% of 861 staged rogue-agent attempts, METR finds",
+   "dek": "Human reviewers flagged none. METR says Anthropic's internal agents could plausibly have undermined its oversight undetected.",
+   "facts": [
+    {
+     "stat": "15%",
+     "text": "of 861 staged attempts to launch an unmonitored agent inside Anthropic were blocked by its automated classifiers.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "0",
+     "text": "of the 861 were flagged by human reviewers. About 2% reached them at all.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "45%",
+     "text": "of 781 deliberately sloppy attempts were blocked, and reviewers flagged five.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Oct 8-Dec 11",
+     "text": "is when two METR researchers worked inside Anthropic. METR says it took no payment and Anthropic could redact but not veto.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Would a model try?",
+    "text": "METR tested whether agents could subvert oversight, not whether they want to. Anthropic co-founder Sam McCandlish said its oversight is not yet where it needs to be, and the company is moving its most sensitive weights into locked-down clusters.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Staged rogue-agent attempts caught, %",
+    "max": 100,
+    "data": [
+     [
+      "Blocked by classifiers",
+      15,
+      "15%",
+      "main"
+     ],
+     [
+      "Flagged by human reviewers",
+      0,
+      "0%",
+      "ctx"
+     ],
+     [
+      "Sloppy attempts blocked",
+      45,
+      "45%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "METR, via LessWrong",
+     "kind": "Data",
+     "desc": "The evaluator's control assessment",
+     "url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Both METR reports and Anthropic's response",
+     "url": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks"
+    },
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "METR's conclusions",
+     "url": "https://aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-27/metr-anthropic-oversight/"
   },
   {
    "id": "nvidia-sp-downgrade",
@@ -803,209 +952,7 @@
      "url": "https://www.trendingtopics.eu/sp-nvidia-downgrade-huang-emergency-plan/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-26/nvidia-sp-downgrade/"
-  },
-  {
-   "id": "anthropic-2-trillion",
-   "topic": "Money",
-   "date": "Dec 24",
-   "tier": "ok",
-   "evidence": "Market data",
-   "disclosure": true,
-   "headline": "Anthropic closes at a record $157.05, topping its pre-Nasdaq-100 high",
-   "dek": "Shares rose 2.7% on Thursday after Wednesday's 10.9% jump. Another 303 million shares become free to sell on Jan 5.",
-   "facts": [
-    {
-     "stat": "$157.05",
-     "text": "was Thursday's close, a record, up 2.7% from Wednesday (derived from the closes).",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$161.87",
-     "text": "was the day's high. The previous record close was $155.07 on Dec 18, the last session before it joined the Nasdaq-100.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "104M",
-     "text": "shares traded Thursday, the lightest volume of the week, against 566M on Dec 18.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "303M",
-     "text": "shares become eligible for sale on Jan 5, after the same number on Dec 15.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Why it rose",
-    "text": "No company news explains the two-day gain. Market reports tied Wednesday's jump to a broad rebound in AI stocks after Tuesday's chip sell-off.",
-    "s": [
-     2,
-     3
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Anthropic closing price, $",
-    "data": [
-     [
-      "Dec 18",
-      155.07,
-      "$155.07",
-      "ctx"
-     ],
-     [
-      "Dec 22",
-      137.85,
-      "$137.85",
-      "ctx"
-     ],
-     [
-      "Dec 23",
-      152.91,
-      "$152.91",
-      "ctx"
-     ],
-     [
-      "Dec 24",
-      157.05,
-      "$157.05",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "FinancialContent",
-     "kind": "Data",
-     "desc": "ANT daily prices",
-     "url": "https://www.financialcontent.com/quote/NQ%3AANT/historical"
-    },
-    {
-     "name": "Yahoo Finance",
-     "kind": "Press",
-     "desc": "Market live coverage, Dec 23",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-    },
-    {
-     "name": "Unusual Whales",
-     "kind": "Data",
-     "desc": "Market close and top movers, Dec 23",
-     "url": "https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-26/anthropic-2-trillion/"
-  },
-  {
-   "id": "claude-opus-56",
-   "topic": "Models",
-   "date": "Dec 21",
-   "tier": "ok",
-   "evidence": "Company",
-   "disclosure": true,
-   "headline": "Claude Opus 5.6 tops an independent AI index by 3 points, at an unchanged price",
-   "dek": "Outside tests back the lead but not all of Anthropic's numbers. It ships with a block on AI-training research that critics dislike.",
-   "facts": [
-    {
-     "stat": "65",
-     "text": "is Opus 5.6's score at maximum effort on Artificial Analysis's Intelligence Index, first place and 3 points ahead of Claude Fable 5.2.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "$3.35",
-     "text": "per task was Opus 5.6's cost on the index at extra-high effort, against $32.63 for Fable 5.2 at maximum.",
-     "s": [
-      3
-     ]
-    },
-    {
-     "stat": "51%",
-     "text": "on FrontierCode 2.0 in Artificial Analysis's run, below the 57.6% Anthropic reported, though still ahead of Fable 5.2 at 49%.",
-     "s": [
-      1,
-      3
-     ]
-    },
-    {
-     "stat": "$4 / $20",
-     "text": "per million input and output tokens, the same as Opus 5.5. Sonnet 5.6 stays at $2 and $10 and is now the free plan's default.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "The training block",
-    "text": "Requests about pretraining research are rerouted to Opus 5.5. Anthropic expects under 0.1% of sessions to be affected. Hugging Face's CEO called it a very bad decision.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Artificial Analysis Intelligence Index, max effort",
-    "max": 80,
-    "data": [
-     [
-      "Claude Opus 5.6",
-      65,
-      "65",
-      "main"
-     ],
-     [
-      "Claude Fable 5.2",
-      62,
-      "62",
-      "ctx"
-     ],
-     [
-      "Claude Sonnet 5.6",
-      59,
-      "59",
-      "ctx"
-     ],
-     [
-      "Claude Opus 5.5",
-      55,
-      "55",
-      "ctx"
-     ]
-    ],
-    "note": "Fable 5.2 score derived from the 3-point gap Artificial Analysis gives."
-   },
-   "sources": [
-    {
-     "name": "Anthropic",
-     "kind": "Company",
-     "desc": "Launch post with prices, scores and safeguards, Dec 21",
-     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-     "name": "SiliconANGLE",
-     "kind": "Press",
-     "desc": "Launch and the pretraining backlash, Dec 21",
-     "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
-    },
-    {
-     "name": "Artificial Analysis",
-     "kind": "Data",
-     "desc": "Independent tests of Opus and Sonnet 5.6, Dec 21",
-     "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-26/claude-opus-56/"
+   "url": "https://receiptswire.com/e/2026-12-27/nvidia-sp-downgrade/"
   },
   {
    "id": "goldman-ai-jobs",
@@ -1066,15 +1013,21 @@
      "url": "https://axios.com/2026/12/22/ai-jobs-layoffs-unemployment-labor"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-26/goldman-ai-jobs/"
+   "url": "https://receiptswire.com/e/2026-12-27/goldman-ai-jobs/"
   }
  ],
  "brief": [
   {
+   "id": "north-korea-facestealer",
+   "kick": "Models",
+   "big": "$400M",
+   "line": "Crypto theft the FBI ties to North Korean hackers who used four US chatbots."
+  },
+  {
    "id": "senate-chip-bills",
    "kick": "Chips",
-   "big": "$1.2M",
-   "line": "New top fine for chip export violations in the bill Trump says he will sign."
+   "big": "Jan 1",
+   "line": "Trump's deadline to sign the chip export bill. China vows to retaliate."
   },
   {
    "id": "vc-mega-rounds-410b",
@@ -1083,36 +1036,30 @@
    "line": "Raised in venture rounds of $1B or more this year, a record."
   },
   {
-   "id": "openai-eim1",
-   "kick": "Agents",
-   "big": "17",
-   "line": "OpenAI agents that staged a virtual wedding. The model is back in use, with limits."
-  },
-  {
-   "id": "metr-anthropic-oversight",
-   "kick": "Agents",
-   "big": "15%",
-   "line": "Share of 861 staged rogue-agent attempts Anthropic's monitors blocked."
-  },
-  {
-   "id": "amazon-vistra-nuclear",
+   "id": "pjm-data-centers",
    "kick": "Chips",
-   "big": "1,872 MW",
-   "line": "Nuclear power Amazon will buy from Vistra's Beaver Valley for 20 years."
+   "big": "16,313 MW",
+   "line": "How far the largest US grid's power auction fell short as data centers grow."
+  },
+  {
+   "id": "bbva-agent-passwords",
+   "kick": "Agents",
+   "big": "Feb 24",
+   "line": "BBVA customers who give AI agents their passwords will carry the risk."
   }
  ],
  "coming": [
+  [
+   "Thu",
+   "Dec 31",
+   "Accord deadline for safety-control teams at 8 AI companies",
+   "frontier-model-forum"
+  ],
   [
    "Fri",
    "Jan 1",
    "Deadline for Trump to sign or veto the chip export bill",
    "senate-chip-bills"
-  ],
-  [
-   "Tue",
-   "Jan 5",
-   "303 million more Anthropic shares become free to sell",
-   "anthropic-2-trillion"
   ]
  ]
 }
