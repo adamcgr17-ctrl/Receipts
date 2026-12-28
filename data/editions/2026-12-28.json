@@ -1,0 +1,1007 @@
+{
+ "published_at": "2026-12-28T05:45-06:00",
+ "brief": [
+  {
+   "id": "senate-chip-bills",
+   "kick": "Chips",
+   "big": "Jan 1",
+   "line": "Trump won't sign the chip export bill but will let it become law within days."
+  },
+  {
+   "id": "china-payment-ai-attacks",
+   "kick": "Agents",
+   "big": "50+",
+   "line": "Chinese payment firms whose bank-linked accounts AI-assisted hackers attacked."
+  },
+  {
+   "id": "north-korea-facestealer",
+   "kick": "Models",
+   "big": "$400M",
+   "line": "Crypto theft the FBI ties to North Korean hackers who used four US chatbots."
+  },
+  {
+   "id": "sb-energy-ipo-pause",
+   "kick": "Money",
+   "big": "$176B",
+   "line": "Contracted costs at SoftBank's data center unit, whose IPO is now on hold."
+  },
+  {
+   "id": "meta-news-licensing",
+   "kick": "Money",
+   "big": "$100M+",
+   "line": "What Meta pays a year to license news for its AI, a court filing shows."
+  }
+ ],
+ "coming": [
+  [
+   "Fri",
+   "Jan 1",
+   "Earliest day the chip export bill becomes law unsigned",
+   "senate-chip-bills"
+  ]
+ ],
+ "stories": [
+  {
+   "id": "senate-chip-bills",
+   "topic": "Chips",
+   "date": "Dec 27",
+   "tier": "ok",
+   "evidence": "President, via press",
+   "headline": "Trump won't sign the chip export bill passed 331-0 but will let it become law",
+   "dek": "The bill bars licenses for Nvidia's Blackwell chips to companies in China. Beijing has vowed countermeasures.",
+   "facts": [
+    {
+     "stat": "Won't sign",
+     "text": "is Trump's position as of Sunday, Dec 27. He called the bill not necessary but said he will allow it to move forward, reversing his pledge days earlier to sign it.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "331-0",
+     "text": "was the House vote on Dec 21, after the Senate passed the bill unanimously.",
+     "s": [
+      1,
+      5
+     ]
+    },
+    {
+     "stat": "$1.2M",
+     "text": "is the new top penalty for export violations, up from $300,000.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "stat": "15 days",
+     "text": "is the notice Commerce must give Congress before licensing covered chips such as the H200. Restricted chips such as Blackwell cannot be licensed to companies in China.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Which day it takes effect",
+    "text": "Unsigned and not vetoed, a bill becomes law after ten days, Sundays excepted. One count puts that at Jan 1; Gizmodo reports Jan 2. China's Commerce Ministry promised resolute countermeasures but named none.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Top penalty per export violation",
+    "data": [
+     [
+      "Before the bill",
+      300,
+      "$300K",
+      "ctx"
+     ],
+     [
+      "Under the bill",
+      1200,
+      "$1.2M",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "ABC News",
+     "kind": "Press",
+     "desc": "Trump's post and the bill's chip tiers, Dec 27",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "name": "Gizmodo",
+     "kind": "Press",
+     "desc": "The reversal, timing and China's warning, Dec 27",
+     "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846"
+    },
+    {
+     "name": "VLSI.kr",
+     "kind": "Press",
+     "desc": "Ten-day count under Article I, Dec 28",
+     "url": "https://www.vlsi.kr/en/trump-unsigned-chip-bill-s6088-flash-en/"
+    },
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "What the bill does and the deadline, Dec 25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "name": "ABC News",
+     "kind": "Press",
+     "desc": "House vote and chip tiers, Dec 21",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    }
+   ]
+  },
+  {
+   "id": "china-payment-ai-attacks",
+   "topic": "Agents",
+   "date": "Dec 27",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "AI-assisted hackers hit accounts tied to 50+ Chinese payment firms, Caixin reports",
+   "dek": "The attackers sent fake payment orders to banks through accounting software. Banks now want extra approval steps on transfers.",
+   "facts": [
+    {
+     "stat": "50+",
+     "text": "third-party payment institutions had linked settlement accounts attacked, according to Caixin's industry sources.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Dec 24",
+     "text": "was the night of the latest wave. Attackers got into ERP and office systems through flaws, changed code and sent unauthorized payment instructions to banks.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Dec 25",
+     "text": "is when Kingdee and Yonyou, whose ERP software most targets used, sent urgent warnings. Kingdee advised pausing direct bank-linked payments.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Losses unknown",
+    "text": "One company lost several million yuan; no total is public. Caixin calls these the first reported mainland cases in a wave of AI-assisted attacks on financial systems worldwide since late September.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the attacks reached the banks",
+    "zone": "Inside payment firms",
+    "nodes": [
+     "ERP software",
+     "Altered code",
+     "Fake pay orders"
+    ],
+    "target": "Banks",
+    "target_sub": "instructions"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Bloomberg)",
+     "kind": "Press",
+     "desc": "Bloomberg on Caixin's report, Dec 27",
+     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    }
+   ]
+  },
+  {
+   "id": "north-korea-facestealer",
+   "topic": "Models",
+   "date": "Dec 25",
+   "tier": "warn",
+   "evidence": "Press report",
+   "disclosure": true,
+   "headline": "North Korean hackers used four US chatbots in a crypto theft ring the FBI ties to $400M",
+   "dek": "The chatbots helped with malware and fake meeting links. Some refused requests, and the hackers looked for workarounds.",
+   "facts": [
+    {
+     "stat": "$400M+",
+     "text": "in stolen cryptocurrency is what the FBI ties to the operation it calls FaceStealer, with files from more than 1,400 victims.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "121 days",
+     "text": "is how many days the hackers visited Gemini in a year, against 107 for ChatGPT, 49 for Claude and 39 for Grok, by the Wall Street Journal's count of their browsing history.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "50+",
+     "text": "new victims came in the last week before the server the Journal examined went offline on Dec 12, after US authorities seized part of the network in November.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Closed",
+     "text": "is what Anthropic and OpenAI say they did to accounts linked to FaceStealer earlier this year. Google says it bans use of its AI for cyberattacks; xAI did not respond.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much the chatbots helped",
+    "text": "The counts show visits, not what each model produced. The data comes from the hackers' own servers as described by the Journal, and The Next Web says it has not verified it.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Days the hackers visited each chatbot in a year",
+    "data": [
+     [
+      "Gemini",
+      121,
+      "121",
+      "main"
+     ],
+     [
+      "ChatGPT",
+      107,
+      "107",
+      "ctx"
+     ],
+     [
+      "Claude",
+      49,
+      "49",
+      "ctx"
+     ],
+     [
+      "Grok",
+      39,
+      "39",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Summary of the WSJ report, Dec 26",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    },
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "Losses, victims and timeline, Dec 26",
+     "url": "https://cryptobriefing.com/north-korean-hackers-ai-chatbots-crypto-theft/"
+    }
+   ]
+  },
+  {
+   "id": "sb-energy-ipo-pause",
+   "topic": "Money",
+   "date": "Dec 25",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "SoftBank pauses the IPO of SB Energy, builder of OpenAI's planned Ohio campus, Bloomberg says",
+   "dek": "The listing was to raise $5B to $7B toward $176B of contracted projects, which the company plans to fund mostly with debt.",
+   "facts": [
+    {
+     "stat": "$5B-$7B",
+     "text": "was the expected IPO raise. SB Energy says it still wants to list when markets are right.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$176B",
+     "text": "is what its contracted projects will cost over roughly six years, per its November prospectus. It plans about 90% debt for Ohio.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "8 GW",
+     "text": "is planned in Ohio, about 160 times its 50 MW site in Austin, its only running data center.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$105B",
+     "text": "is the most Nvidia guarantees, covering about 4.25 of the 8 GW and paying only if OpenAI fails to pay its leases.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not confirmed",
+    "text": "Bloomberg cited unnamed sources and TNW did not verify it. The first phase is still planned for 2028, and unrestricted cash was just under $1B at the end of September.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "SB Energy's numbers, $B",
+    "data": [
+     [
+      "Contracted project costs",
+      176,
+      "$176B",
+      "main"
+     ],
+     [
+      "Nvidia guarantee, max",
+      105,
+      "$105B",
+      "ctx"
+     ],
+     [
+      "IPO raise, top of range",
+      7,
+      "$7B",
+      "ctx"
+     ],
+     [
+      "Unrestricted cash, Sep 30",
+      1,
+      "under $1B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Bloomberg report and prospectus figures",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+    }
+   ]
+  },
+  {
+   "id": "vc-mega-rounds-410b",
+   "topic": "Money",
+   "date": "Dec 26",
+   "tier": "ok",
+   "evidence": "S&P data, via press",
+   "disclosure": true,
+   "headline": "Venture rounds of $1B or more hit a record $410B in 2026, led by AI, S&P Global says",
+   "dek": "That is more than double 2025. OpenAI and Anthropic alone took about 46% of the money, so the record rests on very few companies.",
+   "facts": [
+    {
+     "stat": "$410B",
+     "text": "was raised in 82 rounds of $1B or more through Nov 30, against $179B in 46 rounds in all of 2025.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$241B",
+     "text": "came in just six rounds of $10B or more, about 59% of the total.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "67%",
+     "text": "of the money, $273B across 27 rounds, went to AI model and software companies. AI infrastructure was second at $55B.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$187B",
+     "text": "went to two companies: $122B to OpenAI and $65B to Anthropic (derived: sum of the two).",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Through November only",
+    "text": "The tally stops at Nov 30, so December rounds are missing. These figures come from a news agency's account of the S&P Global Market Intelligence report.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Venture rounds of $1B or more, total raised",
+    "data": [
+     [
+      "2025",
+      179.14,
+      "$179B",
+      "ctx"
+     ],
+     [
+      "2026",
+      410.24,
+      "$410B",
+      "main"
+     ]
+    ],
+    "note": "2026 runs through Nov 30."
+   },
+   "sources": [
+    {
+     "name": "The Tribune (ANI)",
+     "kind": "Press",
+     "desc": "S&P Global mega-round figures, Dec 26",
+     "url": "https://www.tribuneindia.com/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global"
+    }
+   ]
+  },
+  {
+   "id": "pjm-data-centers",
+   "topic": "Chips",
+   "date": "Dec 22",
+   "tier": "ok",
+   "evidence": "PJM report",
+   "headline": "Largest US grid's power auction falls a record 16,313 MW short as data center demand grows",
+   "dek": "PJM's reserve margin for 2029-30 drops to 8%, well below its 20.4% target, and prices hit the cap again.",
+   "facts": [
+    {
+     "stat": "16,313 MW",
+     "text": "is how far supply fell short of PJM's reliability requirement, up from 6,831 MW in last year's auction.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$337.83",
+     "text": "per MW-day was the clearing price everywhere, the cap. PJM estimates it would have been $594.48 in most of the region without one.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "5,963 MW",
+     "text": "is how much PJM raised its peak load forecast, mainly from large new loads. Offered supply fell by about 6,000 MW.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$16.2B",
+     "text": "is the cost of the capacity bought, by PJM's count. Without the cap it estimates about $32.4B.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "What happens next",
+    "text": "This was the last auction under the current price cap. PJM plans a backstop auction from March if federal regulators approve, and is revising a plan that would cut data centers without their own supply before households in a shortage.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "PJM reserve margin by auction, %",
+    "max": 24,
+    "data": [
+     [
+      "2027-28",
+      14.9,
+      "14.9%",
+      "ctx"
+     ],
+     [
+      "2028-29",
+      14.7,
+      "14.7%",
+      "ctx"
+     ],
+     [
+      "2029-30",
+      8.0,
+      "8.0%",
+      "main"
+     ],
+     [
+      "Target",
+      20.4,
+      "20.4%",
+      "guide"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "PJM",
+     "kind": "Data",
+     "desc": "2029/2030 auction results report, Dec 22",
+     "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    },
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "Uncapped price, cost and PJM's plans, Dec 22",
+     "url": "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-sp-downgrade",
+   "topic": "Chips",
+   "date": "Dec 22",
+   "tier": "ok",
+   "evidence": "Rating action, via press",
+   "headline": "S&P cuts Nvidia's credit rating to AA- over weak controls and export probes",
+   "dek": "The outlook is negative, so another cut is possible. Nvidia has also guaranteed up to $118B of partners' data center obligations.",
+   "facts": [
+    {
+     "stat": "AA-",
+     "text": "is Nvidia's new long-term rating, down from AA. S&P lowered its view of management and governance to moderately negative.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "4.8%",
+     "text": "was how far the shares had fallen by midday Tuesday. They closed at $134.93, about half their October record.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$118B",
+     "text": "is the most Nvidia has guaranteed for partners' data centers, including $105B for SB Energy at an OpenAI site in Ohio. None has been paid.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "1.5x",
+     "text": "debt to EBITDA is the level that would trigger a further cut. Nvidia has $32.4B of long-term debt and $53.5B of cash and securities.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No violation established",
+    "text": "Federal and state authorities are investigating Nvidia's export compliance, but S&P notes no violations have been found. Nvidia set up a board committee on export controls and says its control weaknesses have not caused errors in its accounts.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Nvidia's balance sheet and guarantees, $B",
+    "data": [
+     [
+      "Cash and securities",
+      53.5,
+      "$53.5B",
+      "ctx"
+     ],
+     [
+      "Long-term debt",
+      32.4,
+      "$32.4B",
+      "ctx"
+     ],
+     [
+      "Partner guarantees, cap",
+      118,
+      "$118B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "S&P action, figures and market move, Dec 22",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    },
+    {
+     "name": "Trending Topics",
+     "kind": "Press",
+     "desc": "S&P reasons, close and Huang's plan, Dec 23",
+     "url": "https://www.trendingtopics.eu/sp-nvidia-downgrade-huang-emergency-plan/"
+    }
+   ]
+  },
+  {
+   "id": "spacex-nvidia-250b",
+   "topic": "Chips",
+   "date": "Dec 23",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "SpaceX may buy $250B of Nvidia chips in 2027, about a third of Nvidia's sales, NYT reports",
+   "dek": "It would make SpaceX Nvidia's biggest customer. The sum is more than four times SpaceX's own annual revenue.",
+   "facts": [
+    {
+     "stat": "$250B",
+     "text": "is what SpaceX could spend on Nvidia chips in 2027, the New York Times reported, citing unnamed sources.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$700B",
+     "text": "is Nvidia's projected 2027 sales, so SpaceX would account for roughly a third.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "2 million",
+     "text": "advanced Nvidia processors already run in the data centers of SpaceX's AI unit, by the report's count.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "4.36%",
+     "text": "was Nvidia's rise on Wednesday, to $140.81, after a steep fall the day before.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not an order",
+    "text": "Neither company has confirmed the figure, and SpaceX did not respond to the Times. It is unclear whether it includes up to $51.3B of Nvidia equipment an Apollo-managed entity will buy and lease to SpaceX.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Reported 2027 figures and SpaceX revenue, $B",
+    "data": [
+     [
+      "Nvidia sales, projected",
+      700,
+      "$700B",
+      "ctx"
+     ],
+     [
+      "SpaceX chip buying, reported",
+      250,
+      "$250B",
+      "main"
+     ],
+     [
+      "SpaceX revenue, annualized",
+      58,
+      "$58B",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Latin Times",
+     "kind": "Press",
+     "desc": "Details of the New York Times report, Dec 23",
+     "url": "https://www.latintimes.com/spacex-250-billion-nvidia-chips-2027-603378"
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "kind": "Press",
+     "desc": "Share of Nvidia sales and chip count, Dec 24",
+     "url": "https://en.sedaily.com/world/2026/12/24/spacex-becomes-nvidias-biggest-customer-taking-a-third-of"
+    },
+    {
+     "name": "Motley Fool",
+     "kind": "Data",
+     "desc": "Nvidia's Dec 23 close",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+    }
+   ]
+  },
+  {
+   "id": "meta-news-licensing",
+   "topic": "Money",
+   "date": "Dec 25",
+   "tier": "ok",
+   "evidence": "Court filing, via press",
+   "headline": "Meta pays over $100M a year to license news for its AI, a court filing shows",
+   "dek": "It pays extra for training rights, and in an internal test its AI almost never pointed readers to an outside source.",
+   "facts": [
+    {
+     "stat": "$100M+",
+     "text": "is the annual run rate of Meta's news licensing for AI, per its licensing lead's testimony in a Dec 23 filing in Entrepreneur Media's copyright suit.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$11.2M",
+     "text": "a year goes to one unnamed publisher for real-time AI use, under a deal signed in October 2024.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$4.39M",
+     "text": "a year more buys that publisher's archive for training and tuning models, an option Meta exercised.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "0.24%",
+     "text": "of Meta AI's answers cited an outside source in an internal test.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Fair use dispute",
+    "text": "Meta denies infringement and argues US fair use protects its use of Entrepreneur's content. The figures come from Business Insider's account of the filing.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "One publisher's deal with Meta, $M a year",
+    "data": [
+     [
+      "Real-time AI use",
+      11.2,
+      "$11.2M",
+      "main"
+     ],
+     [
+      "Archive for training",
+      4.39,
+      "$4.39M",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "PrimeXBT (Business Insider)",
+     "kind": "Press",
+     "desc": "Republished report on the filing",
+     "url": "https://primexbt.com/news/meta-spends-more-than-100-million-a-year-to-license-news-for-ai-court-filing-say/"
+    }
+   ]
+  },
+  {
+   "id": "claude-saved-logins",
+   "topic": "Agents",
+   "date": "Dec 22",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "disclosure": true,
+   "headline": "Claude can now store website passwords and sign in for paid US users, in beta",
+   "dek": "Anthropic says its safeguards lower, but do not remove, the risk that hidden instructions steer a signed-in agent.",
+   "facts": [
+    {
+     "stat": "Beta",
+     "text": "for US users on Pro, Max and Ultra plans, rolling out gradually on the web, iPhone and Mac since Tuesday, Dec 22.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Always allow",
+     "text": "lets Claude sign in without asking in most cases, and in that mode Anthropic holds the key to the password. By default each sign-in needs a passkey.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "90 days",
+     "text": "is when saved passwords expire. Many banks cannot be saved, and the cloud browser can stay signed in up to seven days after last use.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Prompt injection",
+    "text": "Anthropic advises against scheduled tasks that make purchases, send messages or open sensitive files. AppleInsider told readers to leave the feature off.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How a saved login is used",
+    "zone": "Claude's cloud browser",
+    "nodes": [
+     "Saved password",
+     "Passkey check"
+    ],
+    "target": "Website",
+    "target_sub": "signed in"
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Anthropic's feature and its warnings, Dec 25",
+     "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+    }
+   ]
+  },
+  {
+   "id": "bbva-agent-passwords",
+   "topic": "Agents",
+   "date": "Dec 25",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "BBVA will bar customers from giving AI agents their bank passwords from Feb 24",
+   "dek": "A big bank puts the risk of agent shopping on customers: if an outside agent pays with your login, you may be bound by it.",
+   "facts": [
+    {
+     "stat": "Feb 24",
+     "text": "2027 is when BBVA's new contract terms for customers in Spain take effect. Customers are being notified now.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "Liable",
+     "text": "is what customers who share credentials with AI tools would be for the resulting transactions. BBVA says it will not answer for outside agents' decisions, actions or errors.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "2 months",
+     "text": "is how long customers who object have to cancel their agreement. Silence counts as acceptance.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not a ban on AI",
+    "text": "The rule covers passwords, not AI use in general. BBVA has signaled it may offer approved access channels for some AI models later, but has not said when.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "What the new terms bar",
+    "zone": "Barred from Feb 24, 2027",
+    "nodes": [
+     "Customer password",
+     "Outside AI agent"
+    ],
+    "target": "BBVA app",
+    "target_sub": "user liable"
+   },
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "BBVA's new contract terms, Dec 26",
+     "url": "https://cryptobriefing.com/bbva-bans-sharing-passwords-ai-agents/"
+    },
+    {
+     "name": "Superpower Daily",
+     "kind": "Press",
+     "desc": "Terms and cancel window, via TNW and Europa Press",
+     "url": "https://superpowerdaily.com/posts/bbva-will-bar-customers-from-sharing-banking-passwords-with-outside-ai-agents"
+    }
+   ]
+  },
+  {
+   "id": "razorpay-ace",
+   "topic": "Agents",
+   "date": "Dec 21",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "Razorpay connects 5,000+ Indian brands to ChatGPT, Claude and Grok for agent shopping",
+   "dek": "One UPI payment can cover an order from several brands. Razorpay has not shared any order or payment volumes.",
+   "facts": [
+    {
+     "stat": "5,000+",
+     "text": "brands were live at launch on Dec 21, including Mokobara, Borosil and Wonderchef.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "~50",
+     "text": "brands were in Razorpay's ChatGPT commerce pilots in August.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "10+",
+     "text": "Indian personal AI agents also connect, alongside its own WhatsApp shopping assistant.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "1 payment",
+     "text": "over UPI can settle a multi-brand order. Bills such as electricity and loans run through Bharat Connect.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No volumes",
+    "text": "Razorpay gives no order, payment or revenue figures. In August an executive said the focus was adoption, with money-making only once scale appears.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Brands on Razorpay's agent shopping",
+    "data": [
+     [
+      "Aug pilots",
+      50,
+      "~50",
+      "ctx"
+     ],
+     [
+      "Dec launch",
+      5000,
+      "5,000+",
+      "main"
+     ]
+    ],
+    "note": "August figure counts ChatGPT pilots only."
+   },
+   "sources": [
+    {
+     "name": "Razorpay",
+     "kind": "Company",
+     "desc": "Launch post for ACE, Dec 21",
+     "url": "https://razorpay.com/blog/razorpay-ace-agentic-commerce"
+    },
+    {
+     "name": "Inc42",
+     "kind": "Press",
+     "desc": "Pilot size and strategy, Aug 14",
+     "url": "https://inc42.com/features/can-razorpay-turn-chatgpt-into-indias-next-commerce-channel/"
+    }
+   ]
+  }
+ ]
+}
