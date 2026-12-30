@@ -1,8 +1,97 @@
 {
- "date": "2026-12-29",
- "published_at": "2026-12-29T06:01-06:00",
- "url": "https://receiptswire.com/e/2026-12-29/",
+ "date": "2026-12-30",
+ "published_at": "2026-12-30T05:48-06:00",
+ "url": "https://receiptswire.com/e/2026-12-30/",
  "stories": [
+  {
+   "id": "openai-q4-burn",
+   "topic": "Money",
+   "date": "Dec 28",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "OpenAI burned $13.5B in a quarter and is missing its Q4 revenue targets, FT reports",
+   "dek": "OpenAI anchors much of the AI build-out, so slower growth hits the cloud firms that rent it chips and the IPO planned for 2027.",
+   "facts": [
+    {
+     "stat": "$13.5B",
+     "text": "of cash went out in OpenAI's latest quarter, the Financial Times reported, and fourth-quarter revenue is trailing internal targets.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$50B",
+     "text": "was OpenAI's annualized revenue in the summer. Growth has slowed since, per the FT.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$600B",
+     "text": "is roughly what OpenAI has committed to computing and infrastructure through 2030, the FT said.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "4-5%",
+     "text": "was the drop in CoreWeave and Nebius shares on Monday, Dec 28. Oracle fell about 3%.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not confirmed",
+    "text": "OpenAI has not commented on the figures. The FT says investors are resisting the $1.25T valuation it seeks in its current round, ahead of a listing it aims for in the first half of 2027.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "OpenAI figures reported by the FT, $B",
+    "data": [
+     [
+      "Compute committed through 2030",
+      600,
+      "$600B",
+      "ctx"
+     ],
+     [
+      "Annualized revenue, summer",
+      50,
+      "$50B",
+      "ctx"
+     ],
+     [
+      "Cash burned, last quarter",
+      13.5,
+      "$13.5B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "FT report on cash burn and targets, Dec 28",
+     "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "FT figures and share moves, Dec 28",
+     "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-30/openai-q4-burn/"
+  },
   {
    "id": "senate-chip-bills",
    "topic": "Chips",
@@ -92,7 +181,73 @@
      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-29/senate-chip-bills/"
+   "url": "https://receiptswire.com/e/2026-12-30/senate-chip-bills/"
+  },
+  {
+   "id": "oracle-jalapeno-loan",
+   "topic": "Chips",
+   "date": "Dec 29",
+   "tier": "warn",
+   "evidence": "Press + filing",
+   "headline": "Oracle is borrowing up to $15.7B from Broadcom to buy OpenAI's Jalapeño chips, report says",
+   "dek": "A chip designer lending a cloud firm money to buy its chips for one customer shows how the AI build-out is now financed.",
+   "facts": [
+    {
+     "stat": "$15.7B",
+     "text": "is the most Broadcom agreed to lend Oracle, The Information reported, citing people familiar with the matter.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5.5%",
+     "text": "fixed interest, repayable over five years and secured by the equipment, are the terms Oracle disclosed this month for a supplier loan of that size, without naming the lender.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "Jalapeño",
+     "text": "is OpenAI's first custom AI chip, designed with Broadcom for inference and unveiled in June. Oracle would own the chips and lease capacity to OpenAI.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Lender not confirmed",
+    "text": "Oracle, Broadcom and OpenAI did not comment, and Reuters could not verify the report. Oracle's chip purchases could exceed the loan amount.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the reported financing works",
+    "zone": "Reported arrangement",
+    "nodes": [
+     "Broadcom lends",
+     "Oracle buys chips"
+    ],
+    "target": "OpenAI",
+    "target_sub": "leased back"
+   },
+   "sources": [
+    {
+     "name": "MarketScreener (Reuters)",
+     "kind": "Press",
+     "desc": "Reuters on The Information's report, Dec 29",
+     "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"
+    },
+    {
+     "name": "Investing.com",
+     "kind": "Press",
+     "desc": "Report and Oracle's disclosed loan terms, Dec 29",
+     "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-30/oracle-jalapeno-loan/"
   },
   {
    "id": "china-ai-law",
@@ -166,53 +321,44 @@
      "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-29/china-ai-law/"
+   "url": "https://receiptswire.com/e/2026-12-30/china-ai-law/"
   },
   {
-   "id": "anthropic-spacex-compute",
+   "id": "megaspeed-charged",
    "topic": "Chips",
-   "date": "Dec 27",
-   "tier": "warn",
-   "evidence": "Analyst estimate",
-   "disclosure": true,
-   "headline": "Citi estimates Anthropic pays SpaceX $40B per gigawatt a year, about 3x cloud rates",
-   "dek": "One customer, reportedly Anthropic, made up 34.5% of SpaceX's third-quarter revenue, so a cheaper deal or an exit would hit SpaceX hard.",
+   "date": "Dec 28",
+   "tier": "ok",
+   "evidence": "Police, via press",
+   "headline": "Singapore charges Megaspeed over 576 Nvidia-chip servers worth $161.8M",
+   "dek": "It is the seventh company charged in Singapore's probe of how Nvidia servers changed hands, as the US tightens chip export rules.",
    "facts": [
     {
-     "stat": "$40B",
-     "text": "per gigawatt a year is what Citi estimates Anthropic pays for about 1 GW of temporary capacity at SpaceX's Colossus data centers.",
+     "stat": "576",
+     "text": "servers with Nvidia chips, 512 from Dell and 64 from Asus, were allegedly transferred to Singapore firm Superphi, under two charges filed Monday, Dec 28.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "$11B-$14B",
-     "text": "a year is what cloud partners would charge for the same capacity, by Citi's estimate. Running it on Anthropic's own infrastructure would cost about $9B.",
+     "stat": "$161.8M",
+     "text": "is the value of the servers, which prosecutors allege were bought with criminal proceeds.",
      "s": [
       1,
       2
      ]
     },
     {
-     "stat": "34.5%",
-     "text": "of SpaceX's $14.6B third-quarter revenue came from one customer, reportedly Anthropic, though SpaceX does not name it.",
+     "stat": "7",
+     "text": "companies and five individuals have now been charged in the investigations, Singapore says. The case returns to court on Feb 22.",
      "s": [
-      2
-     ]
-    },
-    {
-     "stat": "90 days",
-     "text": "is the notice either side can give once the initial periods end in January and March 2027. Citi expects Anthropic to leave by the third quarter of 2027.",
-     "s": [
-      1,
-      2
+      1
      ]
     }
    ],
    "open": {
-    "label": "Estimates, not disclosed prices",
-    "text": "Neither company has disclosed per-gigawatt pricing. At Citi's cloud rate, SpaceX would collect $26B to $29B less a year, about 14% to 16% of analysts' 2027 revenue estimate.",
+    "label": "Not a smuggling charge",
+    "text": "The charges fall under money-laundering law, not export controls. Authorities are still examining whether Megaspeed was involved in false declarations by other firms. Megaspeed has not been charged in a related US case.",
     "s": [
      1,
      2
@@ -220,49 +366,305 @@
    },
    "chart": {
     "type": "hbars",
-    "title": "Cost of 1 GW of compute for a year, Citi estimates, $B",
+    "title": "Servers in the charges",
     "data": [
      [
-      "SpaceX, Anthropic's rate",
-      40,
-      "$40B",
+      "Dell servers",
+      512,
+      "512",
       "main"
      ],
      [
-      "Cloud partners, high",
-      14,
-      "$14B",
-      "ctx"
-     ],
-     [
-      "Cloud partners, low",
-      11,
-      "$11B",
-      "ctx"
-     ],
-     [
-      "Own infrastructure",
-      9,
-      "$9B",
+      "Asus servers",
+      64,
+      "64",
       "ctx"
      ]
     ]
    },
    "sources": [
     {
-     "name": "TIKR",
+     "name": "WUNC (NPR)",
      "kind": "Press",
-     "desc": "Citi's estimates and contract terms, Dec 27",
-     "url": "https://www.tikr.com/blog/anthropic-pays-spacex-up-to-3-6x-cloud-rates-per-citi-can-spacex-keep-selling-compute-at-a-premium"
+     "desc": "Charges, probe totals and court date, Dec 28",
+     "url": "https://www.wunc.org/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips"
     },
     {
-     "name": "24/7 Wall St.",
+     "name": "SiliconANGLE",
      "kind": "Press",
-     "desc": "Citi figures and SpaceX revenue, Dec 28",
-     "url": "https://247wallst.com/investing/2026/12/28/citi-says-anthropic-pays-spacex-nearly-3-times-the-going-rate-for-compute"
+     "desc": "Details of the two charges, Dec 28",
+     "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-29/anthropic-spacex-compute/"
+   "url": "https://receiptswire.com/e/2026-12-30/megaspeed-charged/"
+  },
+  {
+   "id": "anthropic-device-test",
+   "topic": "Models",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "disclosure": true,
+   "headline": "Anthropic ends a hidden device-check test that ran on under 10% of Claude Desktop accounts",
+   "dek": "Outside researchers found the code first. It shows how far an AI app on your computer can look, and how little users were told.",
+   "facts": [
+    {
+     "stat": "Dec 15-27",
+     "text": "is when the test ran, on fewer than 10% of Free, Pro, Max and Ultra accounts using the desktop app. Team, Enterprise and API accounts were excluded.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Resellers",
+     "text": "were the target: bulk-made accounts sold to banned users or people in unsupported regions, Anthropic says.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Hashed IDs",
+     "text": "of the machine, plus hardware, antivirus, VPN use and remote access status, were collected. Anthropic says chats and files were not read and the data is being deleted.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "153",
+     "text": "system queries were counted by an outside researcher in a teardown of the Windows build. Anthropic has not confirmed that figure.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Will it return",
+    "text": "Anthropic gave a percentage, not an account count, and has not said whether a similar check will come back. It said the code was broader than the test needed. Version 20.3155.2 removes it.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "What the test collected",
+    "zone": "Claude Desktop, Dec 15-27",
+    "nodes": [
+     "Device IDs, hashed",
+     "Hardware, OS, VPN",
+     "Remote access"
+    ],
+    "target": "Anthropic",
+    "target_sub": "being deleted"
+   },
+   "sources": [
+    {
+     "name": "Let's Data Science",
+     "kind": "Press",
+     "desc": "Anthropic's support article and teardowns, Dec 29",
+     "url": "https://letsdatascience.com/news/anthropic-turns-off-claude-desktop-device-check-test-aimed-a-f680914c"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-30/anthropic-device-test/"
+  },
+  {
+   "id": "china-payment-ai-attacks",
+   "topic": "Agents",
+   "date": "Dec 27",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "AI-assisted hackers hit accounts tied to 50+ Chinese payment firms, Caixin reports",
+   "dek": "The attackers sent fake payment orders to banks through accounting software. Banks now want extra approval steps on transfers.",
+   "facts": [
+    {
+     "stat": "50+",
+     "text": "third-party payment institutions had linked settlement accounts attacked, according to Caixin's industry sources.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Dec 24",
+     "text": "was the night of the latest wave. Attackers got into ERP and office systems through flaws, changed code and sent unauthorized payment instructions to banks.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Dec 25",
+     "text": "is when Kingdee and Yonyou, whose ERP software most targets used, sent urgent warnings. Kingdee advised pausing direct bank-linked payments.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Losses unknown",
+    "text": "One company lost several million yuan; no total is public. Caixin calls these the first reported mainland cases in a wave of AI-assisted attacks on financial systems worldwide since late September.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the attacks reached the banks",
+    "zone": "Inside payment firms",
+    "nodes": [
+     "ERP software",
+     "Altered code",
+     "Fake pay orders"
+    ],
+    "target": "Banks",
+    "target_sub": "instructions"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Bloomberg)",
+     "kind": "Press",
+     "desc": "Bloomberg on Caixin's report, Dec 27",
+     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-30/china-payment-ai-attacks/"
+  },
+  {
+   "id": "china-robot-export-controls",
+   "topic": "Chips",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Government, via press",
+   "headline": "China now requires licences to export heavier and faster legged robots and their software",
+   "dek": "China makes most of the world's humanoid robots, so the rules can reach foreign robot makers that buy Chinese joints and tools.",
+   "facts": [
+    {
+     "stat": "Dec 29",
+     "text": "is when the rules from the Ministry of Commerce and customs took effect. A robot is covered if it meets any one threshold.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "80 kg",
+     "text": "with battery, a 20 km/h top speed or a 15 km range are among the thresholds. One- and two-legged robots are mostly exempt.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "97%",
+     "text": "of humanoid robots shipped in the first three quarters of 2026 came from Chinese firms, per Bloomberg.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "9.2%",
+     "text": "was Unitree's biggest drop in Shanghai trading after the rules were announced. UBTech fell as much as 5.6%.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How strict licensing is",
+    "text": "Beijing says it will approve applications that meet the rules and cites military uses such as reconnaissance. How many licences it grants, and how fast, is not yet known.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "A licence is needed if any one applies",
+    "zone": "Legged robot, any one of",
+    "nodes": [
+     "80 kg with battery",
+     "20 km/h top speed",
+     "15 km range"
+    ],
+    "target": "Export",
+    "target_sub": "needs licence"
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Announcement No. 63 thresholds and market reaction",
+     "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-30/china-robot-export-controls/"
+  },
+  {
+   "id": "proofpoint-varonis",
+   "topic": "Money",
+   "date": "Dec 28",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "Proofpoint closes its $6.3B cash purchase of Varonis, pitched as security for AI agents",
+   "dek": "Buyers are paying for tools that control which files AI agents can reach. One holder said the price was too low.",
+   "facts": [
+    {
+     "stat": "$6.3B",
+     "text": "in cash completed the deal on Monday, Dec 28. Varonis left the Nasdaq and is now private.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$49.75",
+     "text": "a share was the price, 52% above Varonis's June level. Its board had asked for $54 in August.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$3.5B",
+     "text": "in annual recurring revenue is what Proofpoint reports. Thoma Bravo remains majority owner.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Was it cheap",
+    "text": "Fund Verition, holding over 2% of Varonis, argued peers' shares rose 32% on average after signing. Holders still approved the deal on Dec 22 by more than 86 million shares to about 548,000.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Varonis price per share",
+    "data": [
+     [
+      "Board's ask, August",
+      54,
+      "$54",
+      "ctx"
+     ],
+     [
+      "Deal price",
+      49.75,
+      "$49.75",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Proofpoint (GlobeNewswire)",
+     "kind": "Company",
+     "desc": "Deal completion release, Dec 28",
+     "url": "https://www.globenewswire.com/news-release/2026/12/28/3427723/0/en/proofpoint-completes-acquisition-of-varonis.html"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "Price, vote and investor dispute",
+     "url": "https://thenextweb.com/news/proofpoint-varonis-acquisition-completed-6-3bn"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-30/proofpoint-varonis/"
   },
   {
    "id": "openai-bsd-proof",
@@ -348,396 +750,7 @@
      "url": "https://github.com/mrubinst/openai-bsd-lean-check"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-29/openai-bsd-proof/"
-  },
-  {
-   "id": "china-payment-ai-attacks",
-   "topic": "Agents",
-   "date": "Dec 27",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "AI-assisted hackers hit accounts tied to 50+ Chinese payment firms, Caixin reports",
-   "dek": "The attackers sent fake payment orders to banks through accounting software. Banks now want extra approval steps on transfers.",
-   "facts": [
-    {
-     "stat": "50+",
-     "text": "third-party payment institutions had linked settlement accounts attacked, according to Caixin's industry sources.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Dec 24",
-     "text": "was the night of the latest wave. Attackers got into ERP and office systems through flaws, changed code and sent unauthorized payment instructions to banks.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Dec 25",
-     "text": "is when Kingdee and Yonyou, whose ERP software most targets used, sent urgent warnings. Kingdee advised pausing direct bank-linked payments.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Losses unknown",
-    "text": "One company lost several million yuan; no total is public. Caixin calls these the first reported mainland cases in a wave of AI-assisted attacks on financial systems worldwide since late September.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "How the attacks reached the banks",
-    "zone": "Inside payment firms",
-    "nodes": [
-     "ERP software",
-     "Altered code",
-     "Fake pay orders"
-    ],
-    "target": "Banks",
-    "target_sub": "instructions"
-   },
-   "sources": [
-    {
-     "name": "Business Standard (Bloomberg)",
-     "kind": "Press",
-     "desc": "Bloomberg on Caixin's report, Dec 27",
-     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-29/china-payment-ai-attacks/"
-  },
-  {
-   "id": "sb-energy-ipo-pause",
-   "topic": "Money",
-   "date": "Dec 25",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "SoftBank pauses the IPO of SB Energy, builder of OpenAI's planned Ohio campus, Bloomberg says",
-   "dek": "The listing was to raise $5B to $7B toward $176B of contracted projects, which the company plans to fund mostly with debt.",
-   "facts": [
-    {
-     "stat": "$5B-$7B",
-     "text": "was the expected IPO raise. SB Energy says it still wants to list when markets are right.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$176B",
-     "text": "is what its contracted projects will cost over roughly six years, per its November prospectus. It plans about 90% debt for Ohio.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "8 GW",
-     "text": "is planned in Ohio, about 160 times its 50 MW site in Austin, its only running data center.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$105B",
-     "text": "is the most Nvidia guarantees, covering about 4.25 of the 8 GW and paying only if OpenAI fails to pay its leases.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Not confirmed",
-    "text": "Bloomberg cited unnamed sources and TNW did not verify it. The first phase is still planned for 2028, and unrestricted cash was just under $1B at the end of September.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "SB Energy's numbers, $B",
-    "data": [
-     [
-      "Contracted project costs",
-      176,
-      "$176B",
-      "main"
-     ],
-     [
-      "Nvidia guarantee, max",
-      105,
-      "$105B",
-      "ctx"
-     ],
-     [
-      "IPO raise, top of range",
-      7,
-      "$7B",
-      "ctx"
-     ],
-     [
-      "Unrestricted cash, Sep 30",
-      1,
-      "under $1B",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "Bloomberg report and prospectus figures",
-     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-29/sb-energy-ipo-pause/"
-  },
-  {
-   "id": "spacex-nvidia-250b",
-   "topic": "Chips",
-   "date": "Dec 23",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "SpaceX may buy $250B of Nvidia chips in 2027, about a third of Nvidia's sales, NYT reports",
-   "dek": "It would make SpaceX Nvidia's biggest customer. The sum is more than four times SpaceX's own annual revenue.",
-   "facts": [
-    {
-     "stat": "$250B",
-     "text": "is what SpaceX could spend on Nvidia chips in 2027, the New York Times reported, citing unnamed sources.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$700B",
-     "text": "is Nvidia's projected 2027 sales, so SpaceX would account for roughly a third.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "2 million",
-     "text": "advanced Nvidia processors already run in the data centers of SpaceX's AI unit, by the report's count.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "4.36%",
-     "text": "was Nvidia's rise on Wednesday, to $140.81, after a steep fall the day before.",
-     "s": [
-      3
-     ]
-    }
-   ],
-   "open": {
-    "label": "Not an order",
-    "text": "Neither company has confirmed the figure, and SpaceX did not respond to the Times. It is unclear whether it includes up to $51.3B of Nvidia equipment an Apollo-managed entity will buy and lease to SpaceX.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Reported 2027 figures and SpaceX revenue, $B",
-    "data": [
-     [
-      "Nvidia sales, projected",
-      700,
-      "$700B",
-      "ctx"
-     ],
-     [
-      "SpaceX chip buying, reported",
-      250,
-      "$250B",
-      "main"
-     ],
-     [
-      "SpaceX revenue, annualized",
-      58,
-      "$58B",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Latin Times",
-     "kind": "Press",
-     "desc": "Details of the New York Times report, Dec 23",
-     "url": "https://www.latintimes.com/spacex-250-billion-nvidia-chips-2027-603378"
-    },
-    {
-     "name": "Seoul Economic Daily",
-     "kind": "Press",
-     "desc": "Share of Nvidia sales and chip count, Dec 24",
-     "url": "https://en.sedaily.com/world/2026/12/24/spacex-becomes-nvidias-biggest-customer-taking-a-third-of"
-    },
-    {
-     "name": "Motley Fool",
-     "kind": "Data",
-     "desc": "Nvidia's Dec 23 close",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-29/spacex-nvidia-250b/"
-  },
-  {
-   "id": "china-token-use",
-   "topic": "Models",
-   "date": "Dec 27",
-   "tier": "ok",
-   "evidence": "Government, via press",
-   "headline": "China's daily AI token use passes 1.2 quadrillion, more than double June's level",
-   "dek": "Usage was 100 billion tokens a day in early 2024. Volume shows activity, not paying users or returns.",
-   "facts": [
-    {
-     "stat": "1.2 quadrillion",
-     "text": "tokens a day was China's average AI use by the end of November, Liu Liehong, head of the National Data Administration, told a national data conference.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "500 trillion",
-     "text": "a day was the level in June 2026, so use more than doubled in under six months.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "100 billion",
-     "text": "a day was the level in early 2024.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "What it measures",
-    "text": "A token count does not show how many people use AI, what they pay or whether it helps, as one Chinese management journal editor noted. The figure is the government's own.",
-    "s": [
-     2
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "China's daily AI token use, trillions",
-    "data": [
-     [
-      "Early 2024",
-      0.1,
-      "0.1T",
-      "ctx"
-     ],
-     [
-      "Jun 2026",
-      500,
-      "500T",
-      "ctx"
-     ],
-     [
-      "Nov 2026",
-      1200,
-      "1,200T",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "CGTN",
-     "kind": "Press",
-     "desc": "National Data Administration figures, Dec 27",
-     "url": "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/p.html"
-    },
-    {
-     "name": "AI.info",
-     "kind": "Press",
-     "desc": "Figures and caveats, Dec 28",
-     "url": "https://ai.info/news/china-daily-ai-token-use-1-2-quadrillion"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-29/china-token-use/"
-  },
-  {
-   "id": "robbyant-series-a",
-   "topic": "Money",
-   "date": "Dec 29",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "Ant Group-backed robot AI startup Robbyant raises about $896M in a Series A",
-   "dek": "Money keeps flowing to models that let robots see, plan and act, here from Chinese state funds and a telecom giant.",
-   "facts": [
-    {
-     "stat": "$896M",
-     "text": "is the round, RMB 6 billion, announced Tuesday, Dec 29, as reported by TechNode from Yicai.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "20+",
-     "text": "investors joined, including China Telecom's AI fund, Shenzhen Capital Group, Legend Capital, Primavera and Cathay Capital, plus Ant Group.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Dec 2024",
-     "text": "is when Robbyant was founded. Its models are used in factory material handling, cable sorting and parcel sorting.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No valuation",
-    "text": "The valuation, revenue and the number of robots running its models were not disclosed.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Physical AI equity rounds this month, $M",
-    "data": [
-     [
-      "Robbyant, Series A",
-      896,
-      "$896M",
-      "main"
-     ],
-     [
-      "Mujin, Series D ext.",
-      70,
-      "$70M",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "TechNode",
-     "kind": "Press",
-     "desc": "Robbyant's round, Dec 29",
-     "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding"
-    },
-    {
-     "name": "PressPool",
-     "kind": "Data",
-     "desc": "AI rounds for Dec 21-26, incl. Mujin",
-     "url": "https://presspool.ai/ai-startup-funding/week-of-2026-12-21"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-29/robbyant-series-a/"
+   "url": "https://receiptswire.com/e/2026-12-30/openai-bsd-proof/"
   },
   {
    "id": "bbva-agent-passwords",
@@ -805,7 +818,7 @@
      "url": "https://superpowerdaily.com/posts/bbva-will-bar-customers-from-sharing-banking-passwords-with-outside-ai-agents"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-29/bbva-agent-passwords/"
+   "url": "https://receiptswire.com/e/2026-12-30/bbva-agent-passwords/"
   },
   {
    "id": "vc-mega-rounds-410b",
@@ -880,69 +893,16 @@
      "url": "https://www.tribuneindia.com/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-29/vc-mega-rounds-410b/"
-  },
-  {
-   "id": "sk-hynix-hbm4e",
-   "topic": "Chips",
-   "date": "Dec 27",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "headline": "SK hynix starts mass production of 32GB HBM4E memory for AI chips",
-   "dek": "It moved the eight-layer version forward as buyers shifted to it amid HBM shortages and rising prices. Customers are unnamed.",
-   "facts": [
-    {
-     "stat": "32GB",
-     "text": "per stack, from eight stacked 32-gigabit DRAM dies, in production since the company's announcement on Sunday, Dec 27.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "16+ Gbps",
-     "text": "per pin is the data rate, which the company calls among the industry's highest.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "20%+",
-     "text": "better power efficiency than the previous HBM4 generation, by the company's figures.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Who buys it",
-    "text": "Large volumes go to unnamed global customers for validation, with shipments tied to their accelerator launches. No ramp schedule was given.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "Inside one HBM4E stack",
-    "zone": "One HBM4E stack",
-    "nodes": [
-     "8 DRAM dies, 32Gb",
-     "Base die, 12nm"
-    ],
-    "target": "AI chip",
-    "target_sub": "16+ Gbps/pin"
-   },
-   "sources": [
-    {
-     "name": "Korea JoongAng Daily",
-     "kind": "Press",
-     "desc": "SK hynix announcement, Dec 27",
-     "url": "https://www.koreajoongangdaily.com/business/sk-hynix-begins-hbm4e-mass-productionnbsp/13041265"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-29/sk-hynix-hbm4e/"
+   "url": "https://receiptswire.com/e/2026-12-30/vc-mega-rounds-410b/"
   }
  ],
  "brief": [
+  {
+   "id": "openai-q4-burn",
+   "kick": "Money",
+   "big": "$13.5B",
+   "line": "Cash OpenAI burned last quarter while trailing its Q4 revenue targets, the FT reports."
+  },
   {
    "id": "senate-chip-bills",
    "kick": "Chips",
@@ -950,28 +910,22 @@
    "line": "The chip export bill becomes law without Trump's signature, banning Blackwell sales to China."
   },
   {
-   "id": "china-ai-law",
-   "kick": "Models",
-   "big": "81",
-   "line": "Articles in China's first draft of a comprehensive AI law, now before its legislature."
-  },
-  {
-   "id": "anthropic-spacex-compute",
+   "id": "oracle-jalapeno-loan",
    "kick": "Chips",
-   "big": "$40B",
-   "line": "What Citi estimates Anthropic pays SpaceX per gigawatt a year, about 3x cloud rates."
+   "big": "$15.7B",
+   "line": "Broadcom's reported loan to Oracle to buy OpenAI's custom chips."
   },
   {
-   "id": "openai-bsd-proof",
+   "id": "megaspeed-charged",
+   "kick": "Chips",
+   "big": "576",
+   "line": "Nvidia-chip servers at the center of Singapore's charges against Megaspeed."
+  },
+  {
+   "id": "anthropic-device-test",
    "kick": "Models",
-   "big": "70/88",
-   "line": "Computer checks passed on OpenAI's claimed proof of a Millennium Prize problem."
-  },
-  {
-   "id": "robbyant-series-a",
-   "kick": "Money",
-   "big": "$896M",
-   "line": "Series A for Ant Group-backed Robbyant, two years after it was founded."
+   "big": "<10%",
+   "line": "Share of Claude Desktop individual accounts in a device-check test Anthropic has now ended."
   }
  ],
  "coming": [
