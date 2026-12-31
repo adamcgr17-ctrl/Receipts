@@ -1,0 +1,936 @@
+{
+ "published_at": "2026-12-31T05:59-06:00",
+ "brief": [
+  {
+   "id": "google-gemini-code-theft",
+   "kick": "Models",
+   "big": "2",
+   "line": "Gemini 4 models whose code an attacker copied from a Google test environment, Alphabet told the SEC."
+  },
+  {
+   "id": "openai-q4-burn",
+   "kick": "Money",
+   "big": "$13.5B",
+   "line": "Cash OpenAI burned last quarter while trailing its Q4 revenue targets, the FT reports."
+  },
+  {
+   "id": "senate-chip-bills",
+   "kick": "Chips",
+   "big": "Jan 1",
+   "line": "The chip export bill becomes law tomorrow without Trump's signature, banning Blackwell sales to China."
+  },
+  {
+   "id": "memory-stocks-q4",
+   "kick": "Chips",
+   "big": "-37%",
+   "line": "SK hynix's fourth-quarter share drop, its worst since 2008, as memory prices near a peak."
+  },
+  {
+   "id": "spacex-claude-grok",
+   "kick": "Models",
+   "big": "100,000",
+   "line": "Claude coding examples one SpaceX project collected to train Grok, the NYT reports."
+  }
+ ],
+ "coming": [
+  [
+   "Thu",
+   "Dec 31",
+   "China's legislative session reviewing the draft AI law ends",
+   "china-ai-law"
+  ],
+  [
+   "Fri",
+   "Jan 1",
+   "The chip export bill becomes law",
+   "senate-chip-bills"
+  ],
+  [
+   "Thu",
+   "Jan 7",
+   "AWS raises its B200 Capacity Block price 10%",
+   "aws-b200-price"
+  ]
+ ],
+ "stories": [
+  {
+   "id": "google-gemini-code-theft",
+   "topic": "Models",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "SEC filing",
+   "headline": "An attacker copied code for two Gemini 4 models from a Google test environment, Alphabet says",
+   "dek": "Alphabet filed it as a material cyber incident. Model code is among the most valuable assets an AI lab holds.",
+   "facts": [
+    {
+     "stat": "Dec 24-25",
+     "text": "is when the intrusion into a standalone cloud testing environment hosting Gemini models took place, per Alphabet's 8-K filing.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2 models",
+     "text": "had code copied: versions of Gemini 4 Hydrogen and Gemini 4 Carbon, both already widely available. The attacker used a flaw involving an employee credential.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Nov 10",
+     "text": "is when Carbon became broadly available; Hydrogen was introduced on Nov 12, so both were about six weeks old (derived: days to Dec 24).",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "No signs",
+     "text": "of model tampering, insider involvement or access to customer, user or training data, and no sign other models were reached, including unreleased ones, Google says.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much was taken",
+    "text": "Google has not said which vulnerability was exploited, how much code was copied, or whether model weights were part of it.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Days each model had been out when the intrusion began (derived from launch dates)",
+    "data": [
+     [
+      "Gemini 4 Carbon, available Nov 10",
+      44,
+      "44 days",
+      "main"
+     ],
+     [
+      "Gemini 4 Hydrogen, introduced Nov 12",
+      42,
+      "42 days",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Alphabet 8-K",
+     "kind": "Filing",
+     "desc": "Item 1.05 cyber incident report, Dec 29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "name": "BleepingComputer",
+     "kind": "Press",
+     "desc": "Google confirms Gemini code theft, Dec 29",
+     "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+    },
+    {
+     "name": "Unite.AI",
+     "kind": "Press",
+     "desc": "Timeline of the disclosure",
+     "url": "https://unite.ai/google-discloses-gemini-4-code-theft-from-cloud-testing-environment"
+    }
+   ]
+  },
+  {
+   "id": "openai-q4-burn",
+   "topic": "Money",
+   "date": "Dec 28",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "OpenAI burned $13.5B in a quarter and is missing its Q4 revenue targets, FT reports",
+   "dek": "OpenAI anchors much of the AI build-out, so slower growth hits the cloud firms that rent it chips and the IPO planned for 2027.",
+   "facts": [
+    {
+     "stat": "$13.5B",
+     "text": "of cash went out in OpenAI's latest quarter, the Financial Times reported, and fourth-quarter revenue is trailing internal targets.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$50B",
+     "text": "was OpenAI's annualized revenue in the summer. Growth has slowed since, per the FT.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "$600B",
+     "text": "is roughly what OpenAI has committed to computing and infrastructure through 2030, the FT said.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "4-5%",
+     "text": "was the drop in CoreWeave and Nebius shares on Monday, Dec 28. Oracle fell about 3%.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Not confirmed",
+    "text": "OpenAI has not commented on the figures. The FT says investors are resisting the $1.25T valuation it seeks in its current round, ahead of a listing it aims for in the first half of 2027.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "OpenAI figures reported by the FT, $B",
+    "data": [
+     [
+      "Compute committed through 2030",
+      600,
+      "$600B",
+      "ctx"
+     ],
+     [
+      "Annualized revenue, summer",
+      50,
+      "$50B",
+      "ctx"
+     ],
+     [
+      "Cash burned, last quarter",
+      13.5,
+      "$13.5B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "StockAnalysis",
+     "kind": "Press",
+     "desc": "FT report on cash burn and targets, Dec 28",
+     "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "kind": "Press",
+     "desc": "FT figures and share moves, Dec 28",
+     "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
+    }
+   ]
+  },
+  {
+   "id": "senate-chip-bills",
+   "topic": "Chips",
+   "date": "Dec 28",
+   "tier": "ok",
+   "evidence": "President, via press",
+   "headline": "Chip export bill passed 331-0 becomes law Jan 1 without Trump's signature",
+   "dek": "It bans Nvidia Blackwell sales to China and requires location checks on exported chips. Beijing promises countermeasures.",
+   "facts": [
+    {
+     "stat": "Jan 1",
+     "text": "is when the bill becomes law, AP reports. Trump said Sunday he would neither sign nor veto it, after telling NBC days earlier that he would sign.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "331-0",
+     "text": "was the House vote on Dec 21, after the Senate passed the bill unanimously.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "stat": "$1.2M",
+     "text": "is the new top penalty for export violations, up from $300,000.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "Blackwell",
+     "text": "chips can no longer be sold to China, and exported advanced chips must carry location verification or other safeguards against diversion.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "What China does",
+    "text": "China's foreign ministry said it will respond with resolute countermeasures if the measures are fully enforced, but named none. Trump said a planned large Chinese farm purchase is now dead. The National counts three separate chip bills in the package.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Top penalty per export violation",
+    "data": [
+     [
+      "Before the bill",
+      300,
+      "$300K",
+      "ctx"
+     ],
+     [
+      "Under the bill",
+      1200,
+      "$1.2M",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "AP (Washington Times)",
+     "kind": "Press",
+     "desc": "Trump lets the bill become law Jan 1, Dec 27",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+    },
+    {
+     "name": "The National",
+     "kind": "Press",
+     "desc": "China's response and Trump's farm post, Dec 28",
+     "url": "https://thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan"
+    },
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "What the bill does, Dec 25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "name": "ABC News",
+     "kind": "Press",
+     "desc": "House vote and chip tiers, Dec 21",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    }
+   ]
+  },
+  {
+   "id": "memory-stocks-q4",
+   "topic": "Chips",
+   "date": "Dec 30",
+   "tier": "ok",
+   "evidence": "Market data, via press",
+   "headline": "Samsung and SK hynix shares fell 34% and 37% in Q4 as analysts see memory prices peaking",
+   "dek": "Memory makers were the year's biggest AI winners. Their worst quarter in years shows investors betting the chip shortage ends.",
+   "facts": [
+    {
+     "stat": "-36.7%",
+     "text": "was SK hynix's fourth-quarter drop, its steepest since 2008. Samsung fell 34.4%, its worst since 2000.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "-24.3%",
+     "text": "was the Kospi's quarterly fall to 5,177.80 at the Dec 30 close, the worst of the major global indexes per Bloomberg.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "+73%",
+     "text": "is how far SK hynix still sits above its 2025 close. Samsung is up about 47% for the year.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "3-8%",
+     "text": "is TrendForce's projected rise in conventional DRAM contract prices for Q1 2027, while NAND prices fall by the same range.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "When prices peak",
+    "text": "Forecasts differ: Bernstein puts the DRAM peak at end-2027, Morningstar in the first half of 2028. A Goldman stress case assumes no AI capex growth in 2028.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Fall in Q4 2026",
+    "data": [
+     [
+      "Samsung",
+      34.4,
+      "-34.4%",
+      "main"
+     ],
+     [
+      "SK hynix",
+      36.7,
+      "-36.7%",
+      "main"
+     ],
+     [
+      "Kospi",
+      24.3,
+      "-24.3%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "Q4 share moves and analyst forecasts, Dec 30",
+     "url": "https://www.techtimes.com/articles/333180/20261230/samsung-sk-hynix-stocks-sink-34-37-fourth-quarter-analysts-forecast-memory-price-peak.htm"
+    }
+   ]
+  },
+  {
+   "id": "spacex-claude-grok",
+   "topic": "Models",
+   "date": "Dec 30",
+   "tier": "warn",
+   "evidence": "Press report",
+   "disclosure": true,
+   "headline": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year, NYT reports",
+   "dek": "Training on a rival's outputs breaks most AI terms of use. The two firms are also tied by a large compute rental deal.",
+   "facts": [
+    {
+     "stat": "1M",
+     "text": "Claude coding examples was the goal of one project, which stopped at 100,000, the Times reported, citing more than a dozen current and former employees.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Oct",
+     "text": "is when SpaceX launched Grok Bot, which routed some tasks to outside models like Claude. Anthropic raised concerns, and access was cut in November.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$3B",
+     "text": "a month is what Anthropic is reportedly expected to pay SpaceX to rent computing power in its data centers.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Disputed",
+    "text": "Musk wrote that SpaceX cut Anthropic off, not the reverse, and called Claude's share of Grok training microscopic. He did not deny the use. Anthropic declined to comment.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Claude coding examples in one project",
+    "data": [
+     [
+      "Target",
+      1000000,
+      "1,000,000",
+      "ctx"
+     ],
+     [
+      "Collected before it stopped",
+      100000,
+      "100,000",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "NYT findings and Musk's response, Dec 30",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+    },
+    {
+     "name": "Forbes",
+     "kind": "Press",
+     "desc": "How the use was detected and cut off, Dec 30",
+     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+    }
+   ]
+  },
+  {
+   "id": "oracle-jalapeno-loan",
+   "topic": "Chips",
+   "date": "Dec 29",
+   "tier": "warn",
+   "evidence": "Press + filing",
+   "headline": "Oracle is borrowing up to $15.7B from Broadcom to buy OpenAI's Jalapeño chips, report says",
+   "dek": "A chip designer lending a cloud firm money to buy its chips for one customer shows how the AI build-out is now financed.",
+   "facts": [
+    {
+     "stat": "$15.7B",
+     "text": "is the most Broadcom agreed to lend Oracle, The Information reported, citing people familiar with the matter.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5.5%",
+     "text": "fixed interest, repayable over five years and secured by the equipment, are the terms Oracle disclosed this month for a supplier loan of that size, without naming the lender.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "Jalapeño",
+     "text": "is OpenAI's first custom AI chip, designed with Broadcom for inference and unveiled in June. Oracle would own the chips and lease capacity to OpenAI.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Lender not confirmed",
+    "text": "Oracle, Broadcom and OpenAI did not comment, and Reuters could not verify the report. Oracle's chip purchases could exceed the loan amount.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "How the reported financing works",
+    "zone": "Reported arrangement",
+    "nodes": [
+     "Broadcom lends",
+     "Oracle buys chips"
+    ],
+    "target": "OpenAI",
+    "target_sub": "leased back"
+   },
+   "sources": [
+    {
+     "name": "MarketScreener (Reuters)",
+     "kind": "Press",
+     "desc": "Reuters on The Information's report, Dec 29",
+     "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"
+    },
+    {
+     "name": "Investing.com",
+     "kind": "Press",
+     "desc": "Report and Oracle's disclosed loan terms, Dec 29",
+     "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
+    }
+   ]
+  },
+  {
+   "id": "house-ai-ceo-hearing",
+   "topic": "Models",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Committee, via press",
+   "disclosure": true,
+   "headline": "Five AI CEOs, including Altman, Amodei and Musk, will testify to a House committee on Feb 9",
+   "dek": "Democrats take the House on Jan 3 and want federal AI rules, so this hearing is the first test of whether laws follow.",
+   "facts": [
+    {
+     "stat": "5",
+     "text": "executives will appear: Dario Amodei of Anthropic, Sundar Pichai of Google, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Feb 9",
+     "text": "is the hearing date before the Energy and Commerce Committee, to be chaired by Rep. Frank Pallone of New Jersey.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "17",
+     "text": "states at least have had unemployment insurance systems hit by AI-fueled cyberattacks, AP reports.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Will rules follow",
+    "text": "Republicans and the White House have not shown the will to pass new AI laws, AP notes. A September accord between the labs and Trump mostly covers voluntary steps such as safety audits.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "Who testifies",
+    "zone": "Five CEOs, Feb 9",
+    "nodes": [
+     "Amodei, Altman",
+     "Musk, Zuckerberg",
+     "Pichai"
+    ],
+    "target": "House E&C",
+    "target_sub": "hearing"
+   },
+   "sources": [
+    {
+     "name": "AP (Washington Times)",
+     "kind": "Press",
+     "desc": "Hearing announcement and context, Dec 29",
+     "url": "https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/"
+    }
+   ]
+  },
+  {
+   "id": "crs-ai-labor",
+   "topic": "Jobs",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Congressional research",
+   "headline": "No sign of mass AI layoffs yet, but hiring has slowed in exposed jobs, Congress researchers say",
+   "dek": "The risk so far is fewer doors opening, not more people pushed out, and it falls hardest on young graduates.",
+   "facts": [
+    {
+     "stat": "0.9-1.2%",
+     "text": "is the range the US layoff and discharge rate has held in since early 2021, the Congressional Research Service says.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "-11%",
+     "text": "was the change in employment of workers aged 22 to 25 in jobs where AI tends to automate tasks, against about +10% in other jobs, in one study CRS cites.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2025-26",
+     "text": "are the years hiring rates have generally matched or trailed separation rates, after running higher before 2025.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Cause unclear",
+    "text": "CRS does not blame AI for the overall hiring slowdown. The links it cites come from outside studies of specific jobs and groups, such as junior software engineers.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Employment change, workers aged 22-25, since Nov 2022",
+    "data": [
+     [
+      "Fell: jobs AI tends to automate",
+      11,
+      "-11%",
+      "main"
+     ],
+     [
+      "Rose: other jobs",
+      10,
+      "+10%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Congressional Research Service",
+     "kind": "Data",
+     "desc": "Insight IN12772, Dec 29",
+     "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12772/IN12772.1.pdf"
+    },
+    {
+     "name": "Legis1",
+     "kind": "Press",
+     "desc": "Summary of the CRS report, Dec 30",
+     "url": "https://legis1.com/news/ai-layoffs-crs-no-widespread-but-some-sectors"
+    }
+   ]
+  },
+  {
+   "id": "agent-crypto-payments-q3",
+   "topic": "Agents",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Allium data, via press",
+   "headline": "AI agents made 68.3M crypto payments in Q3, worth $3.7M in total, about 5 cents each",
+   "dek": "Agent payments are growing in number but not in money: so far they pay for tiny things like API calls, not shopping.",
+   "facts": [
+    {
+     "stat": "68.3M",
+     "text": "blockchain payments were made by AI agents in July to September, double the prior quarter, per analytics firm Allium.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$3.7M",
+     "text": "was their total value, down from the previous quarter.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5 cents",
+     "text": "was the average payment, over rails such as x402 and the Machine Payments Protocol.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "What counts",
+    "text": "The tally covers on-chain payments only, so agent purchases made with cards or wallets like Shop Pay are not in it.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Agent crypto payments, millions",
+    "data": [
+     [
+      "Q3 2026",
+      68.3,
+      "68.3M",
+      "main"
+     ],
+     [
+      "Q2 2026, about half",
+      34.15,
+      "~34M",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Forbes",
+     "kind": "Press",
+     "desc": "Allium data on agent payments, Dec 29",
+     "url": "https://forbes.com/sites/murtuza-merchant/2026/12/29/ai-agents-made-68-million-crypto-payments-worth-pennies"
+    }
+   ]
+  },
+  {
+   "id": "shopify-agent-rally",
+   "topic": "Agents",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Press + company",
+   "headline": "Shopify shares rose 45% since late November as investors bet on AI shopping agents",
+   "dek": "Earlier this year investors feared agents would cut out stores. Now they are treating agents as a new sales channel.",
+   "facts": [
+    {
+     "stat": "45%",
+     "text": "is Shopify's share gain since late November, to record highs, Bloomberg reported on Dec 29.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2.6x",
+     "text": "was the year-over-year rise in AI-driven traffic to Shopify stores, management said on Nov 3.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "49.9%",
+     "text": "of US consumers used agentic or generative AI for shopping tasks in November, a PYMNTS survey found.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No sales figure",
+    "text": "Shopify has not said how much of its sales AI agents drive. The 25% holiday sales growth reported for its merchants is for all channels.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 50,
+    "big": "49.9%",
+    "label": "of consumers used AI for shopping tasks in November"
+   },
+   "sources": [
+    {
+     "name": "PYMNTS",
+     "kind": "Press",
+     "desc": "Bloomberg report and survey data, Dec 29",
+     "url": "https://pymnts.com/commerce/ecommerce/2026/shopify-shares-jump-45percent-in-a-month-as-merchants-win-ai-shopping-agent-sales"
+    }
+   ]
+  },
+  {
+   "id": "aws-b200-price",
+   "topic": "Chips",
+   "date": "Dec 29",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "AWS will raise its reserved B200 price 10% to $15.63 per GPU-hour on Jan 7",
+   "dek": "Renting AI chips keeps getting dearer at the biggest cloud, even as investors worry about too much capacity.",
+   "facts": [
+    {
+     "stat": "$15.63",
+     "text": "per GPU-hour is the new Capacity Block rate for Nvidia B200 instances from Jan 7, up from $14.21.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5th",
+     "text": "increase since May 2025, when the rate was $8.14 per GPU-hour.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$125",
+     "text": "an hour, roughly, is what one eight-GPU instance will cost, up from about $114. GovCloud rises about 6%; Mumbai and Hyderabad are exempt.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Discounts",
+    "text": "AWS also excludes Capacity Blocks launched from Dec 1 from customers' negotiated discounts, The Register reported. AWS has not commented on either change.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "AWS B200 Capacity Block, $ per GPU-hour",
+    "data": [
+     [
+      "May 2025",
+      8.14,
+      "$8.14",
+      "ctx"
+     ],
+     [
+      "Now",
+      14.21,
+      "$14.21",
+      "ctx"
+     ],
+     [
+      "Jan 7",
+      15.63,
+      "$15.63",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "AWS B200 price change, Dec 29",
+     "url": "https://cryptobriefing.com/amazon-raises-nvidia-b200-rental-price/"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "The Register on discount exclusion",
+     "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks"
+    }
+   ]
+  },
+  {
+   "id": "china-ai-law",
+   "topic": "Models",
+   "date": "Dec 28",
+   "tier": "ok",
+   "evidence": "State media",
+   "headline": "China sends an 81-article AI law to its top legislature for a first reading",
+   "dek": "The draft sets tiered rules and legal liability for failing safety duties, covering how AI is built and used in China.",
+   "facts": [
+    {
+     "stat": "81 articles",
+     "text": "in six chapters make up the draft, submitted to the NPC Standing Committee on Monday, Dec 28, Xinhua reported.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Tiered",
+     "text": "rules would sort AI by category and risk, with a national coordination mechanism and safety checks across a system's whole life cycle.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Liability",
+     "text": "would apply to anyone who fails safety obligations, creates safety risks or causes serious consequences, and to acts that threaten AI system security.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Dec 28-31",
+     "text": "is the length of the legislative session reviewing the draft in Beijing.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Penalties not public",
+    "text": "Reports describe liability but not fines or other penalties. A first reading is an early step, and the draft needs further review before it can become law.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "What the draft covers",
+    "zone": "Draft law: 81 articles",
+    "nodes": [
+     "Development",
+     "Safety governance",
+     "Legal liability"
+    ],
+    "target": "NPCSC",
+    "target_sub": "1st reading"
+   },
+   "sources": [
+    {
+     "name": "Investing.com (Yahoo)",
+     "kind": "Press",
+     "desc": "Xinhua report on the draft, Dec 28",
+     "url": "https://www.yahoo.com/news/world/articles/china-submits-draft-ai-law-072008550.html"
+    },
+    {
+     "name": "AI.info",
+     "kind": "Press",
+     "desc": "Session dates and provisions, Dec 28",
+     "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
+    }
+   ]
+  }
+ ]
+}

@@ -1,8 +1,94 @@
 {
- "date": "2026-12-30",
- "published_at": "2026-12-30T05:48-06:00",
- "url": "https://receiptswire.com/e/2026-12-30/",
+ "date": "2026-12-31",
+ "published_at": "2026-12-31T05:59-06:00",
+ "url": "https://receiptswire.com/e/2026-12-31/",
  "stories": [
+  {
+   "id": "google-gemini-code-theft",
+   "topic": "Models",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "SEC filing",
+   "headline": "An attacker copied code for two Gemini 4 models from a Google test environment, Alphabet says",
+   "dek": "Alphabet filed it as a material cyber incident. Model code is among the most valuable assets an AI lab holds.",
+   "facts": [
+    {
+     "stat": "Dec 24-25",
+     "text": "is when the intrusion into a standalone cloud testing environment hosting Gemini models took place, per Alphabet's 8-K filing.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2 models",
+     "text": "had code copied: versions of Gemini 4 Hydrogen and Gemini 4 Carbon, both already widely available. The attacker used a flaw involving an employee credential.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Nov 10",
+     "text": "is when Carbon became broadly available; Hydrogen was introduced on Nov 12, so both were about six weeks old (derived: days to Dec 24).",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "No signs",
+     "text": "of model tampering, insider involvement or access to customer, user or training data, and no sign other models were reached, including unreleased ones, Google says.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How much was taken",
+    "text": "Google has not said which vulnerability was exploited, how much code was copied, or whether model weights were part of it.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Days each model had been out when the intrusion began (derived from launch dates)",
+    "data": [
+     [
+      "Gemini 4 Carbon, available Nov 10",
+      44,
+      "44 days",
+      "main"
+     ],
+     [
+      "Gemini 4 Hydrogen, introduced Nov 12",
+      42,
+      "42 days",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Alphabet 8-K",
+     "kind": "Filing",
+     "desc": "Item 1.05 cyber incident report, Dec 29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "name": "BleepingComputer",
+     "kind": "Press",
+     "desc": "Google confirms Gemini code theft, Dec 29",
+     "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+    },
+    {
+     "name": "Unite.AI",
+     "kind": "Press",
+     "desc": "Timeline of the disclosure",
+     "url": "https://unite.ai/google-discloses-gemini-4-code-theft-from-cloud-testing-environment"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-31/google-gemini-code-theft/"
+  },
   {
    "id": "openai-q4-burn",
    "topic": "Money",
@@ -90,7 +176,7 @@
      "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-30/openai-q4-burn/"
+   "url": "https://receiptswire.com/e/2026-12-31/openai-q4-burn/"
   },
   {
    "id": "senate-chip-bills",
@@ -181,7 +267,160 @@
      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-30/senate-chip-bills/"
+   "url": "https://receiptswire.com/e/2026-12-31/senate-chip-bills/"
+  },
+  {
+   "id": "memory-stocks-q4",
+   "topic": "Chips",
+   "date": "Dec 30",
+   "tier": "ok",
+   "evidence": "Market data, via press",
+   "headline": "Samsung and SK hynix shares fell 34% and 37% in Q4 as analysts see memory prices peaking",
+   "dek": "Memory makers were the year's biggest AI winners. Their worst quarter in years shows investors betting the chip shortage ends.",
+   "facts": [
+    {
+     "stat": "-36.7%",
+     "text": "was SK hynix's fourth-quarter drop, its steepest since 2008. Samsung fell 34.4%, its worst since 2000.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "-24.3%",
+     "text": "was the Kospi's quarterly fall to 5,177.80 at the Dec 30 close, the worst of the major global indexes per Bloomberg.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "+73%",
+     "text": "is how far SK hynix still sits above its 2025 close. Samsung is up about 47% for the year.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "3-8%",
+     "text": "is TrendForce's projected rise in conventional DRAM contract prices for Q1 2027, while NAND prices fall by the same range.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "When prices peak",
+    "text": "Forecasts differ: Bernstein puts the DRAM peak at end-2027, Morningstar in the first half of 2028. A Goldman stress case assumes no AI capex growth in 2028.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Fall in Q4 2026",
+    "data": [
+     [
+      "Samsung",
+      34.4,
+      "-34.4%",
+      "main"
+     ],
+     [
+      "SK hynix",
+      36.7,
+      "-36.7%",
+      "main"
+     ],
+     [
+      "Kospi",
+      24.3,
+      "-24.3%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Tech Times",
+     "kind": "Press",
+     "desc": "Q4 share moves and analyst forecasts, Dec 30",
+     "url": "https://www.techtimes.com/articles/333180/20261230/samsung-sk-hynix-stocks-sink-34-37-fourth-quarter-analysts-forecast-memory-price-peak.htm"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-31/memory-stocks-q4/"
+  },
+  {
+   "id": "spacex-claude-grok",
+   "topic": "Models",
+   "date": "Dec 30",
+   "tier": "warn",
+   "evidence": "Press report",
+   "disclosure": true,
+   "headline": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year, NYT reports",
+   "dek": "Training on a rival's outputs breaks most AI terms of use. The two firms are also tied by a large compute rental deal.",
+   "facts": [
+    {
+     "stat": "1M",
+     "text": "Claude coding examples was the goal of one project, which stopped at 100,000, the Times reported, citing more than a dozen current and former employees.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Oct",
+     "text": "is when SpaceX launched Grok Bot, which routed some tasks to outside models like Claude. Anthropic raised concerns, and access was cut in November.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$3B",
+     "text": "a month is what Anthropic is reportedly expected to pay SpaceX to rent computing power in its data centers.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Disputed",
+    "text": "Musk wrote that SpaceX cut Anthropic off, not the reverse, and called Claude's share of Grok training microscopic. He did not deny the use. Anthropic declined to comment.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Claude coding examples in one project",
+    "data": [
+     [
+      "Target",
+      1000000,
+      "1,000,000",
+      "ctx"
+     ],
+     [
+      "Collected before it stopped",
+      100000,
+      "100,000",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "NYT findings and Musk's response, Dec 30",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+    },
+    {
+     "name": "Forbes",
+     "kind": "Press",
+     "desc": "How the use was detected and cut off, Dec 30",
+     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-31/spacex-claude-grok/"
   },
   {
    "id": "oracle-jalapeno-loan",
@@ -247,7 +486,339 @@
      "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-30/oracle-jalapeno-loan/"
+   "url": "https://receiptswire.com/e/2026-12-31/oracle-jalapeno-loan/"
+  },
+  {
+   "id": "house-ai-ceo-hearing",
+   "topic": "Models",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Committee, via press",
+   "disclosure": true,
+   "headline": "Five AI CEOs, including Altman, Amodei and Musk, will testify to a House committee on Feb 9",
+   "dek": "Democrats take the House on Jan 3 and want federal AI rules, so this hearing is the first test of whether laws follow.",
+   "facts": [
+    {
+     "stat": "5",
+     "text": "executives will appear: Dario Amodei of Anthropic, Sundar Pichai of Google, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Feb 9",
+     "text": "is the hearing date before the Energy and Commerce Committee, to be chaired by Rep. Frank Pallone of New Jersey.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "17",
+     "text": "states at least have had unemployment insurance systems hit by AI-fueled cyberattacks, AP reports.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Will rules follow",
+    "text": "Republicans and the White House have not shown the will to pass new AI laws, AP notes. A September accord between the labs and Trump mostly covers voluntary steps such as safety audits.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "title": "Who testifies",
+    "zone": "Five CEOs, Feb 9",
+    "nodes": [
+     "Amodei, Altman",
+     "Musk, Zuckerberg",
+     "Pichai"
+    ],
+    "target": "House E&C",
+    "target_sub": "hearing"
+   },
+   "sources": [
+    {
+     "name": "AP (Washington Times)",
+     "kind": "Press",
+     "desc": "Hearing announcement and context, Dec 29",
+     "url": "https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-31/house-ai-ceo-hearing/"
+  },
+  {
+   "id": "crs-ai-labor",
+   "topic": "Jobs",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Congressional research",
+   "headline": "No sign of mass AI layoffs yet, but hiring has slowed in exposed jobs, Congress researchers say",
+   "dek": "The risk so far is fewer doors opening, not more people pushed out, and it falls hardest on young graduates.",
+   "facts": [
+    {
+     "stat": "0.9-1.2%",
+     "text": "is the range the US layoff and discharge rate has held in since early 2021, the Congressional Research Service says.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "-11%",
+     "text": "was the change in employment of workers aged 22 to 25 in jobs where AI tends to automate tasks, against about +10% in other jobs, in one study CRS cites.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2025-26",
+     "text": "are the years hiring rates have generally matched or trailed separation rates, after running higher before 2025.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Cause unclear",
+    "text": "CRS does not blame AI for the overall hiring slowdown. The links it cites come from outside studies of specific jobs and groups, such as junior software engineers.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Employment change, workers aged 22-25, since Nov 2022",
+    "data": [
+     [
+      "Fell: jobs AI tends to automate",
+      11,
+      "-11%",
+      "main"
+     ],
+     [
+      "Rose: other jobs",
+      10,
+      "+10%",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Congressional Research Service",
+     "kind": "Data",
+     "desc": "Insight IN12772, Dec 29",
+     "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12772/IN12772.1.pdf"
+    },
+    {
+     "name": "Legis1",
+     "kind": "Press",
+     "desc": "Summary of the CRS report, Dec 30",
+     "url": "https://legis1.com/news/ai-layoffs-crs-no-widespread-but-some-sectors"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-31/crs-ai-labor/"
+  },
+  {
+   "id": "agent-crypto-payments-q3",
+   "topic": "Agents",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Allium data, via press",
+   "headline": "AI agents made 68.3M crypto payments in Q3, worth $3.7M in total, about 5 cents each",
+   "dek": "Agent payments are growing in number but not in money: so far they pay for tiny things like API calls, not shopping.",
+   "facts": [
+    {
+     "stat": "68.3M",
+     "text": "blockchain payments were made by AI agents in July to September, double the prior quarter, per analytics firm Allium.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$3.7M",
+     "text": "was their total value, down from the previous quarter.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5 cents",
+     "text": "was the average payment, over rails such as x402 and the Machine Payments Protocol.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "What counts",
+    "text": "The tally covers on-chain payments only, so agent purchases made with cards or wallets like Shop Pay are not in it.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Agent crypto payments, millions",
+    "data": [
+     [
+      "Q3 2026",
+      68.3,
+      "68.3M",
+      "main"
+     ],
+     [
+      "Q2 2026, about half",
+      34.15,
+      "~34M",
+      "ctx"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Forbes",
+     "kind": "Press",
+     "desc": "Allium data on agent payments, Dec 29",
+     "url": "https://forbes.com/sites/murtuza-merchant/2026/12/29/ai-agents-made-68-million-crypto-payments-worth-pennies"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-31/agent-crypto-payments-q3/"
+  },
+  {
+   "id": "shopify-agent-rally",
+   "topic": "Agents",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Press + company",
+   "headline": "Shopify shares rose 45% since late November as investors bet on AI shopping agents",
+   "dek": "Earlier this year investors feared agents would cut out stores. Now they are treating agents as a new sales channel.",
+   "facts": [
+    {
+     "stat": "45%",
+     "text": "is Shopify's share gain since late November, to record highs, Bloomberg reported on Dec 29.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "2.6x",
+     "text": "was the year-over-year rise in AI-driven traffic to Shopify stores, management said on Nov 3.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "49.9%",
+     "text": "of US consumers used agentic or generative AI for shopping tasks in November, a PYMNTS survey found.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "No sales figure",
+    "text": "Shopify has not said how much of its sales AI agents drive. The 25% holiday sales growth reported for its merchants is for all channels.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 50,
+    "big": "49.9%",
+    "label": "of consumers used AI for shopping tasks in November"
+   },
+   "sources": [
+    {
+     "name": "PYMNTS",
+     "kind": "Press",
+     "desc": "Bloomberg report and survey data, Dec 29",
+     "url": "https://pymnts.com/commerce/ecommerce/2026/shopify-shares-jump-45percent-in-a-month-as-merchants-win-ai-shopping-agent-sales"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-31/shopify-agent-rally/"
+  },
+  {
+   "id": "aws-b200-price",
+   "topic": "Chips",
+   "date": "Dec 29",
+   "tier": "warn",
+   "evidence": "Press report",
+   "headline": "AWS will raise its reserved B200 price 10% to $15.63 per GPU-hour on Jan 7",
+   "dek": "Renting AI chips keeps getting dearer at the biggest cloud, even as investors worry about too much capacity.",
+   "facts": [
+    {
+     "stat": "$15.63",
+     "text": "per GPU-hour is the new Capacity Block rate for Nvidia B200 instances from Jan 7, up from $14.21.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5th",
+     "text": "increase since May 2025, when the rate was $8.14 per GPU-hour.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$125",
+     "text": "an hour, roughly, is what one eight-GPU instance will cost, up from about $114. GovCloud rises about 6%; Mumbai and Hyderabad are exempt.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Discounts",
+    "text": "AWS also excludes Capacity Blocks launched from Dec 1 from customers' negotiated discounts, The Register reported. AWS has not commented on either change.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "AWS B200 Capacity Block, $ per GPU-hour",
+    "data": [
+     [
+      "May 2025",
+      8.14,
+      "$8.14",
+      "ctx"
+     ],
+     [
+      "Now",
+      14.21,
+      "$14.21",
+      "ctx"
+     ],
+     [
+      "Jan 7",
+      15.63,
+      "$15.63",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "kind": "Press",
+     "desc": "AWS B200 price change, Dec 29",
+     "url": "https://cryptobriefing.com/amazon-raises-nvidia-b200-rental-price/"
+    },
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "The Register on discount exclusion",
+     "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2026-12-31/aws-b200-price/"
   },
   {
    "id": "china-ai-law",
@@ -321,582 +892,16 @@
      "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-30/china-ai-law/"
-  },
-  {
-   "id": "megaspeed-charged",
-   "topic": "Chips",
-   "date": "Dec 28",
-   "tier": "ok",
-   "evidence": "Police, via press",
-   "headline": "Singapore charges Megaspeed over 576 Nvidia-chip servers worth $161.8M",
-   "dek": "It is the seventh company charged in Singapore's probe of how Nvidia servers changed hands, as the US tightens chip export rules.",
-   "facts": [
-    {
-     "stat": "576",
-     "text": "servers with Nvidia chips, 512 from Dell and 64 from Asus, were allegedly transferred to Singapore firm Superphi, under two charges filed Monday, Dec 28.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "$161.8M",
-     "text": "is the value of the servers, which prosecutors allege were bought with criminal proceeds.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "7",
-     "text": "companies and five individuals have now been charged in the investigations, Singapore says. The case returns to court on Feb 22.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Not a smuggling charge",
-    "text": "The charges fall under money-laundering law, not export controls. Authorities are still examining whether Megaspeed was involved in false declarations by other firms. Megaspeed has not been charged in a related US case.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Servers in the charges",
-    "data": [
-     [
-      "Dell servers",
-      512,
-      "512",
-      "main"
-     ],
-     [
-      "Asus servers",
-      64,
-      "64",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "WUNC (NPR)",
-     "kind": "Press",
-     "desc": "Charges, probe totals and court date, Dec 28",
-     "url": "https://www.wunc.org/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips"
-    },
-    {
-     "name": "SiliconANGLE",
-     "kind": "Press",
-     "desc": "Details of the two charges, Dec 28",
-     "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-30/megaspeed-charged/"
-  },
-  {
-   "id": "anthropic-device-test",
-   "topic": "Models",
-   "date": "Dec 29",
-   "tier": "ok",
-   "evidence": "Company, via press",
-   "disclosure": true,
-   "headline": "Anthropic ends a hidden device-check test that ran on under 10% of Claude Desktop accounts",
-   "dek": "Outside researchers found the code first. It shows how far an AI app on your computer can look, and how little users were told.",
-   "facts": [
-    {
-     "stat": "Dec 15-27",
-     "text": "is when the test ran, on fewer than 10% of Free, Pro, Max and Ultra accounts using the desktop app. Team, Enterprise and API accounts were excluded.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Resellers",
-     "text": "were the target: bulk-made accounts sold to banned users or people in unsupported regions, Anthropic says.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Hashed IDs",
-     "text": "of the machine, plus hardware, antivirus, VPN use and remote access status, were collected. Anthropic says chats and files were not read and the data is being deleted.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "153",
-     "text": "system queries were counted by an outside researcher in a teardown of the Windows build. Anthropic has not confirmed that figure.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Will it return",
-    "text": "Anthropic gave a percentage, not an account count, and has not said whether a similar check will come back. It said the code was broader than the test needed. Version 20.3155.2 removes it.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "What the test collected",
-    "zone": "Claude Desktop, Dec 15-27",
-    "nodes": [
-     "Device IDs, hashed",
-     "Hardware, OS, VPN",
-     "Remote access"
-    ],
-    "target": "Anthropic",
-    "target_sub": "being deleted"
-   },
-   "sources": [
-    {
-     "name": "Let's Data Science",
-     "kind": "Press",
-     "desc": "Anthropic's support article and teardowns, Dec 29",
-     "url": "https://letsdatascience.com/news/anthropic-turns-off-claude-desktop-device-check-test-aimed-a-f680914c"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-30/anthropic-device-test/"
-  },
-  {
-   "id": "china-payment-ai-attacks",
-   "topic": "Agents",
-   "date": "Dec 27",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "AI-assisted hackers hit accounts tied to 50+ Chinese payment firms, Caixin reports",
-   "dek": "The attackers sent fake payment orders to banks through accounting software. Banks now want extra approval steps on transfers.",
-   "facts": [
-    {
-     "stat": "50+",
-     "text": "third-party payment institutions had linked settlement accounts attacked, according to Caixin's industry sources.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Dec 24",
-     "text": "was the night of the latest wave. Attackers got into ERP and office systems through flaws, changed code and sent unauthorized payment instructions to banks.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Dec 25",
-     "text": "is when Kingdee and Yonyou, whose ERP software most targets used, sent urgent warnings. Kingdee advised pausing direct bank-linked payments.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Losses unknown",
-    "text": "One company lost several million yuan; no total is public. Caixin calls these the first reported mainland cases in a wave of AI-assisted attacks on financial systems worldwide since late September.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "How the attacks reached the banks",
-    "zone": "Inside payment firms",
-    "nodes": [
-     "ERP software",
-     "Altered code",
-     "Fake pay orders"
-    ],
-    "target": "Banks",
-    "target_sub": "instructions"
-   },
-   "sources": [
-    {
-     "name": "Business Standard (Bloomberg)",
-     "kind": "Press",
-     "desc": "Bloomberg on Caixin's report, Dec 27",
-     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-30/china-payment-ai-attacks/"
-  },
-  {
-   "id": "china-robot-export-controls",
-   "topic": "Chips",
-   "date": "Dec 29",
-   "tier": "ok",
-   "evidence": "Government, via press",
-   "headline": "China now requires licences to export heavier and faster legged robots and their software",
-   "dek": "China makes most of the world's humanoid robots, so the rules can reach foreign robot makers that buy Chinese joints and tools.",
-   "facts": [
-    {
-     "stat": "Dec 29",
-     "text": "is when the rules from the Ministry of Commerce and customs took effect. A robot is covered if it meets any one threshold.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "80 kg",
-     "text": "with battery, a 20 km/h top speed or a 15 km range are among the thresholds. One- and two-legged robots are mostly exempt.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "97%",
-     "text": "of humanoid robots shipped in the first three quarters of 2026 came from Chinese firms, per Bloomberg.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "9.2%",
-     "text": "was Unitree's biggest drop in Shanghai trading after the rules were announced. UBTech fell as much as 5.6%.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "How strict licensing is",
-    "text": "Beijing says it will approve applications that meet the rules and cites military uses such as reconnaissance. How many licences it grants, and how fast, is not yet known.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "A licence is needed if any one applies",
-    "zone": "Legged robot, any one of",
-    "nodes": [
-     "80 kg with battery",
-     "20 km/h top speed",
-     "15 km range"
-    ],
-    "target": "Export",
-    "target_sub": "needs licence"
-   },
-   "sources": [
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "Announcement No. 63 thresholds and market reaction",
-     "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-30/china-robot-export-controls/"
-  },
-  {
-   "id": "proofpoint-varonis",
-   "topic": "Money",
-   "date": "Dec 28",
-   "tier": "ok",
-   "evidence": "Company",
-   "headline": "Proofpoint closes its $6.3B cash purchase of Varonis, pitched as security for AI agents",
-   "dek": "Buyers are paying for tools that control which files AI agents can reach. One holder said the price was too low.",
-   "facts": [
-    {
-     "stat": "$6.3B",
-     "text": "in cash completed the deal on Monday, Dec 28. Varonis left the Nasdaq and is now private.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$49.75",
-     "text": "a share was the price, 52% above Varonis's June level. Its board had asked for $54 in August.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "$3.5B",
-     "text": "in annual recurring revenue is what Proofpoint reports. Thoma Bravo remains majority owner.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Was it cheap",
-    "text": "Fund Verition, holding over 2% of Varonis, argued peers' shares rose 32% on average after signing. Holders still approved the deal on Dec 22 by more than 86 million shares to about 548,000.",
-    "s": [
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Varonis price per share",
-    "data": [
-     [
-      "Board's ask, August",
-      54,
-      "$54",
-      "ctx"
-     ],
-     [
-      "Deal price",
-      49.75,
-      "$49.75",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Proofpoint (GlobeNewswire)",
-     "kind": "Company",
-     "desc": "Deal completion release, Dec 28",
-     "url": "https://www.globenewswire.com/news-release/2026/12/28/3427723/0/en/proofpoint-completes-acquisition-of-varonis.html"
-    },
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "Price, vote and investor dispute",
-     "url": "https://thenextweb.com/news/proofpoint-varonis-acquisition-completed-6-3bn"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-30/proofpoint-varonis/"
-  },
-  {
-   "id": "openai-bsd-proof",
-   "topic": "Models",
-   "date": "Dec 27",
-   "tier": "warn",
-   "evidence": "Company claim, unreviewed",
-   "headline": "OpenAI says its AI proved a Millennium Prize problem; 70 of 88 computer checks passed",
-   "dek": "Machine checks test the formal proof, not whether it states the conjecture faithfully. Human review has barely begun.",
-   "facts": [
-    {
-     "stat": "8",
-     "text": "manuscripts went into OpenAI's public GitHub repository on Sunday, Dec 27, claiming the full Birch and Swinnerton-Dyer formula after a partial result on Dec 19.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "70 of 88",
-     "text": "checks of the Lean formalization had passed by 17:27 UTC on Dec 27 in a run by MIT's Andrew Sutherland, with the central one still running.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "18,108",
-     "text": "Lean modules compiled with zero errors in a separate check by Michael Rubinstein at the University of Waterloo, as of Dec 28.",
-     "s": [
-      2,
-      3
-     ]
-    },
-    {
-     "stat": "$1M",
-     "text": "Millennium Prize has not been awarded. The Clay Institute requires publication, two years and broad acceptance by mathematicians.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Is the statement right",
-    "text": "Sutherland cautioned that passing checks shows the proof matches its formal statement, not that the statement captures the conjecture. OpenAI has not named the model, and no independent human validation has been reported.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Sutherland's checks of the Lean proof, Dec 27",
-    "data": [
-     [
-      "Checks passed",
-      70,
-      "70",
-      "main"
-     ],
-     [
-      "Checks in the run",
-      88,
-      "88",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Latin Times",
-     "kind": "Press",
-     "desc": "The claim, checks and prize rules, Dec 28",
-     "url": "https://www.latintimes.com/openai-claims-full-birch-swinnerton-dyer-proof-603553"
-    },
-    {
-     "name": "AI.info",
-     "kind": "Press",
-     "desc": "Waterloo check status, Dec 28",
-     "url": "https://ai.info/news/openai-strong-birch-swinnerton-dyer-claim"
-    },
-    {
-     "name": "GitHub (mrubinst)",
-     "kind": "Data",
-     "desc": "Independent Lean check repository",
-     "url": "https://github.com/mrubinst/openai-bsd-lean-check"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-30/openai-bsd-proof/"
-  },
-  {
-   "id": "bbva-agent-passwords",
-   "topic": "Agents",
-   "date": "Dec 25",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "BBVA will bar customers from giving AI agents their bank passwords from Feb 24",
-   "dek": "A big bank puts the risk of agent shopping on customers: if an outside agent pays with your login, you may be bound by it.",
-   "facts": [
-    {
-     "stat": "Feb 24",
-     "text": "2027 is when BBVA's new contract terms for customers in Spain take effect. Customers are being notified now.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "Liable",
-     "text": "is what customers who share credentials with AI tools would be for the resulting transactions. BBVA says it will not answer for outside agents' decisions, actions or errors.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "2 months",
-     "text": "is how long customers who object have to cancel their agreement. Silence counts as acceptance.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Not a ban on AI",
-    "text": "The rule covers passwords, not AI use in general. BBVA has signaled it may offer approved access channels for some AI models later, but has not said when.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "What the new terms bar",
-    "zone": "Barred from Feb 24, 2027",
-    "nodes": [
-     "Customer password",
-     "Outside AI agent"
-    ],
-    "target": "BBVA app",
-    "target_sub": "user liable"
-   },
-   "sources": [
-    {
-     "name": "Crypto Briefing",
-     "kind": "Press",
-     "desc": "BBVA's new contract terms, Dec 26",
-     "url": "https://cryptobriefing.com/bbva-bans-sharing-passwords-ai-agents/"
-    },
-    {
-     "name": "Superpower Daily",
-     "kind": "Press",
-     "desc": "Terms and cancel window, via TNW and Europa Press",
-     "url": "https://superpowerdaily.com/posts/bbva-will-bar-customers-from-sharing-banking-passwords-with-outside-ai-agents"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-30/bbva-agent-passwords/"
-  },
-  {
-   "id": "vc-mega-rounds-410b",
-   "topic": "Money",
-   "date": "Dec 26",
-   "tier": "ok",
-   "evidence": "S&P data, via press",
-   "disclosure": true,
-   "headline": "Venture rounds of $1B or more hit a record $410B in 2026, led by AI, S&P Global says",
-   "dek": "That is more than double 2025. OpenAI and Anthropic alone took about 46% of the money, so the record rests on very few companies.",
-   "facts": [
-    {
-     "stat": "$410B",
-     "text": "was raised in 82 rounds of $1B or more through Nov 30, against $179B in 46 rounds in all of 2025.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$241B",
-     "text": "came in just six rounds of $10B or more, about 59% of the total.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "67%",
-     "text": "of the money, $273B across 27 rounds, went to AI model and software companies. AI infrastructure was second at $55B.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$187B",
-     "text": "went to two companies: $122B to OpenAI and $65B to Anthropic (derived: sum of the two).",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Through November only",
-    "text": "The tally stops at Nov 30, so December rounds are missing. These figures come from a news agency's account of the S&P Global Market Intelligence report.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Venture rounds of $1B or more, total raised",
-    "data": [
-     [
-      "2025",
-      179.14,
-      "$179B",
-      "ctx"
-     ],
-     [
-      "2026",
-      410.24,
-      "$410B",
-      "main"
-     ]
-    ],
-    "note": "2026 runs through Nov 30."
-   },
-   "sources": [
-    {
-     "name": "The Tribune (ANI)",
-     "kind": "Press",
-     "desc": "S&P Global mega-round figures, Dec 26",
-     "url": "https://www.tribuneindia.com/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-30/vc-mega-rounds-410b/"
+   "url": "https://receiptswire.com/e/2026-12-31/china-ai-law/"
   }
  ],
  "brief": [
+  {
+   "id": "google-gemini-code-theft",
+   "kick": "Models",
+   "big": "2",
+   "line": "Gemini 4 models whose code an attacker copied from a Google test environment, Alphabet told the SEC."
+  },
   {
    "id": "openai-q4-burn",
    "kick": "Money",
@@ -907,25 +912,19 @@
    "id": "senate-chip-bills",
    "kick": "Chips",
    "big": "Jan 1",
-   "line": "The chip export bill becomes law without Trump's signature, banning Blackwell sales to China."
+   "line": "The chip export bill becomes law tomorrow without Trump's signature, banning Blackwell sales to China."
   },
   {
-   "id": "oracle-jalapeno-loan",
+   "id": "memory-stocks-q4",
    "kick": "Chips",
-   "big": "$15.7B",
-   "line": "Broadcom's reported loan to Oracle to buy OpenAI's custom chips."
+   "big": "-37%",
+   "line": "SK hynix's fourth-quarter share drop, its worst since 2008, as memory prices near a peak."
   },
   {
-   "id": "megaspeed-charged",
-   "kick": "Chips",
-   "big": "576",
-   "line": "Nvidia-chip servers at the center of Singapore's charges against Megaspeed."
-  },
-  {
-   "id": "anthropic-device-test",
+   "id": "spacex-claude-grok",
    "kick": "Models",
-   "big": "<10%",
-   "line": "Share of Claude Desktop individual accounts in a device-check test Anthropic has now ended."
+   "big": "100,000",
+   "line": "Claude coding examples one SpaceX project collected to train Grok, the NYT reports."
   }
  ],
  "coming": [
@@ -940,6 +939,12 @@
    "Jan 1",
    "The chip export bill becomes law",
    "senate-chip-bills"
+  ],
+  [
+   "Thu",
+   "Jan 7",
+   "AWS raises its B200 Capacity Block price 10%",
+   "aws-b200-price"
   ]
  ]
 }
