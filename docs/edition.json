@@ -1,93 +1,233 @@
 {
- "date": "2026-12-31",
- "published_at": "2026-12-31T05:59-06:00",
- "url": "https://receiptswire.com/e/2026-12-31/",
+ "date": "2027-01-01",
+ "published_at": "2027-01-01T05:47-06:00",
+ "url": "https://receiptswire.com/e/2027-01-01/",
  "stories": [
   {
-   "id": "google-gemini-code-theft",
+   "id": "ai-crypto-p256",
    "topic": "Models",
-   "date": "Dec 29",
+   "date": "Dec 30",
    "tier": "ok",
-   "evidence": "SEC filing",
-   "headline": "An attacker copied code for two Gemini 4 models from a Google test environment, Alphabet says",
-   "dek": "Alphabet filed it as a material cyber incident. Model code is among the most valuable assets an AI lab holds.",
+   "evidence": "Government, via press",
+   "headline": "Five US agencies name encryption at risk from AI lab findings, including P-256 and Ed25519",
+   "dek": "P-256 secures much of the web's HTTPS traffic, so browsers, VPNs and SSH keys now face a fast migration.",
    "facts": [
     {
-     "stat": "Dec 24-25",
-     "text": "is when the intrusion into a standalone cloud testing environment hosting Gemini models took place, per Alphabet's 8-K filing.",
+     "stat": "5",
+     "text": "agencies signed the Dec 30 joint statement: NSA, CISA, NIST, the Office of the Director of National Intelligence and the Office of the National Cyber Director.",
      "s": [
       1
      ]
     },
     {
-     "stat": "2 models",
-     "text": "had code copied: versions of Gemini 4 Hydrogen and Gemini 4 Carbon, both already widely available. The attacker used a flaw involving an employee credential.",
+     "stat": "4",
+     "text": "families of public-key cryptography are named, with DSA, deprecated Diffie-Hellman groups and pairing-based curves to be mitigated immediately, and prime-field curves other than P-384 or P-521 to be replaced quickly.",
      "s": [
       1
      ]
     },
     {
-     "stat": "Nov 10",
-     "text": "is when Carbon became broadly available; Hydrogen was introduced on Nov 12, so both were about six weeks old (derived: days to Dec 24).",
+     "stat": "43%",
+     "text": "of 100 million certificates issued in April and May carried P-256 keys, per Bitsight. Chrome and Edge plan to change default trust by March 2027; Windows drops P-256 roots in February.",
      "s": [
-      3
+      2
      ]
     },
     {
-     "stat": "No signs",
-     "text": "of model tampering, insider involvement or access to customer, user or training data, and no sign other models were reached, including unreleased ones, Google says.",
+     "stat": "Dec 2",
+     "text": "is when a first statement said frontier AI labs had disclosed discoveries affecting some cryptography. OpenAI and Anthropic said their unreleased models found the weaknesses.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "How broken",
+    "text": "Officials gave no technical details and did not say whether adversaries could reproduce the attacks. The statement sets no calendar deadline for most curves.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "units",
+    "k": 43,
+    "big": "43%",
+    "label": "of 100M certificates issued in April-May used P-256 keys"
+   },
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "kind": "Press",
+     "desc": "Agencies' Dec 30 joint statement",
+     "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/"
+    },
+    {
+     "name": "SecurityWeek",
+     "kind": "Press",
+     "desc": "Lab confirmations and browser plans",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/amp/"
+    }
+   ],
+   "disclosure": true,
+   "url": "https://receiptswire.com/e/2027-01-01/ai-crypto-p256/"
+  },
+  {
+   "id": "state-cyber-emergencies",
+   "topic": "Models",
+   "date": "Dec 30",
+   "tier": "ok",
+   "evidence": "State officials, via press",
+   "headline": "Wyoming is the fourth state to declare a cyber emergency in December as attacks hit 25+ states",
+   "dek": "State officials say AI likely sped up the attacks, a sign that AI-assisted hacking is now hitting public services.",
+   "facts": [
+    {
+     "stat": "4th",
+     "text": "state to declare an emergency over this wave, after Maryland, Missouri and Kansas. Governor Mark Gordon signed the order on Dec 28.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "25+",
+     "text": "states have seen similar attacks, Wyoming's CIO Jeff Clines said.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5",
+     "text": "National Guard members are helping with the response, alongside CISA. Systems at the Governor's Office, Health Department and Secretary of State were taken offline.",
      "s": [
       1
      ]
     }
    ],
    "open": {
-    "label": "How much was taken",
-    "text": "Google has not said which vulnerability was exploited, how much code was copied, or whether model weights were part of it.",
+    "label": "AI role not proven",
+    "text": "Clines said the speed of the attacks suggests AI was used, but no one has shown it. Officials have not said what data was taken or how many people are affected.",
     "s": [
-     2,
-     3
+     1
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "Days each model had been out when the intrusion began (derived from launch dates)",
+    "title": "US states in the December attack wave",
     "data": [
      [
-      "Gemini 4 Carbon, available Nov 10",
-      44,
-      "44 days",
-      "main"
+      "Hit by similar attacks",
+      25,
+      "25+",
+      "ctx"
      ],
      [
-      "Gemini 4 Hydrogen, introduced Nov 12",
-      42,
-      "42 days",
+      "Declared an emergency",
+      4,
+      "4",
       "main"
      ]
     ]
    },
    "sources": [
     {
-     "name": "Alphabet 8-K",
-     "kind": "Filing",
-     "desc": "Item 1.05 cyber incident report, Dec 29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
-    },
-    {
-     "name": "BleepingComputer",
+     "name": "SecurityWeek",
      "kind": "Press",
-     "desc": "Google confirms Gemini code theft, Dec 29",
-     "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
-    },
-    {
-     "name": "Unite.AI",
-     "kind": "Press",
-     "desc": "Timeline of the disclosure",
-     "url": "https://unite.ai/google-discloses-gemini-4-code-theft-from-cloud-testing-environment"
+     "desc": "Wyoming emergency order, Dec 30",
+     "url": "https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-31/google-gemini-code-theft/"
+   "url": "https://receiptswire.com/e/2027-01-01/state-cyber-emergencies/"
+  },
+  {
+   "id": "senate-chip-bills",
+   "topic": "Chips",
+   "date": "Dec 28",
+   "tier": "ok",
+   "evidence": "President, via press",
+   "headline": "Chip export bill passed 331-0 becomes law today without Trump's signature",
+   "dek": "It bans Nvidia Blackwell sales to China and requires location checks on exported chips. Beijing promises countermeasures.",
+   "facts": [
+    {
+     "stat": "Jan 1",
+     "text": "is when the bill becomes law, AP reports. Trump said Sunday he would neither sign nor veto it, after telling NBC days earlier that he would sign.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "331-0",
+     "text": "was the House vote on Dec 21, after the Senate passed the bill unanimously.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "stat": "$1.2M",
+     "text": "is the new top penalty for export violations, up from $300,000.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "stat": "Blackwell",
+     "text": "chips can no longer be sold to China, and exported advanced chips must carry location verification or other safeguards against diversion.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "What China does",
+    "text": "China's foreign ministry said it will respond with resolute countermeasures if the measures are fully enforced, but named none. Trump said a planned large Chinese farm purchase is now dead. The National counts three separate chip bills in the package.",
+    "s": [
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Top penalty per export violation",
+    "data": [
+     [
+      "Before the bill",
+      300,
+      "$300K",
+      "ctx"
+     ],
+     [
+      "Under the bill",
+      1200,
+      "$1.2M",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "AP (Washington Times)",
+     "kind": "Press",
+     "desc": "Trump lets the bill become law Jan 1, Dec 27",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+    },
+    {
+     "name": "The National",
+     "kind": "Press",
+     "desc": "China's response and Trump's farm post, Dec 28",
+     "url": "https://thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan"
+    },
+    {
+     "name": "Al Jazeera",
+     "kind": "Press",
+     "desc": "What the bill does, Dec 25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "name": "ABC News",
+     "kind": "Press",
+     "desc": "House vote and chip tiers, Dec 21",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-01/senate-chip-bills/"
   },
   {
    "id": "openai-q4-burn",
@@ -176,98 +316,393 @@
      "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-31/openai-q4-burn/"
+   "url": "https://receiptswire.com/e/2027-01-01/openai-q4-burn/"
   },
   {
-   "id": "senate-chip-bills",
-   "topic": "Chips",
-   "date": "Dec 28",
+   "id": "google-gemini-code-theft",
+   "topic": "Models",
+   "date": "Dec 29",
    "tier": "ok",
-   "evidence": "President, via press",
-   "headline": "Chip export bill passed 331-0 becomes law Jan 1 without Trump's signature",
-   "dek": "It bans Nvidia Blackwell sales to China and requires location checks on exported chips. Beijing promises countermeasures.",
+   "evidence": "SEC filing",
+   "headline": "An attacker copied code for two Gemini 4 models from a Google test environment, Alphabet says",
+   "dek": "Alphabet filed it as a material cyber incident. Model code is among the most valuable assets an AI lab holds.",
    "facts": [
     {
-     "stat": "Jan 1",
-     "text": "is when the bill becomes law, AP reports. Trump said Sunday he would neither sign nor veto it, after telling NBC days earlier that he would sign.",
+     "stat": "Dec 24-25",
+     "text": "is when the intrusion into a standalone cloud testing environment hosting Gemini models took place, per Alphabet's 8-K filing.",
      "s": [
       1
      ]
     },
     {
-     "stat": "331-0",
-     "text": "was the House vote on Dec 21, after the Senate passed the bill unanimously.",
+     "stat": "2 models",
+     "text": "had code copied: versions of Gemini 4 Hydrogen and Gemini 4 Carbon, both already widely available. The attacker used a flaw involving an employee credential.",
      "s": [
-      4
+      1
      ]
     },
     {
-     "stat": "$1.2M",
-     "text": "is the new top penalty for export violations, up from $300,000.",
+     "stat": "Nov 10",
+     "text": "is when Carbon became broadly available; Hydrogen was introduced on Nov 12, so both were about six weeks old (derived: days to Dec 24).",
      "s": [
       3
      ]
     },
     {
-     "stat": "Blackwell",
-     "text": "chips can no longer be sold to China, and exported advanced chips must carry location verification or other safeguards against diversion.",
+     "stat": "No signs",
+     "text": "of model tampering, insider involvement or access to customer, user or training data, and no sign other models were reached, including unreleased ones, Google says.",
      "s": [
       1
      ]
     }
    ],
    "open": {
-    "label": "What China does",
-    "text": "China's foreign ministry said it will respond with resolute countermeasures if the measures are fully enforced, but named none. Trump said a planned large Chinese farm purchase is now dead. The National counts three separate chip bills in the package.",
+    "label": "How much was taken",
+    "text": "Google has not said which vulnerability was exploited, how much code was copied, or whether model weights were part of it.",
     "s": [
-     2
+     2,
+     3
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "Top penalty per export violation",
+    "title": "Days each model had been out when the intrusion began (derived from launch dates)",
     "data": [
      [
-      "Before the bill",
-      300,
-      "$300K",
-      "ctx"
+      "Gemini 4 Carbon, available Nov 10",
+      44,
+      "44 days",
+      "main"
      ],
      [
-      "Under the bill",
-      1200,
-      "$1.2M",
+      "Gemini 4 Hydrogen, introduced Nov 12",
+      42,
+      "42 days",
       "main"
      ]
     ]
    },
    "sources": [
     {
-     "name": "AP (Washington Times)",
-     "kind": "Press",
-     "desc": "Trump lets the bill become law Jan 1, Dec 27",
-     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+     "name": "Alphabet 8-K",
+     "kind": "Filing",
+     "desc": "Item 1.05 cyber incident report, Dec 29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
     },
     {
-     "name": "The National",
+     "name": "BleepingComputer",
      "kind": "Press",
-     "desc": "China's response and Trump's farm post, Dec 28",
-     "url": "https://thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan"
+     "desc": "Google confirms Gemini code theft, Dec 29",
+     "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
     },
     {
-     "name": "Al Jazeera",
+     "name": "Unite.AI",
      "kind": "Press",
-     "desc": "What the bill does, Dec 25",
-     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
-    },
-    {
-     "name": "ABC News",
-     "kind": "Press",
-     "desc": "House vote and chip tiers, Dec 21",
-     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+     "desc": "Timeline of the disclosure",
+     "url": "https://unite.ai/google-discloses-gemini-4-code-theft-from-cloud-testing-environment"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-31/senate-chip-bills/"
+   "url": "https://receiptswire.com/e/2027-01-01/google-gemini-code-theft/"
+  },
+  {
+   "id": "claude-umber-finch",
+   "topic": "Models",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Company + press",
+   "disclosure": true,
+   "headline": "Anthropic ran an undisclosed device-check test in Claude's desktop app and has now pulled it",
+   "dek": "It ran on consumer accounts without notice, which undercuts Anthropic's pitch that it is the privacy-minded AI lab.",
+   "facts": [
+    {
+     "stat": "<10%",
+     "text": "of Free, Pro, Max and Ultra desktop accounts got the test from Dec 15 to 27, Anthropic says. Team, Enterprise and API users were excluded.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "153",
+     "text": "system queries were available to the module in one offline test, covering device IDs, disk encryption and antivirus status; one live session made 26.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "Counts",
+     "text": "of keystrokes, clicks and scrolls inside Claude were collected in five-second windows, not their content, an Anthropic staff member said.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "What was kept",
+    "text": "Anthropic says it is deleting the data and that the code was broader than the test needed. Axios could not tell whose computers were checked or what was received.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "System queries by the Umber Finch module",
+    "data": [
+     [
+      "Possible, offline test",
+      153,
+      "153",
+      "ctx"
+     ],
+     [
+      "Made, one live session",
+      26,
+      "26",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Axios",
+     "kind": "Press",
+     "desc": "Discovery and Anthropic's response, Dec 29",
+     "url": "https://axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+    },
+    {
+     "name": "Business Today",
+     "kind": "Press",
+     "desc": "Test scope and technical analysis, Dec 29",
+     "url": "https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-01/claude-umber-finch/"
+  },
+  {
+   "id": "grok-5-beta",
+   "topic": "Models",
+   "date": "Dec 31",
+   "tier": "ok",
+   "evidence": "Company",
+   "headline": "SpaceX opens a Grok 5 beta at $2 per million input tokens, half off during the beta",
+   "dek": "SpaceX claims near-frontier results at a low price, but every benchmark so far comes from SpaceX itself.",
+   "facts": [
+    {
+     "stat": "$2 / $6",
+     "text": "per million input and output tokens is the list API price, with 50% off during the beta.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "220,000",
+     "text": "Nvidia GPUs trained the 1.8-trillion-parameter model in 11 days, SpaceX says.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "3rd",
+     "text": "of four named models on SpaceX's own Intelligence Index chart, five points behind Claude Opus 5.6.",
+     "s": [
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "No independent test",
+    "text": "No third-party benchmark run of Grok 5 was found. SpaceX's engineering tests are private, and a fuller model card is promised but not out.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Grok 5 API price, $ per million tokens",
+    "data": [
+     [
+      "Output, list",
+      6,
+      "$6",
+      "ctx"
+     ],
+     [
+      "Output, beta",
+      3,
+      "$3",
+      "main"
+     ],
+     [
+      "Input, list",
+      2,
+      "$2",
+      "ctx"
+     ],
+     [
+      "Input, beta",
+      1,
+      "$1",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "kind": "Press",
+     "desc": "Launch details and company benchmarks, Dec 31",
+     "url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/"
+    },
+    {
+     "name": "ExplainX",
+     "kind": "Press",
+     "desc": "Claimed vs verified results, Dec 31",
+     "url": "https://explainx.ai/blog/grok-5-beta-ultra-60-intelligence-index-tesla-spacex-benchmarks-claimed-vs-verified-december-2026"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-01/grok-5-beta/"
+  },
+  {
+   "id": "ny-raise-act",
+   "topic": "Models",
+   "date": "Jan 1",
+   "tier": "ok",
+   "evidence": "Statute, via law firm",
+   "headline": "New York's RAISE Act takes effect today, requiring 72-hour reports of frontier AI incidents",
+   "dek": "The biggest AI labs now answer to a New York regulator, with fines of up to $3M for repeat violations.",
+   "facts": [
+    {
+     "stat": "72 hours",
+     "text": "is the deadline to report a critical safety incident to a new office in the state's Department of Financial Services, against 15 days under California's law.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$500M",
+     "text": "in annual revenue, plus training above 10^26 operations, makes a large frontier developer that must publish a safety framework and file quarterly risk summaries.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$3M",
+     "text": "is the top fine for repeat violations, enforced by the Attorney General. A first violation can cost up to $1M.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Rules to come",
+    "text": "The new office at the Department of Financial Services has rulemaking power, so how incidents are defined and policed is still to be set. Its first report is due from January 2028.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Deadline to report a critical AI incident, hours",
+    "data": [
+     [
+      "California",
+      360,
+      "15 days",
+      "ctx"
+     ],
+     [
+      "New York",
+      72,
+      "72 hours",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "Wiley Rein",
+     "kind": "Press",
+     "desc": "Summary of the final RAISE Act",
+     "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-01/ny-raise-act/"
+  },
+  {
+   "id": "spacex-claude-grok",
+   "topic": "Models",
+   "date": "Dec 30",
+   "tier": "warn",
+   "evidence": "Press report",
+   "disclosure": true,
+   "headline": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year, NYT reports",
+   "dek": "Training on a rival's outputs breaks most AI terms of use. The two firms are also tied by a large compute rental deal.",
+   "facts": [
+    {
+     "stat": "1M",
+     "text": "Claude coding examples was the goal of one project, which stopped at 100,000, the Times reported, citing more than a dozen current and former employees.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Oct",
+     "text": "is when SpaceX launched Grok Bot, which routed some tasks to outside models like Claude. Anthropic raised concerns, and access was cut in November.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "stat": "$3B",
+     "text": "a month is what Anthropic is reportedly expected to pay SpaceX to rent computing power in its data centers.",
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "open": {
+    "label": "Disputed",
+    "text": "Musk wrote that SpaceX cut Anthropic off, not the reverse, and called Claude's share of Grok training microscopic. He did not deny the use. Anthropic declined to comment.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Claude coding examples in one project",
+    "data": [
+     [
+      "Target",
+      1000000,
+      "1,000,000",
+      "ctx"
+     ],
+     [
+      "Collected before it stopped",
+      100000,
+      "100,000",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "kind": "Press",
+     "desc": "NYT findings and Musk's response, Dec 30",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+    },
+    {
+     "name": "Forbes",
+     "kind": "Press",
+     "desc": "How the use was detected and cut off, Dec 30",
+     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-01/spacex-claude-grok/"
   },
   {
    "id": "memory-stocks-q4",
@@ -346,208 +781,73 @@
      "url": "https://www.techtimes.com/articles/333180/20261230/samsung-sk-hynix-stocks-sink-34-37-fourth-quarter-analysts-forecast-memory-price-peak.htm"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-31/memory-stocks-q4/"
+   "url": "https://receiptswire.com/e/2027-01-01/memory-stocks-q4/"
   },
   {
-   "id": "spacex-claude-grok",
-   "topic": "Models",
-   "date": "Dec 30",
-   "tier": "warn",
-   "evidence": "Press report",
-   "disclosure": true,
-   "headline": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year, NYT reports",
-   "dek": "Training on a rival's outputs breaks most AI terms of use. The two firms are also tied by a large compute rental deal.",
+   "id": "agent-crypto-payments-q3",
+   "topic": "Agents",
+   "date": "Dec 29",
+   "tier": "ok",
+   "evidence": "Allium data, via press",
+   "headline": "AI agents made 68.3M crypto payments in Q3, worth $3.7M in total, about 5 cents each",
+   "dek": "Agent payments are growing in number but not in money: so far they pay for tiny things like API calls, not shopping.",
    "facts": [
     {
-     "stat": "1M",
-     "text": "Claude coding examples was the goal of one project, which stopped at 100,000, the Times reported, citing more than a dozen current and former employees.",
+     "stat": "68.3M",
+     "text": "blockchain payments were made by AI agents in July to September, double the prior quarter, per analytics firm Allium.",
      "s": [
       1
      ]
     },
     {
-     "stat": "Oct",
-     "text": "is when SpaceX launched Grok Bot, which routed some tasks to outside models like Claude. Anthropic raised concerns, and access was cut in November.",
+     "stat": "$3.7M",
+     "text": "was their total value, down from the previous quarter.",
      "s": [
-      2
+      1
      ]
     },
     {
-     "stat": "$3B",
-     "text": "a month is what Anthropic is reportedly expected to pay SpaceX to rent computing power in its data centers.",
+     "stat": "5 cents",
+     "text": "was the average payment, over rails such as x402 and the Machine Payments Protocol.",
      "s": [
-      1,
-      2
+      1
      ]
     }
    ],
    "open": {
-    "label": "Disputed",
-    "text": "Musk wrote that SpaceX cut Anthropic off, not the reverse, and called Claude's share of Grok training microscopic. He did not deny the use. Anthropic declined to comment.",
+    "label": "What counts",
+    "text": "The tally covers on-chain payments only, so agent purchases made with cards or wallets like Shop Pay are not in it.",
     "s": [
      1
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "Claude coding examples in one project",
+    "title": "Agent crypto payments, millions",
     "data": [
      [
-      "Target",
-      1000000,
-      "1,000,000",
-      "ctx"
+      "Q3 2026",
+      68.3,
+      "68.3M",
+      "main"
      ],
      [
-      "Collected before it stopped",
-      100000,
-      "100,000",
-      "main"
+      "Q2 2026, about half",
+      34.15,
+      "~34M",
+      "ctx"
      ]
     ]
    },
    "sources": [
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "NYT findings and Musk's response, Dec 30",
-     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
-    },
     {
      "name": "Forbes",
      "kind": "Press",
-     "desc": "How the use was detected and cut off, Dec 30",
-     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+     "desc": "Allium data on agent payments, Dec 29",
+     "url": "https://forbes.com/sites/murtuza-merchant/2026/12/29/ai-agents-made-68-million-crypto-payments-worth-pennies"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-31/spacex-claude-grok/"
-  },
-  {
-   "id": "oracle-jalapeno-loan",
-   "topic": "Chips",
-   "date": "Dec 29",
-   "tier": "warn",
-   "evidence": "Press + filing",
-   "headline": "Oracle is borrowing up to $15.7B from Broadcom to buy OpenAI's Jalapeño chips, report says",
-   "dek": "A chip designer lending a cloud firm money to buy its chips for one customer shows how the AI build-out is now financed.",
-   "facts": [
-    {
-     "stat": "$15.7B",
-     "text": "is the most Broadcom agreed to lend Oracle, The Information reported, citing people familiar with the matter.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "5.5%",
-     "text": "fixed interest, repayable over five years and secured by the equipment, are the terms Oracle disclosed this month for a supplier loan of that size, without naming the lender.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "Jalapeño",
-     "text": "is OpenAI's first custom AI chip, designed with Broadcom for inference and unveiled in June. Oracle would own the chips and lease capacity to OpenAI.",
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Lender not confirmed",
-    "text": "Oracle, Broadcom and OpenAI did not comment, and Reuters could not verify the report. Oracle's chip purchases could exceed the loan amount.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "How the reported financing works",
-    "zone": "Reported arrangement",
-    "nodes": [
-     "Broadcom lends",
-     "Oracle buys chips"
-    ],
-    "target": "OpenAI",
-    "target_sub": "leased back"
-   },
-   "sources": [
-    {
-     "name": "MarketScreener (Reuters)",
-     "kind": "Press",
-     "desc": "Reuters on The Information's report, Dec 29",
-     "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"
-    },
-    {
-     "name": "Investing.com",
-     "kind": "Press",
-     "desc": "Report and Oracle's disclosed loan terms, Dec 29",
-     "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-31/oracle-jalapeno-loan/"
-  },
-  {
-   "id": "house-ai-ceo-hearing",
-   "topic": "Models",
-   "date": "Dec 29",
-   "tier": "ok",
-   "evidence": "Committee, via press",
-   "disclosure": true,
-   "headline": "Five AI CEOs, including Altman, Amodei and Musk, will testify to a House committee on Feb 9",
-   "dek": "Democrats take the House on Jan 3 and want federal AI rules, so this hearing is the first test of whether laws follow.",
-   "facts": [
-    {
-     "stat": "5",
-     "text": "executives will appear: Dario Amodei of Anthropic, Sundar Pichai of Google, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Feb 9",
-     "text": "is the hearing date before the Energy and Commerce Committee, to be chaired by Rep. Frank Pallone of New Jersey.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "17",
-     "text": "states at least have had unemployment insurance systems hit by AI-fueled cyberattacks, AP reports.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Will rules follow",
-    "text": "Republicans and the White House have not shown the will to pass new AI laws, AP notes. A September accord between the labs and Trump mostly covers voluntary steps such as safety audits.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "Who testifies",
-    "zone": "Five CEOs, Feb 9",
-    "nodes": [
-     "Amodei, Altman",
-     "Musk, Zuckerberg",
-     "Pichai"
-    ],
-    "target": "House E&C",
-    "target_sub": "hearing"
-   },
-   "sources": [
-    {
-     "name": "AP (Washington Times)",
-     "kind": "Press",
-     "desc": "Hearing announcement and context, Dec 29",
-     "url": "https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-31/house-ai-ceo-hearing/"
+   "url": "https://receiptswire.com/e/2027-01-01/agent-crypto-payments-q3/"
   },
   {
    "id": "crs-ai-labor",
@@ -620,287 +920,27 @@
      "url": "https://legis1.com/news/ai-layoffs-crs-no-widespread-but-some-sectors"
     }
    ],
-   "url": "https://receiptswire.com/e/2026-12-31/crs-ai-labor/"
-  },
-  {
-   "id": "agent-crypto-payments-q3",
-   "topic": "Agents",
-   "date": "Dec 29",
-   "tier": "ok",
-   "evidence": "Allium data, via press",
-   "headline": "AI agents made 68.3M crypto payments in Q3, worth $3.7M in total, about 5 cents each",
-   "dek": "Agent payments are growing in number but not in money: so far they pay for tiny things like API calls, not shopping.",
-   "facts": [
-    {
-     "stat": "68.3M",
-     "text": "blockchain payments were made by AI agents in July to September, double the prior quarter, per analytics firm Allium.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$3.7M",
-     "text": "was their total value, down from the previous quarter.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "5 cents",
-     "text": "was the average payment, over rails such as x402 and the Machine Payments Protocol.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "What counts",
-    "text": "The tally covers on-chain payments only, so agent purchases made with cards or wallets like Shop Pay are not in it.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Agent crypto payments, millions",
-    "data": [
-     [
-      "Q3 2026",
-      68.3,
-      "68.3M",
-      "main"
-     ],
-     [
-      "Q2 2026, about half",
-      34.15,
-      "~34M",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Forbes",
-     "kind": "Press",
-     "desc": "Allium data on agent payments, Dec 29",
-     "url": "https://forbes.com/sites/murtuza-merchant/2026/12/29/ai-agents-made-68-million-crypto-payments-worth-pennies"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-31/agent-crypto-payments-q3/"
-  },
-  {
-   "id": "shopify-agent-rally",
-   "topic": "Agents",
-   "date": "Dec 29",
-   "tier": "ok",
-   "evidence": "Press + company",
-   "headline": "Shopify shares rose 45% since late November as investors bet on AI shopping agents",
-   "dek": "Earlier this year investors feared agents would cut out stores. Now they are treating agents as a new sales channel.",
-   "facts": [
-    {
-     "stat": "45%",
-     "text": "is Shopify's share gain since late November, to record highs, Bloomberg reported on Dec 29.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "2.6x",
-     "text": "was the year-over-year rise in AI-driven traffic to Shopify stores, management said on Nov 3.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "49.9%",
-     "text": "of US consumers used agentic or generative AI for shopping tasks in November, a PYMNTS survey found.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "No sales figure",
-    "text": "Shopify has not said how much of its sales AI agents drive. The 25% holiday sales growth reported for its merchants is for all channels.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "units",
-    "k": 50,
-    "big": "49.9%",
-    "label": "of consumers used AI for shopping tasks in November"
-   },
-   "sources": [
-    {
-     "name": "PYMNTS",
-     "kind": "Press",
-     "desc": "Bloomberg report and survey data, Dec 29",
-     "url": "https://pymnts.com/commerce/ecommerce/2026/shopify-shares-jump-45percent-in-a-month-as-merchants-win-ai-shopping-agent-sales"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-31/shopify-agent-rally/"
-  },
-  {
-   "id": "aws-b200-price",
-   "topic": "Chips",
-   "date": "Dec 29",
-   "tier": "warn",
-   "evidence": "Press report",
-   "headline": "AWS will raise its reserved B200 price 10% to $15.63 per GPU-hour on Jan 7",
-   "dek": "Renting AI chips keeps getting dearer at the biggest cloud, even as investors worry about too much capacity.",
-   "facts": [
-    {
-     "stat": "$15.63",
-     "text": "per GPU-hour is the new Capacity Block rate for Nvidia B200 instances from Jan 7, up from $14.21.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "5th",
-     "text": "increase since May 2025, when the rate was $8.14 per GPU-hour.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "$125",
-     "text": "an hour, roughly, is what one eight-GPU instance will cost, up from about $114. GovCloud rises about 6%; Mumbai and Hyderabad are exempt.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Discounts",
-    "text": "AWS also excludes Capacity Blocks launched from Dec 1 from customers' negotiated discounts, The Register reported. AWS has not commented on either change.",
-    "s": [
-     2
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "AWS B200 Capacity Block, $ per GPU-hour",
-    "data": [
-     [
-      "May 2025",
-      8.14,
-      "$8.14",
-      "ctx"
-     ],
-     [
-      "Now",
-      14.21,
-      "$14.21",
-      "ctx"
-     ],
-     [
-      "Jan 7",
-      15.63,
-      "$15.63",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Crypto Briefing",
-     "kind": "Press",
-     "desc": "AWS B200 price change, Dec 29",
-     "url": "https://cryptobriefing.com/amazon-raises-nvidia-b200-rental-price/"
-    },
-    {
-     "name": "The Next Web",
-     "kind": "Press",
-     "desc": "The Register on discount exclusion",
-     "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-31/aws-b200-price/"
-  },
-  {
-   "id": "china-ai-law",
-   "topic": "Models",
-   "date": "Dec 28",
-   "tier": "ok",
-   "evidence": "State media",
-   "headline": "China sends an 81-article AI law to its top legislature for a first reading",
-   "dek": "The draft sets tiered rules and legal liability for failing safety duties, covering how AI is built and used in China.",
-   "facts": [
-    {
-     "stat": "81 articles",
-     "text": "in six chapters make up the draft, submitted to the NPC Standing Committee on Monday, Dec 28, Xinhua reported.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Tiered",
-     "text": "rules would sort AI by category and risk, with a national coordination mechanism and safety checks across a system's whole life cycle.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Liability",
-     "text": "would apply to anyone who fails safety obligations, creates safety risks or causes serious consequences, and to acts that threaten AI system security.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "Dec 28-31",
-     "text": "is the length of the legislative session reviewing the draft in Beijing.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "Penalties not public",
-    "text": "Reports describe liability but not fines or other penalties. A first reading is an early step, and the draft needs further review before it can become law.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "diagram",
-    "title": "What the draft covers",
-    "zone": "Draft law: 81 articles",
-    "nodes": [
-     "Development",
-     "Safety governance",
-     "Legal liability"
-    ],
-    "target": "NPCSC",
-    "target_sub": "1st reading"
-   },
-   "sources": [
-    {
-     "name": "Investing.com (Yahoo)",
-     "kind": "Press",
-     "desc": "Xinhua report on the draft, Dec 28",
-     "url": "https://www.yahoo.com/news/world/articles/china-submits-draft-ai-law-072008550.html"
-    },
-    {
-     "name": "AI.info",
-     "kind": "Press",
-     "desc": "Session dates and provisions, Dec 28",
-     "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2026-12-31/china-ai-law/"
+   "url": "https://receiptswire.com/e/2027-01-01/crs-ai-labor/"
   }
  ],
  "brief": [
   {
-   "id": "google-gemini-code-theft",
+   "id": "ai-crypto-p256",
    "kick": "Models",
-   "big": "2",
-   "line": "Gemini 4 models whose code an attacker copied from a Google test environment, Alphabet told the SEC."
+   "big": "43%",
+   "line": "Share of new certificates using P-256, a curve US agencies now say AI lab findings put at risk."
+  },
+  {
+   "id": "state-cyber-emergencies",
+   "kick": "Models",
+   "big": "25+",
+   "line": "States hit by December's cyberattacks; Wyoming is the fourth to declare an emergency."
+  },
+  {
+   "id": "senate-chip-bills",
+   "kick": "Chips",
+   "big": "Jan 1",
+   "line": "The chip export bill becomes law today without Trump's signature, banning Blackwell sales to China."
   },
   {
    "id": "openai-q4-burn",
@@ -909,42 +949,11 @@
    "line": "Cash OpenAI burned last quarter while trailing its Q4 revenue targets, the FT reports."
   },
   {
-   "id": "senate-chip-bills",
-   "kick": "Chips",
-   "big": "Jan 1",
-   "line": "The chip export bill becomes law tomorrow without Trump's signature, banning Blackwell sales to China."
-  },
-  {
-   "id": "memory-stocks-q4",
-   "kick": "Chips",
-   "big": "-37%",
-   "line": "SK hynix's fourth-quarter share drop, its worst since 2008, as memory prices near a peak."
-  },
-  {
-   "id": "spacex-claude-grok",
+   "id": "grok-5-beta",
    "kick": "Models",
-   "big": "100,000",
-   "line": "Claude coding examples one SpaceX project collected to train Grok, the NYT reports."
+   "big": "$2",
+   "line": "Grok 5's list price per million input tokens, half off in a beta with only SpaceX's own benchmarks."
   }
  ],
- "coming": [
-  [
-   "Thu",
-   "Dec 31",
-   "China's legislative session reviewing the draft AI law ends",
-   "china-ai-law"
-  ],
-  [
-   "Fri",
-   "Jan 1",
-   "The chip export bill becomes law",
-   "senate-chip-bills"
-  ],
-  [
-   "Thu",
-   "Jan 7",
-   "AWS raises its B200 Capacity Block price 10%",
-   "aws-b200-price"
-  ]
- ]
+ "coming": []
 }
