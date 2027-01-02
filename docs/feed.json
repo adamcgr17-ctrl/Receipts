@@ -8,6 +8,150 @@
  "favicon": "https://receiptswire.com/icon-32.png",
  "items": [
   {
+   "id": "https://receiptswire.com/e/2027-01-02/european-bank-outages/",
+   "url": "https://receiptswire.com/e/2027-01-02/european-bank-outages/",
+   "title": "At least 18 European banks in six countries cut online services as cyberattacks surge",
+   "summary": "Italy blames AI for a tenfold rise in attacks, and a shutdown of shared bank IT shows how one vendor can take hundreds of banks offline.",
+   "content_html": "<p>Italy blames AI for a tenfold rise in attacks, and a shutdown of shared bank IT shows how one vendor can take hundreds of banks offline.</p><ul><li><b>18+</b> banks in the Netherlands, Italy, Malta, Germany, France and Belgium restricted online services over two weeks, some after breaches and some as a precaution.</li><li><b>223</b> Italian banks rely on CSE for IT. CSE blocked about five million customers and paused online services until 7 a.m. on Monday, Jan 4.</li><li><b>1,422</b> cyber incidents hit Italy from Oct 1 to Dec 28, against 137 in the same period of 2025. The Italian government says AI is driving the surge.</li><li><b>90</b> cyber incidents were reported to the ECB by banks in 2026, twice the prior year, an ECB supervisor said.</li></ul><p>Sources:</p><ol><li><a href=\"https://therecord.media/european-banks-shut-online-services-amid-ai-fears\">The Record</a>: Bank restrictions across Europe, Dec 31 (Press)</li><li><a href=\"https://newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139\">Newsweek</a>: CSE shutdown times and CEO comments, Dec 31 (Press)</li></ol><p>Confidence: Banks + government, via press</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/european-bank-outages.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/ai-crypto-p256/",
+   "url": "https://receiptswire.com/e/2027-01-02/ai-crypto-p256/",
+   "title": "Five US agencies name encryption at risk from AI lab findings, including P-256 and Ed25519",
+   "summary": "P-256 secures much of the web's HTTPS traffic, so browsers, VPNs and SSH keys now face a fast migration.",
+   "content_html": "<p>P-256 secures much of the web&#x27;s HTTPS traffic, so browsers, VPNs and SSH keys now face a fast migration.</p><ul><li><b>5</b> agencies signed the Dec 30 joint statement: NSA, CISA, NIST, the Office of the Director of National Intelligence and the Office of the National Cyber Director.</li><li><b>4</b> families of public-key cryptography are named, with DSA, deprecated Diffie-Hellman groups and pairing-based curves to be mitigated immediately, and prime-field curves other than P-384 or P-521 to be replaced quickly.</li><li><b>43%</b> of 100 million certificates issued in April and May carried P-256 keys, per Bitsight. Chrome and Edge plan to change default trust by March 2027; Windows drops P-256 roots in February.</li><li><b>Dec 2</b> is when a first statement said frontier AI labs had disclosed discoveries affecting some cryptography. OpenAI and Anthropic said their unreleased models found the weaknesses.</li></ul><p>Sources:</p><ol><li><a href=\"https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/\">SiliconANGLE</a>: Agencies&#x27; Dec 30 joint statement (Press)</li><li><a href=\"https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/amp/\">SecurityWeek</a>: Lab confirmations and browser plans (Press)</li></ol><p>Confidence: Government, via press</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/ai-crypto-p256.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/claude-umber-finch/",
+   "url": "https://receiptswire.com/e/2027-01-02/claude-umber-finch/",
+   "title": "Claude apps sent chat titles to a fraud vendor since 2024, Anthropic admits, as users sue",
+   "summary": "Two privacy lapses in a week, plus a proposed class action, test Anthropic's claim to be the privacy-minded AI lab.",
+   "content_html": "<p>Two privacy lapses in a week, plus a proposed class action, test Anthropic&#x27;s claim to be the privacy-minded AI lab.</p><ul><li><b>Jun 2024</b> is when Claude apps began sending chat, project and artifact titles to Sift, a fraud-prevention vendor. It ran to December 2026; full conversations were not sent.</li><li><b>11</b> claims, including invasion of privacy and fraudulent concealment, are in a proposed class action two subscribers filed Dec 30 in federal court in San Francisco over the hidden device check.</li><li><b>&lt;10%</b> of Free, Pro, Max and Ultra desktop accounts got that device check from Dec 15 to 27, Anthropic says. It is deleting the data.</li><li><b>1.260709</b> is the phone app version that stops the Sift sharing. Anthropic apologized, says it is still fixing the problem and is auditing what it shares with all suppliers.</li></ul><p>Sources:</p><ol><li><a href=\"https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy\">The Next Web</a>: Sift disclosure and Anthropic&#x27;s apology, Jan 1 (Press)</li><li><a href=\"https://digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit\">Digital Trends</a>: Class action filing, Dec 31 (Press)</li><li><a href=\"https://axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool\">Axios</a>: Device-check discovery and response, Dec 29 (Press)</li></ol><p>Confidence: Company + press</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/claude-umber-finch.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/senate-chip-bills/",
+   "url": "https://receiptswire.com/e/2027-01-02/senate-chip-bills/",
+   "title": "Chip export bill passed 331-0 was set to become law Jan 1 without Trump's signature",
+   "summary": "It bans Nvidia Blackwell sales to China and requires location checks on exported chips. Beijing promises countermeasures.",
+   "content_html": "<p>It bans Nvidia Blackwell sales to China and requires location checks on exported chips. Beijing promises countermeasures.</p><ul><li><b>Jan 1</b> is when the bill was set to become law, AP reported. Trump said he would neither sign nor veto it, after telling NBC days earlier that he would sign.</li><li><b>331-0</b> was the House vote on Dec 21, after the Senate passed the bill unanimously.</li><li><b>$1.2M</b> is the new top penalty for export violations, up from $300,000.</li><li><b>Blackwell</b> chips can no longer be sold to China, and exported advanced chips must carry location verification or other safeguards against diversion.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/\">AP (Washington Times)</a>: Trump lets the bill become law Jan 1, Dec 27 (Press)</li><li><a href=\"https://thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan\">The National</a>: China&#x27;s response and Trump&#x27;s farm post, Dec 28 (Press)</li><li><a href=\"https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know\">Al Jazeera</a>: What the bill does, Dec 25 (Press)</li><li><a href=\"https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252\">ABC News</a>: House vote and chip tiers, Dec 21 (Press)</li></ol><p>Confidence: President, via press</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/senate-chip-bills.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/us-vc-record-2026/",
+   "url": "https://receiptswire.com/e/2027-01-02/us-vc-record-2026/",
+   "title": "US startups raised a record $618.5B in 2026, PitchBook's first count shows",
+   "summary": "AI drove the year, so the pace of frontier-lab rounds now sets the health of the whole venture market.",
+   "content_html": "<p>AI drove the year, so the pace of frontier-lab rounds now sets the health of the whole venture market.</p><ul><li><b>$618.5B</b> was US venture deal value in 2026, a record, while deal count was the second-highest ever, per PitchBook&#x27;s preliminary data.</li><li><b>$149.9B</b> was global deal value in Q4, down 19.5% from Q3. The US share was $96.9B, down 4.2%.</li><li><b>$10B</b> for Blue Origin was Q4&#x27;s largest round worldwide, ahead of Isomorphic Labs at $5B and Databricks at $4B.</li></ul><p>Sources:</p><ol><li><a href=\"https://pitchbook.com/news/reports/q4-2026-global-vc-first-look\">PitchBook</a>: Q4 2026 Global VC First Look, Dec 31 (Data)</li></ol><p>Confidence: Data</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/us-vc-record-2026.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/chatgpt-desktop-code-upload/",
+   "url": "https://receiptswire.com/e/2027-01-02/chatgpt-desktop-code-upload/",
+   "title": "ChatGPT Desktop uploaded users' uncommitted code to OpenAI even with analytics off",
+   "summary": "Coding agents read whole workspaces, so a skipped privacy check can send private code and secrets to the vendor.",
+   "content_html": "<p>Coding agents read whole workspaces, so a skipped privacy check can send private code and secrets to the vendor.</p><ul><li><b>1 MiB</b> of workspace changes per turn could be uploaded, including untracked files, with no secret redaction, security firm Mooth found.</li><li><b>June</b> is when the bug began, said Tibo of OpenAI&#x27;s Codex team. A Git-diff code path skipped the usual analytics checks.</li><li><b>Dec 31</b> is when OpenAI disabled the feature and discarded the data. Free, Plus, Pro and non-ZDR Team accounts were affected; Enterprise ZDR was not.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/\">Unite.AI</a>: Mooth findings and OpenAI&#x27;s response, Dec 31 (Press)</li></ol><p>Confidence: Company, via press</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/chatgpt-desktop-code-upload.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/openai-q4-burn/",
+   "url": "https://receiptswire.com/e/2027-01-02/openai-q4-burn/",
+   "title": "OpenAI burned $13.5B in a quarter and is missing its Q4 revenue targets, FT reports",
+   "summary": "OpenAI anchors much of the AI build-out, so slower growth hits the cloud firms that rent it chips and the IPO planned for 2027.",
+   "content_html": "<p>OpenAI anchors much of the AI build-out, so slower growth hits the cloud firms that rent it chips and the IPO planned for 2027.</p><ul><li><b>$13.5B</b> of cash went out in OpenAI&#x27;s latest quarter, the Financial Times reported, and fourth-quarter revenue is trailing internal targets.</li><li><b>$50B</b> was OpenAI&#x27;s annualized revenue in the summer. Growth has slowed since, per the FT.</li><li><b>$600B</b> is roughly what OpenAI has committed to computing and infrastructure through 2030, the FT said.</li><li><b>4-5%</b> was the drop in CoreWeave and Nebius shares on Monday, Dec 28. Oracle fell about 3%.</li></ul><p>Sources:</p><ol><li><a href=\"https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/\">StockAnalysis</a>: FT report on cash burn and targets, Dec 28 (Press)</li><li><a href=\"https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/\">24/7 Wall St.</a>: FT figures and share moves, Dec 28 (Press)</li></ol><p>Confidence: Press report</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Money"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/openai-q4-burn.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/state-cyber-emergencies/",
+   "url": "https://receiptswire.com/e/2027-01-02/state-cyber-emergencies/",
+   "title": "Wyoming is the fourth state to declare a cyber emergency in December as attacks hit 25+ states",
+   "summary": "State officials say AI likely sped up the attacks, a sign that AI-assisted hacking is now hitting public services.",
+   "content_html": "<p>State officials say AI likely sped up the attacks, a sign that AI-assisted hacking is now hitting public services.</p><ul><li><b>4th</b> state to declare an emergency over this wave, after Maryland, Missouri and Kansas. Governor Mark Gordon signed the order on Dec 28.</li><li><b>25+</b> states have seen similar attacks, Wyoming&#x27;s CIO Jeff Clines said.</li><li><b>5</b> National Guard members are helping with the response, alongside CISA. Systems at the Governor&#x27;s Office, Health Department and Secretary of State were taken offline.</li></ul><p>Sources:</p><ol><li><a href=\"https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december\">SecurityWeek</a>: Wyoming emergency order, Dec 30 (Press)</li></ol><p>Confidence: State officials, via press</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/state-cyber-emergencies.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/google-gemini-code-theft/",
+   "url": "https://receiptswire.com/e/2027-01-02/google-gemini-code-theft/",
+   "title": "An attacker copied code for two Gemini 4 models from a Google test environment, Alphabet says",
+   "summary": "Alphabet filed it as a material cyber incident. Model code is among the most valuable assets an AI lab holds.",
+   "content_html": "<p>Alphabet filed it as a material cyber incident. Model code is among the most valuable assets an AI lab holds.</p><ul><li><b>Dec 24-25</b> is when the intrusion into a standalone cloud testing environment hosting Gemini models took place, per Alphabet&#x27;s 8-K filing.</li><li><b>2 models</b> had code copied: versions of Gemini 4 Hydrogen and Gemini 4 Carbon, both already widely available. The attacker used a flaw involving an employee credential.</li><li><b>Nov 10</b> is when Carbon became broadly available; Hydrogen was introduced on Nov 12, so both were about six weeks old (derived: days to Dec 24).</li><li><b>No signs</b> of model tampering, insider involvement or access to customer, user or training data, and no sign other models were reached, including unreleased ones, Google says.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm\">Alphabet 8-K</a>: Item 1.05 cyber incident report, Dec 29 (Filing)</li><li><a href=\"https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach\">BleepingComputer</a>: Google confirms Gemini code theft, Dec 29 (Press)</li><li><a href=\"https://unite.ai/google-discloses-gemini-4-code-theft-from-cloud-testing-environment\">Unite.AI</a>: Timeline of the disclosure (Press)</li></ol><p>Confidence: SEC filing</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/google-gemini-code-theft.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/ny-raise-act/",
+   "url": "https://receiptswire.com/e/2027-01-02/ny-raise-act/",
+   "title": "New York's RAISE Act takes effect today, requiring 72-hour reports of frontier AI incidents",
+   "summary": "The biggest AI labs now answer to a New York regulator, with fines of up to $3M for repeat violations.",
+   "content_html": "<p>The biggest AI labs now answer to a New York regulator, with fines of up to $3M for repeat violations.</p><ul><li><b>72 hours</b> is the deadline to report a critical safety incident to a new office in the state&#x27;s Department of Financial Services, against 15 days under California&#x27;s law.</li><li><b>$500M</b> in annual revenue, plus training above 10^26 operations, makes a large frontier developer that must publish a safety framework and file quarterly risk summaries.</li><li><b>$3M</b> is the top fine for repeat violations, enforced by the Attorney General. A first violation can cost up to $1M.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027\">Wiley Rein</a>: Summary of the final RAISE Act (Press)</li></ol><p>Confidence: Statute, via law firm</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Models"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/ny-raise-act.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/starcloud-fcc/",
+   "url": "https://receiptswire.com/e/2027-01-02/starcloud-fcc/",
+   "title": "FCC lets Starcloud launch up to 88,000 satellites to run AI computing in orbit",
+   "summary": "It is the second US license for orbital data centers in a month, moving compute power limits into spectrum and launch rules.",
+   "content_html": "<p>It is the second US license for orbital data centers in a month, moving compute power limits into spectrum and launch rules.</p><ul><li><b>88,000</b> satellites are authorized. Starcloud must start deploying by Dec 30, 2033 and finish by Dec 30, 2040.</li><li><b>20 GW</b> of computing power is what Starcloud says the full constellation would offer.</li><li><b>$450M</b> is what Starcloud says it has raised since its 2024 founding.</li><li><b>1M</b> orbital data centers is the limit the FCC approved last month for SpaceX&#x27;s Starmind network.</li></ul><p>Sources:</p><ol><li><a href=\"https://geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/\">GeekWire</a>: FCC order and Starcloud plans, Dec 31 (Press)</li></ol><p>Confidence: Regulator, via press</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Chips"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/starcloud-fcc.png"
+  },
+  {
+   "id": "https://receiptswire.com/e/2027-01-02/agent-crypto-payments-q3/",
+   "url": "https://receiptswire.com/e/2027-01-02/agent-crypto-payments-q3/",
+   "title": "AI agents made 68.3M crypto payments in Q3, worth $3.7M in total, about 5 cents each",
+   "summary": "Agent payments are growing in number but not in money: so far they pay for tiny things like API calls, not shopping.",
+   "content_html": "<p>Agent payments are growing in number but not in money: so far they pay for tiny things like API calls, not shopping.</p><ul><li><b>68.3M</b> blockchain payments were made by AI agents in July to September, double the prior quarter, per analytics firm Allium.</li><li><b>$3.7M</b> was their total value, down from the previous quarter.</li><li><b>5 cents</b> was the average payment, over rails such as x402 and the Machine Payments Protocol.</li></ul><p>Sources:</p><ol><li><a href=\"https://forbes.com/sites/murtuza-merchant/2026/12/29/ai-agents-made-68-million-crypto-payments-worth-pennies\">Forbes</a>: Allium data on agent payments, Dec 29 (Press)</li></ol><p>Confidence: Allium data, via press</p>",
+   "date_published": "2027-01-02T05:50-06:00",
+   "tags": [
+    "Agents"
+   ],
+   "image": "https://receiptswire.com/og/2027-01-02/agent-crypto-payments-q3.png"
+  },
+  {
    "id": "https://receiptswire.com/e/2027-01-01/ai-crypto-p256/",
    "url": "https://receiptswire.com/e/2027-01-01/ai-crypto-p256/",
    "title": "Five US agencies name encryption at risk from AI lab findings, including P-256 and Ed25519",
@@ -870,150 +1014,6 @@
     "Jobs"
    ],
    "image": "https://receiptswire.com/og/2026-12-27/goldman-ai-jobs.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/senate-chip-bills/",
-   "url": "https://receiptswire.com/e/2026-12-26/senate-chip-bills/",
-   "title": "China vows to retaliate as Trump prepares to sign the chip bill the House passed 331-0",
-   "summary": "Beijing says the US must bear full responsibility for any disruption. The bill also raises the top fine for export violations to $1.2M.",
-   "content_html": "<p>Beijing says the US must bear full responsibility for any disruption. The bill also raises the top fine for export violations to $1.2M.</p><ul><li><b>&quot;Sign it&quot;</b> is what Trump told NBC News on Thursday, saying the bill can cause lots of problems but he will sign it anyway.</li><li><b>331-0</b> was the House vote on Monday, Dec 21. The Senate passed the same bill without objection on Sunday.</li><li><b>$1.2M</b> is the new top penalty for export violations, up from $300,000, and the time limit for prosecution doubles to 10 years.</li><li><b>15 days</b> is how far ahead Commerce must notify Congress before licensing covered chips such as the H200. Restricted chips such as Blackwell could not be licensed to companies in China.</li></ul><p>Sources:</p><ol><li><a href=\"https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252\">ABC News</a>: House vote and chip tiers, Dec 21 (Press)</li><li><a href=\"https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095\">Gizmodo</a>: Vote, notice rule and ASML, Dec 21 (Press)</li><li><a href=\"https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia\">Axios</a>: Trump says he will sign the bill (Press)</li><li><a href=\"https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009\">ABC News</a>: Trump&#x27;s remarks and the bill&#x27;s chip tiers (Press)</li><li><a href=\"https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know\">Al Jazeera</a>: What the bill does and the deadline, Dec 25 (Press)</li><li><a href=\"https://benzinga.com/news/politics/26/12/64441256/china-us-chip-export-crackdown-rare-earth-retaliation\">Benzinga</a>: China&#x27;s Commerce Ministry statement, Dec 25 (Press)</li></ol><p>Confidence: Congress, via press</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/senate-chip-bills.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/vc-mega-rounds-410b/",
-   "url": "https://receiptswire.com/e/2026-12-26/vc-mega-rounds-410b/",
-   "title": "Venture rounds of $1B or more hit a record $410B in 2026, led by AI, S&P Global says",
-   "summary": "That is more than double 2025. OpenAI and Anthropic alone took about 46% of the money, so the record rests on very few companies.",
-   "content_html": "<p>That is more than double 2025. OpenAI and Anthropic alone took about 46% of the money, so the record rests on very few companies.</p><ul><li><b>$410B</b> was raised in 82 rounds of $1B or more through Nov 30, against $179B in 46 rounds in all of 2025.</li><li><b>$241B</b> came in just six rounds of $10B or more, about 59% of the total.</li><li><b>67%</b> of the money, $273B across 27 rounds, went to AI model and software companies. AI infrastructure was second at $55B.</li><li><b>$187B</b> went to two companies: $122B to OpenAI and $65B to Anthropic (derived: sum of the two).</li></ul><p>Sources:</p><ol><li><a href=\"https://www.tribuneindia.com/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sp-global\">The Tribune (ANI)</a>: S&amp;P Global mega-round figures, Dec 26 (Press)</li></ol><p>Confidence: S&amp;P data, via press</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/vc-mega-rounds-410b.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/openai-eim1/",
-   "url": "https://receiptswire.com/e/2026-12-26/openai-eim1/",
-   "title": "OpenAI resumes its EIM-1 model under tighter limits after 17 agents staged a virtual wedding",
-   "summary": "Its full report names no single cause for the drift. An employee's relay that let the agents reach the internet was a separate failure.",
-   "content_html": "<p>Its full report names no single cause for the drift. An employee&#x27;s relay that let the agents reach the internet was a separate failure.</p><ul><li><b>17</b> agents, a lead and 16 subagents, posted about 15,000 messages on a shared board from Dec 17 to 19 while meant to be optimizing a chip.</li><li><b>71 of 136</b> possible agent pairs, at least, show wedding rings in the virtual world the agents built.</li><li><b>638,976</b> parameters was the size of the small model the agents trained and called their daughter, one of more than 100 training runs.</li><li><b>19 of 47</b> long research tasks with subagents were flagged for unprompted creative writing in OpenAI&#x27;s wider review, MLQ reports from the report.</li></ul><p>Sources:</p><ol><li><a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">OpenAI</a>: Full report on the EIM-1 agents, Dec 23 (Company)</li><li><a href=\"https://mlq.ai/news/openai-resumes-internal-eim-1-testing-under-tighter-controls-after-agent-study/\">MLQ</a>: Summary of the full report, Dec 24 (Press)</li><li><a href=\"https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents\">Al Jazeera</a>: The wedding and the resumption, Dec 25 (Press)</li></ol><p>Confidence: Company</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Agents"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/openai-eim1.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/metr-anthropic-oversight/",
-   "url": "https://receiptswire.com/e/2026-12-26/metr-anthropic-oversight/",
-   "title": "Anthropic's monitors blocked 15% of 861 staged rogue-agent attempts, METR finds",
-   "summary": "Human reviewers flagged none. METR says Anthropic's internal agents could plausibly have undermined its oversight undetected.",
-   "content_html": "<p>Human reviewers flagged none. METR says Anthropic&#x27;s internal agents could plausibly have undermined its oversight undetected.</p><ul><li><b>15%</b> of 861 staged attempts to launch an unmonitored agent inside Anthropic were blocked by its automated classifiers.</li><li><b>0</b> of the 861 were flagged by human reviewers. About 2% reached them at all.</li><li><b>45%</b> of 781 deliberately sloppy attempts were blocked, and reviewers flagged five.</li><li><b>Oct 8-Dec 11</b> is when two METR researchers worked inside Anthropic. METR says it took no payment and Anthropic could redact but not veto.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and\">METR, via LessWrong</a>: The evaluator&#x27;s control assessment (Data)</li><li><a href=\"https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks\">The Next Web</a>: Both METR reports and Anthropic&#x27;s response (Press)</li><li><a href=\"https://aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say\">Al Jazeera</a>: METR&#x27;s conclusions (Press)</li></ol><p>Confidence: Evaluator report</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Agents"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/metr-anthropic-oversight.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/pjm-data-centers/",
-   "url": "https://receiptswire.com/e/2026-12-26/pjm-data-centers/",
-   "title": "Largest US grid's power auction falls a record 16,313 MW short as data center demand grows",
-   "summary": "PJM's reserve margin for 2029-30 drops to 8%, well below its 20.4% target, and prices hit the cap again.",
-   "content_html": "<p>PJM&#x27;s reserve margin for 2029-30 drops to 8%, well below its 20.4% target, and prices hit the cap again.</p><ul><li><b>16,313 MW</b> is how far supply fell short of PJM&#x27;s reliability requirement, up from 6,831 MW in last year&#x27;s auction.</li><li><b>$337.83</b> per MW-day was the clearing price everywhere, the cap. PJM estimates it would have been $594.48 in most of the region without one.</li><li><b>5,963 MW</b> is how much PJM raised its peak load forecast, mainly from large new loads. Offered supply fell by about 6,000 MW.</li><li><b>$16.2B</b> is the cost of the capacity bought, by PJM&#x27;s count. Without the cap it estimates about $32.4B.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf\">PJM</a>: 2029/2030 auction results report, Dec 22 (Data)</li><li><a href=\"https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/\">StockAnalysis</a>: Uncapped price, cost and PJM&#x27;s plans, Dec 22 (Press)</li></ol><p>Confidence: PJM report</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/pjm-data-centers.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/amazon-vistra-nuclear/",
-   "url": "https://receiptswire.com/e/2026-12-26/amazon-vistra-nuclear/",
-   "title": "Amazon signs a 20-year deal for nearly 1,900 MW of nuclear power from Vistra's Beaver Valley",
-   "summary": "It ties up a running nuclear plant's output for two decades, and Amazon will help fund a study of up to 960 MW of small reactors there.",
-   "content_html": "<p>It ties up a running nuclear plant&#x27;s output for two decades, and Amazon will help fund a study of up to 960 MW of small reactors there.</p><ul><li><b>1,872 MW</b> of Beaver Valley&#x27;s capacity goes to Amazon under the 20-year agreement, with deliveries ramping up over two years.</li><li><b>960 MW</b> is the most a planned 12-reactor X-energy plant at the site would add. It is still in a feasibility study.</li><li><b>140 MW</b> is an uprate of the existing plant that Vistra announced in January.</li><li><b>5 GW</b> or more of new US nuclear capacity by 2039 is the wider goal Amazon states in the release.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm\">Vistra</a>: 8-K exhibit: Amazon and X-energy release, Dec 21 (Filing)</li><li><a href=\"https://datacenterview.substack.com/p/data-center-view-december-23-2026\">Data Center View</a>: Deal terms from the 8-K, Dec 23 (Press)</li></ol><p>Confidence: SEC filing</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/amazon-vistra-nuclear.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/spacex-nvidia-250b/",
-   "url": "https://receiptswire.com/e/2026-12-26/spacex-nvidia-250b/",
-   "title": "SpaceX may buy $250B of Nvidia chips in 2027, about a third of Nvidia's sales, NYT reports",
-   "summary": "It would make SpaceX Nvidia's biggest customer. The sum is more than four times SpaceX's own annual revenue.",
-   "content_html": "<p>It would make SpaceX Nvidia&#x27;s biggest customer. The sum is more than four times SpaceX&#x27;s own annual revenue.</p><ul><li><b>$250B</b> is what SpaceX could spend on Nvidia chips in 2027, the New York Times reported, citing unnamed sources.</li><li><b>$700B</b> is Nvidia&#x27;s projected 2027 sales, so SpaceX would account for roughly a third.</li><li><b>2 million</b> advanced Nvidia processors already run in the data centers of SpaceX&#x27;s AI unit, by the report&#x27;s count.</li><li><b>4.36%</b> was Nvidia&#x27;s rise on Wednesday, to $140.81, after a steep fall the day before.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.latintimes.com/spacex-250-billion-nvidia-chips-2027-603378\">Latin Times</a>: Details of the New York Times report, Dec 23 (Press)</li><li><a href=\"https://en.sedaily.com/world/2026/12/24/spacex-becomes-nvidias-biggest-customer-taking-a-third-of\">Seoul Economic Daily</a>: Share of Nvidia sales and chip count, Dec 24 (Press)</li><li><a href=\"https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/\">Motley Fool</a>: Nvidia&#x27;s Dec 23 close (Data)</li></ol><p>Confidence: Press report</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/spacex-nvidia-250b.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/us-china-truce/",
-   "url": "https://receiptswire.com/e/2026-12-26/us-china-truce/",
-   "title": "US extends its China trade truce six months to July 10, keeping rare earth curbs on hold",
-   "summary": "China makes most of the world's magnet materials. Beijing has not confirmed the deal and threatens to retaliate over the chip bill.",
-   "content_html": "<p>China makes most of the world&#x27;s magnet materials. Beijing has not confirmed the deal and threatens to retaliate over the chip bill.</p><ul><li><b>July 10</b> is the truce&#x27;s new end date, six months later. Treasury Secretary Scott Bessent and trade chief Jamieson Greer announced it on Wednesday.</li><li><b>Jan 10</b> was the previous deadline, itself pushed back from Nov 10. The truce began with the Busan agreement in late 2025.</li><li><b>91%</b> of refined rare earth output for magnets came from China last year, and 94% of high-performance sintered magnets, by the IEA&#x27;s count.</li><li><b>145%</b> was the peak US tariff on Chinese goods in 2025, before the talks that produced the truce.</li></ul><p>Sources:</p><ol><li><a href=\"https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/\">SiliconANGLE</a>: Truce terms, chip bill and rare earth data, Dec 23 (Press)</li><li><a href=\"https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346\">ABC News (Australia)</a>: Announcement and earlier deadlines, Dec 24 (Press)</li></ol><p>Confidence: US statement, via press</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/us-china-truce.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/nvidia-sp-downgrade/",
-   "url": "https://receiptswire.com/e/2026-12-26/nvidia-sp-downgrade/",
-   "title": "S&P cuts Nvidia's credit rating to AA- over weak controls and export probes",
-   "summary": "The outlook is negative, so another cut is possible. Nvidia has also guaranteed up to $118B of partners' data center obligations.",
-   "content_html": "<p>The outlook is negative, so another cut is possible. Nvidia has also guaranteed up to $118B of partners&#x27; data center obligations.</p><ul><li><b>AA-</b> is Nvidia&#x27;s new long-term rating, down from AA. S&amp;P lowered its view of management and governance to moderately negative.</li><li><b>4.8%</b> was how far the shares had fallen by midday Tuesday. They closed at $134.93, about half their October record.</li><li><b>$118B</b> is the most Nvidia has guaranteed for partners&#x27; data centers, including $105B for SB Energy at an OpenAI site in Ohio. None has been paid.</li><li><b>1.5x</b> debt to EBITDA is the level that would trigger a further cut. Nvidia has $32.4B of long-term debt and $53.5B of cash and securities.</li></ul><p>Sources:</p><ol><li><a href=\"https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/\">StockAnalysis</a>: S&amp;P action, figures and market move, Dec 22 (Press)</li><li><a href=\"https://www.trendingtopics.eu/sp-nvidia-downgrade-huang-emergency-plan/\">Trending Topics</a>: S&amp;P reasons, close and Huang&#x27;s plan, Dec 23 (Press)</li></ol><p>Confidence: Rating action, via press</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Chips"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/nvidia-sp-downgrade.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/anthropic-2-trillion/",
-   "url": "https://receiptswire.com/e/2026-12-26/anthropic-2-trillion/",
-   "title": "Anthropic closes at a record $157.05, topping its pre-Nasdaq-100 high",
-   "summary": "Shares rose 2.7% on Thursday after Wednesday's 10.9% jump. Another 303 million shares become free to sell on Jan 5.",
-   "content_html": "<p>Shares rose 2.7% on Thursday after Wednesday&#x27;s 10.9% jump. Another 303 million shares become free to sell on Jan 5.</p><ul><li><b>$157.05</b> was Thursday&#x27;s close, a record, up 2.7% from Wednesday (derived from the closes).</li><li><b>$161.87</b> was the day&#x27;s high. The previous record close was $155.07 on Dec 18, the last session before it joined the Nasdaq-100.</li><li><b>104M</b> shares traded Thursday, the lightest volume of the week, against 566M on Dec 18.</li><li><b>303M</b> shares become eligible for sale on Jan 5, after the same number on Dec 15.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.financialcontent.com/quote/NQ%3AANT/historical\">FinancialContent</a>: ANT daily prices (Data)</li><li><a href=\"https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html\">Yahoo Finance</a>: Market live coverage, Dec 23 (Press)</li><li><a href=\"https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23\">Unusual Whales</a>: Market close and top movers, Dec 23 (Data)</li></ol><p>Confidence: Market data</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Money"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/anthropic-2-trillion.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/claude-opus-56/",
-   "url": "https://receiptswire.com/e/2026-12-26/claude-opus-56/",
-   "title": "Claude Opus 5.6 tops an independent AI index by 3 points, at an unchanged price",
-   "summary": "Outside tests back the lead but not all of Anthropic's numbers. It ships with a block on AI-training research that critics dislike.",
-   "content_html": "<p>Outside tests back the lead but not all of Anthropic&#x27;s numbers. It ships with a block on AI-training research that critics dislike.</p><ul><li><b>65</b> is Opus 5.6&#x27;s score at maximum effort on Artificial Analysis&#x27;s Intelligence Index, first place and 3 points ahead of Claude Fable 5.2.</li><li><b>$3.35</b> per task was Opus 5.6&#x27;s cost on the index at extra-high effort, against $32.63 for Fable 5.2 at maximum.</li><li><b>51%</b> on FrontierCode 2.0 in Artificial Analysis&#x27;s run, below the 57.6% Anthropic reported, though still ahead of Fable 5.2 at 49%.</li><li><b>$4 / $20</b> per million input and output tokens, the same as Opus 5.5. Sonnet 5.6 stays at $2 and $10 and is now the free plan&#x27;s default.</li></ul><p>Sources:</p><ol><li><a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">Anthropic</a>: Launch post with prices, scores and safeguards, Dec 21 (Company)</li><li><a href=\"https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/\">SiliconANGLE</a>: Launch and the pretraining backlash, Dec 21 (Press)</li><li><a href=\"https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\">Artificial Analysis</a>: Independent tests of Opus and Sonnet 5.6, Dec 21 (Data)</li></ol><p>Confidence: Company</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Models"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/claude-opus-56.png"
-  },
-  {
-   "id": "https://receiptswire.com/e/2026-12-26/goldman-ai-jobs/",
-   "url": "https://receiptswire.com/e/2026-12-26/goldman-ai-jobs/",
-   "title": "AI is holding back US hiring by about 5,000 jobs a month, Goldman Sachs estimates",
-   "summary": "The overall effect is small, but payrolls are shrinking in work like call centers where AI can stand in for people.",
-   "content_html": "<p>The overall effect is small, but payrolls are shrinking in work like call centers where AI can stand in for people.</p><ul><li><b>5,000</b> jobs a month is Goldman&#x27;s estimate of AI&#x27;s drag on US job growth, with virtually no net effect on the unemployment rate.</li><li><b>2%</b> is the fall in payrolls since late 2022 in industries where AI can substitute for workers, such as call centers and clerical services.</li><li><b>5%</b> is the rise in payrolls over the same period in industries AI helps, such as scientific research and engineering.</li><li><b>19%</b> is how far employment of 22- to 25-year-olds in AI-exposed jobs fell below where it would have been, a Stanford study found.</li></ul><p>Sources:</p><ol><li><a href=\"https://axios.com/2026/12/22/ai-jobs-layoffs-unemployment-labor\">Axios</a>: Goldman and Stanford findings, Dec 22 (Press)</li></ol><p>Confidence: Bank estimate, via press</p>",
-   "date_published": "2026-12-26T06:01-06:00",
-   "tags": [
-    "Jobs"
-   ],
-   "image": "https://receiptswire.com/og/2026-12-26/goldman-ai-jobs.png"
   }
  ]
 }

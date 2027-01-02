@@ -1,8 +1,89 @@
 {
- "date": "2027-01-01",
- "published_at": "2027-01-01T05:47-06:00",
- "url": "https://receiptswire.com/e/2027-01-01/",
+ "date": "2027-01-02",
+ "published_at": "2027-01-02T05:50-06:00",
+ "url": "https://receiptswire.com/e/2027-01-02/",
  "stories": [
+  {
+   "id": "european-bank-outages",
+   "topic": "Models",
+   "date": "Dec 31",
+   "tier": "ok",
+   "evidence": "Banks + government, via press",
+   "headline": "At least 18 European banks in six countries cut online services as cyberattacks surge",
+   "dek": "Italy blames AI for a tenfold rise in attacks, and a shutdown of shared bank IT shows how one vendor can take hundreds of banks offline.",
+   "facts": [
+    {
+     "stat": "18+",
+     "text": "banks in the Netherlands, Italy, Malta, Germany, France and Belgium restricted online services over two weeks, some after breaches and some as a precaution.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "223",
+     "text": "Italian banks rely on CSE for IT. CSE blocked about five million customers and paused online services until 7 a.m. on Monday, Jan 4.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "stat": "1,422",
+     "text": "cyber incidents hit Italy from Oct 1 to Dec 28, against 137 in the same period of 2025. The Italian government says AI is driving the surge.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "90",
+     "text": "cyber incidents were reported to the ECB by banks in 2026, twice the prior year, an ECB supervisor said.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "AI role asserted, not shown",
+    "text": "CSE's CEO said the Christmas Eve attack came via AI from sites in Singapore and the Far East, but no forensic evidence is public. Dutch officials say it is not clear whether their bank incidents are linked.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   "chart": {
+    "type": "vbars",
+    "title": "Cyber incidents in Italy, Oct 1 to Dec 28",
+    "data": [
+     [
+      "2025",
+      137,
+      "137",
+      "ctx"
+     ],
+     [
+      "2026",
+      1422,
+      "1,422",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Record",
+     "kind": "Press",
+     "desc": "Bank restrictions across Europe, Dec 31",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+     "name": "Newsweek",
+     "kind": "Press",
+     "desc": "CSE shutdown times and CEO comments, Dec 31",
+     "url": "https://newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-02/european-bank-outages/"
+  },
   {
    "id": "ai-crypto-p256",
    "topic": "Models",
@@ -70,73 +151,95 @@
     }
    ],
    "disclosure": true,
-   "url": "https://receiptswire.com/e/2027-01-01/ai-crypto-p256/"
+   "url": "https://receiptswire.com/e/2027-01-02/ai-crypto-p256/"
   },
   {
-   "id": "state-cyber-emergencies",
+   "id": "claude-umber-finch",
    "topic": "Models",
-   "date": "Dec 30",
+   "date": "Jan 1",
    "tier": "ok",
-   "evidence": "State officials, via press",
-   "headline": "Wyoming is the fourth state to declare a cyber emergency in December as attacks hit 25+ states",
-   "dek": "State officials say AI likely sped up the attacks, a sign that AI-assisted hacking is now hitting public services.",
+   "evidence": "Company + press",
+   "disclosure": true,
+   "headline": "Claude apps sent chat titles to a fraud vendor since 2024, Anthropic admits, as users sue",
+   "dek": "Two privacy lapses in a week, plus a proposed class action, test Anthropic's claim to be the privacy-minded AI lab.",
    "facts": [
     {
-     "stat": "4th",
-     "text": "state to declare an emergency over this wave, after Maryland, Missouri and Kansas. Governor Mark Gordon signed the order on Dec 28.",
+     "stat": "Jun 2024",
+     "text": "is when Claude apps began sending chat, project and artifact titles to Sift, a fraud-prevention vendor. It ran to December 2026; full conversations were not sent.",
      "s": [
       1
      ]
     },
     {
-     "stat": "25+",
-     "text": "states have seen similar attacks, Wyoming's CIO Jeff Clines said.",
+     "stat": "11",
+     "text": "claims, including invasion of privacy and fraudulent concealment, are in a proposed class action two subscribers filed Dec 30 in federal court in San Francisco over the hidden device check.",
      "s": [
-      1
+      2
      ]
     },
     {
-     "stat": "5",
-     "text": "National Guard members are helping with the response, alongside CISA. Systems at the Governor's Office, Health Department and Secretary of State were taken offline.",
+     "stat": "<10%",
+     "text": "of Free, Pro, Max and Ultra desktop accounts got that device check from Dec 15 to 27, Anthropic says. It is deleting the data.",
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "stat": "1.260709",
+     "text": "is the phone app version that stops the Sift sharing. Anthropic apologized, says it is still fixing the problem and is auditing what it shares with all suppliers.",
      "s": [
       1
      ]
     }
    ],
    "open": {
-    "label": "AI role not proven",
-    "text": "Clines said the speed of the attacks suggests AI was used, but no one has shown it. Officials have not said what data was taken or how many people are affected.",
+    "label": "Who was affected",
+    "text": "Anthropic has not said how many people's titles went to Sift, when deletion will finish, or how users can check whether their account got the device check.",
     "s": [
-     1
+     1,
+     2
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "US states in the December attack wave",
+    "title": "How long each ran, months (derived from the dates given)",
     "data": [
      [
-      "Hit by similar attacks",
-      25,
-      "25+",
+      "Chat titles sent to Sift, Jun 2024 to Dec 2026",
+      30,
+      "~30",
       "ctx"
      ],
      [
-      "Declared an emergency",
-      4,
-      "4",
+      "Device-check test, Dec 15 to 27",
+      0.43,
+      "13 days",
       "main"
      ]
     ]
    },
    "sources": [
     {
-     "name": "SecurityWeek",
+     "name": "The Next Web",
      "kind": "Press",
-     "desc": "Wyoming emergency order, Dec 30",
-     "url": "https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december"
+     "desc": "Sift disclosure and Anthropic's apology, Jan 1",
+     "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
+    },
+    {
+     "name": "Digital Trends",
+     "kind": "Press",
+     "desc": "Class action filing, Dec 31",
+     "url": "https://digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit"
+    },
+    {
+     "name": "Axios",
+     "kind": "Press",
+     "desc": "Device-check discovery and response, Dec 29",
+     "url": "https://axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
     }
    ],
-   "url": "https://receiptswire.com/e/2027-01-01/state-cyber-emergencies/"
+   "url": "https://receiptswire.com/e/2027-01-02/claude-umber-finch/"
   },
   {
    "id": "senate-chip-bills",
@@ -144,12 +247,12 @@
    "date": "Dec 28",
    "tier": "ok",
    "evidence": "President, via press",
-   "headline": "Chip export bill passed 331-0 becomes law today without Trump's signature",
+   "headline": "Chip export bill passed 331-0 was set to become law Jan 1 without Trump's signature",
    "dek": "It bans Nvidia Blackwell sales to China and requires location checks on exported chips. Beijing promises countermeasures.",
    "facts": [
     {
      "stat": "Jan 1",
-     "text": "is when the bill becomes law, AP reports. Trump said Sunday he would neither sign nor veto it, after telling NBC days earlier that he would sign.",
+     "text": "is when the bill was set to become law, AP reported. Trump said he would neither sign nor veto it, after telling NBC days earlier that he would sign.",
      "s": [
       1
      ]
@@ -227,7 +330,131 @@
      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
     }
    ],
-   "url": "https://receiptswire.com/e/2027-01-01/senate-chip-bills/"
+   "url": "https://receiptswire.com/e/2027-01-02/senate-chip-bills/"
+  },
+  {
+   "id": "us-vc-record-2026",
+   "topic": "Money",
+   "date": "Dec 31",
+   "tier": "ok",
+   "evidence": "Data",
+   "headline": "US startups raised a record $618.5B in 2026, PitchBook's first count shows",
+   "dek": "AI drove the year, so the pace of frontier-lab rounds now sets the health of the whole venture market.",
+   "facts": [
+    {
+     "stat": "$618.5B",
+     "text": "was US venture deal value in 2026, a record, while deal count was the second-highest ever, per PitchBook's preliminary data.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$149.9B",
+     "text": "was global deal value in Q4, down 19.5% from Q3. The US share was $96.9B, down 4.2%.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "$10B",
+     "text": "for Blue Origin was Q4's largest round worldwide, ahead of Isomorphic Labs at $5B and Databricks at $4B.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "Preliminary",
+    "text": "These are first-look figures that PitchBook usually revises. It says AI reached its highest share of quarterly deal count but gives no dollar share.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "Q4 2026 venture deal value, $B",
+    "data": [
+     [
+      "Global",
+      149.9,
+      "$149.9B",
+      "ctx"
+     ],
+     [
+      "United States",
+      96.9,
+      "$96.9B",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "PitchBook",
+     "kind": "Data",
+     "desc": "Q4 2026 Global VC First Look, Dec 31",
+     "url": "https://pitchbook.com/news/reports/q4-2026-global-vc-first-look"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-02/us-vc-record-2026/"
+  },
+  {
+   "id": "chatgpt-desktop-code-upload",
+   "topic": "Agents",
+   "date": "Dec 31",
+   "tier": "ok",
+   "evidence": "Company, via press",
+   "headline": "ChatGPT Desktop uploaded users' uncommitted code to OpenAI even with analytics off",
+   "dek": "Coding agents read whole workspaces, so a skipped privacy check can send private code and secrets to the vendor.",
+   "facts": [
+    {
+     "stat": "1 MiB",
+     "text": "of workspace changes per turn could be uploaded, including untracked files, with no secret redaction, security firm Mooth found.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "June",
+     "text": "is when the bug began, said Tibo of OpenAI's Codex team. A Git-diff code path skipped the usual analytics checks.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "Dec 31",
+     "text": "is when OpenAI disabled the feature and discarded the data. Free, Plus, Pro and non-ZDR Team accounts were affected; Enterprise ZDR was not.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "How many users",
+    "text": "OpenAI has not said how many accounts sent code or how much. It says training opt-outs were honored and it will audit for other missed collection.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "diagram",
+    "zone": "Your computer",
+    "nodes": [
+     "Uncommitted edits",
+     "Untracked files"
+    ],
+    "target": "OpenAI",
+    "target_sub": "1 MiB per turn"
+   },
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "kind": "Press",
+     "desc": "Mooth findings and OpenAI's response, Dec 31",
+     "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-02/chatgpt-desktop-code-upload/"
   },
   {
    "id": "openai-q4-burn",
@@ -316,7 +543,73 @@
      "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
     }
    ],
-   "url": "https://receiptswire.com/e/2027-01-01/openai-q4-burn/"
+   "url": "https://receiptswire.com/e/2027-01-02/openai-q4-burn/"
+  },
+  {
+   "id": "state-cyber-emergencies",
+   "topic": "Models",
+   "date": "Dec 30",
+   "tier": "ok",
+   "evidence": "State officials, via press",
+   "headline": "Wyoming is the fourth state to declare a cyber emergency in December as attacks hit 25+ states",
+   "dek": "State officials say AI likely sped up the attacks, a sign that AI-assisted hacking is now hitting public services.",
+   "facts": [
+    {
+     "stat": "4th",
+     "text": "state to declare an emergency over this wave, after Maryland, Missouri and Kansas. Governor Mark Gordon signed the order on Dec 28.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "25+",
+     "text": "states have seen similar attacks, Wyoming's CIO Jeff Clines said.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "stat": "5",
+     "text": "National Guard members are helping with the response, alongside CISA. Systems at the Governor's Office, Health Department and Secretary of State were taken offline.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "open": {
+    "label": "AI role not proven",
+    "text": "Clines said the speed of the attacks suggests AI was used, but no one has shown it. Officials have not said what data was taken or how many people are affected.",
+    "s": [
+     1
+    ]
+   },
+   "chart": {
+    "type": "hbars",
+    "title": "US states in the December attack wave",
+    "data": [
+     [
+      "Hit by similar attacks",
+      25,
+      "25+",
+      "ctx"
+     ],
+     [
+      "Declared an emergency",
+      4,
+      "4",
+      "main"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "kind": "Press",
+     "desc": "Wyoming emergency order, Dec 30",
+     "url": "https://securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december"
+    }
+   ],
+   "url": "https://receiptswire.com/e/2027-01-02/state-cyber-emergencies/"
   },
   {
    "id": "google-gemini-code-theft",
@@ -402,167 +695,7 @@
      "url": "https://unite.ai/google-discloses-gemini-4-code-theft-from-cloud-testing-environment"
     }
    ],
-   "url": "https://receiptswire.com/e/2027-01-01/google-gemini-code-theft/"
-  },
-  {
-   "id": "claude-umber-finch",
-   "topic": "Models",
-   "date": "Dec 29",
-   "tier": "ok",
-   "evidence": "Company + press",
-   "disclosure": true,
-   "headline": "Anthropic ran an undisclosed device-check test in Claude's desktop app and has now pulled it",
-   "dek": "It ran on consumer accounts without notice, which undercuts Anthropic's pitch that it is the privacy-minded AI lab.",
-   "facts": [
-    {
-     "stat": "<10%",
-     "text": "of Free, Pro, Max and Ultra desktop accounts got the test from Dec 15 to 27, Anthropic says. Team, Enterprise and API users were excluded.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "153",
-     "text": "system queries were available to the module in one offline test, covering device IDs, disk encryption and antivirus status; one live session made 26.",
-     "s": [
-      2
-     ]
-    },
-    {
-     "stat": "Counts",
-     "text": "of keystrokes, clicks and scrolls inside Claude were collected in five-second windows, not their content, an Anthropic staff member said.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "What was kept",
-    "text": "Anthropic says it is deleting the data and that the code was broader than the test needed. Axios could not tell whose computers were checked or what was received.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "System queries by the Umber Finch module",
-    "data": [
-     [
-      "Possible, offline test",
-      153,
-      "153",
-      "ctx"
-     ],
-     [
-      "Made, one live session",
-      26,
-      "26",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Axios",
-     "kind": "Press",
-     "desc": "Discovery and Anthropic's response, Dec 29",
-     "url": "https://axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
-    },
-    {
-     "name": "Business Today",
-     "kind": "Press",
-     "desc": "Test scope and technical analysis, Dec 29",
-     "url": "https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2027-01-01/claude-umber-finch/"
-  },
-  {
-   "id": "grok-5-beta",
-   "topic": "Models",
-   "date": "Dec 31",
-   "tier": "ok",
-   "evidence": "Company",
-   "headline": "SpaceX opens a Grok 5 beta at $2 per million input tokens, half off during the beta",
-   "dek": "SpaceX claims near-frontier results at a low price, but every benchmark so far comes from SpaceX itself.",
-   "facts": [
-    {
-     "stat": "$2 / $6",
-     "text": "per million input and output tokens is the list API price, with 50% off during the beta.",
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "stat": "220,000",
-     "text": "Nvidia GPUs trained the 1.8-trillion-parameter model in 11 days, SpaceX says.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "3rd",
-     "text": "of four named models on SpaceX's own Intelligence Index chart, five points behind Claude Opus 5.6.",
-     "s": [
-      2
-     ]
-    }
-   ],
-   "open": {
-    "label": "No independent test",
-    "text": "No third-party benchmark run of Grok 5 was found. SpaceX's engineering tests are private, and a fuller model card is promised but not out.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Grok 5 API price, $ per million tokens",
-    "data": [
-     [
-      "Output, list",
-      6,
-      "$6",
-      "ctx"
-     ],
-     [
-      "Output, beta",
-      3,
-      "$3",
-      "main"
-     ],
-     [
-      "Input, list",
-      2,
-      "$2",
-      "ctx"
-     ],
-     [
-      "Input, beta",
-      1,
-      "$1",
-      "main"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Unite.AI",
-     "kind": "Press",
-     "desc": "Launch details and company benchmarks, Dec 31",
-     "url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/"
-    },
-    {
-     "name": "ExplainX",
-     "kind": "Press",
-     "desc": "Claimed vs verified results, Dec 31",
-     "url": "https://explainx.ai/blog/grok-5-beta-ultra-60-intelligence-index-tesla-spacex-benchmarks-claimed-vs-verified-december-2026"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2027-01-01/grok-5-beta/"
+   "url": "https://receiptswire.com/e/2027-01-02/google-gemini-code-theft/"
   },
   {
    "id": "ny-raise-act",
@@ -628,160 +761,80 @@
      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
     }
    ],
-   "url": "https://receiptswire.com/e/2027-01-01/ny-raise-act/"
+   "url": "https://receiptswire.com/e/2027-01-02/ny-raise-act/"
   },
   {
-   "id": "spacex-claude-grok",
-   "topic": "Models",
-   "date": "Dec 30",
-   "tier": "warn",
-   "evidence": "Press report",
-   "disclosure": true,
-   "headline": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year, NYT reports",
-   "dek": "Training on a rival's outputs breaks most AI terms of use. The two firms are also tied by a large compute rental deal.",
+   "id": "starcloud-fcc",
+   "topic": "Chips",
+   "date": "Dec 31",
+   "tier": "ok",
+   "evidence": "Regulator, via press",
+   "headline": "FCC lets Starcloud launch up to 88,000 satellites to run AI computing in orbit",
+   "dek": "It is the second US license for orbital data centers in a month, moving compute power limits into spectrum and launch rules.",
    "facts": [
     {
-     "stat": "1M",
-     "text": "Claude coding examples was the goal of one project, which stopped at 100,000, the Times reported, citing more than a dozen current and former employees.",
+     "stat": "88,000",
+     "text": "satellites are authorized. Starcloud must start deploying by Dec 30, 2033 and finish by Dec 30, 2040.",
      "s": [
       1
      ]
     },
     {
-     "stat": "Oct",
-     "text": "is when SpaceX launched Grok Bot, which routed some tasks to outside models like Claude. Anthropic raised concerns, and access was cut in November.",
+     "stat": "20 GW",
+     "text": "of computing power is what Starcloud says the full constellation would offer.",
      "s": [
-      2
+      1
      ]
     },
     {
-     "stat": "$3B",
-     "text": "a month is what Anthropic is reportedly expected to pay SpaceX to rent computing power in its data centers.",
+     "stat": "$450M",
+     "text": "is what Starcloud says it has raised since its 2024 founding.",
      "s": [
-      1,
-      2
+      1
+     ]
+    },
+    {
+     "stat": "1M",
+     "text": "orbital data centers is the limit the FCC approved last month for SpaceX's Starmind network.",
+     "s": [
+      1
      ]
     }
    ],
    "open": {
-    "label": "Disputed",
-    "text": "Musk wrote that SpaceX cut Anthropic off, not the reverse, and called Claude's share of Grok training microscopic. He did not deny the use. Anthropic declined to comment.",
+    "label": "Depends on Starship",
+    "text": "The first full-size Starcloud-3 launch is targeted for 2028 on SpaceX's Starship, which is still in development. Astronomers object to the approvals.",
     "s": [
      1
     ]
    },
    "chart": {
     "type": "hbars",
-    "title": "Claude coding examples in one project",
+    "title": "Orbital data center satellites approved by the FCC",
     "data": [
      [
-      "Target",
+      "SpaceX Starmind, last month",
       1000000,
       "1,000,000",
       "ctx"
      ],
      [
-      "Collected before it stopped",
-      100000,
-      "100,000",
+      "Starcloud, Dec 31",
+      88000,
+      "88,000",
       "main"
      ]
     ]
    },
    "sources": [
     {
-     "name": "The Next Web",
+     "name": "GeekWire",
      "kind": "Press",
-     "desc": "NYT findings and Musk's response, Dec 30",
-     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
-    },
-    {
-     "name": "Forbes",
-     "kind": "Press",
-     "desc": "How the use was detected and cut off, Dec 30",
-     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+     "desc": "FCC order and Starcloud plans, Dec 31",
+     "url": "https://geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
     }
    ],
-   "url": "https://receiptswire.com/e/2027-01-01/spacex-claude-grok/"
-  },
-  {
-   "id": "memory-stocks-q4",
-   "topic": "Chips",
-   "date": "Dec 30",
-   "tier": "ok",
-   "evidence": "Market data, via press",
-   "headline": "Samsung and SK hynix shares fell 34% and 37% in Q4 as analysts see memory prices peaking",
-   "dek": "Memory makers were the year's biggest AI winners. Their worst quarter in years shows investors betting the chip shortage ends.",
-   "facts": [
-    {
-     "stat": "-36.7%",
-     "text": "was SK hynix's fourth-quarter drop, its steepest since 2008. Samsung fell 34.4%, its worst since 2000.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "-24.3%",
-     "text": "was the Kospi's quarterly fall to 5,177.80 at the Dec 30 close, the worst of the major global indexes per Bloomberg.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "+73%",
-     "text": "is how far SK hynix still sits above its 2025 close. Samsung is up about 47% for the year.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "3-8%",
-     "text": "is TrendForce's projected rise in conventional DRAM contract prices for Q1 2027, while NAND prices fall by the same range.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "When prices peak",
-    "text": "Forecasts differ: Bernstein puts the DRAM peak at end-2027, Morningstar in the first half of 2028. A Goldman stress case assumes no AI capex growth in 2028.",
-    "s": [
-     1
-    ]
-   },
-   "chart": {
-    "type": "vbars",
-    "title": "Fall in Q4 2026",
-    "data": [
-     [
-      "Samsung",
-      34.4,
-      "-34.4%",
-      "main"
-     ],
-     [
-      "SK hynix",
-      36.7,
-      "-36.7%",
-      "main"
-     ],
-     [
-      "Kospi",
-      24.3,
-      "-24.3%",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Tech Times",
-     "kind": "Press",
-     "desc": "Q4 share moves and analyst forecasts, Dec 30",
-     "url": "https://www.techtimes.com/articles/333180/20261230/samsung-sk-hynix-stocks-sink-34-37-fourth-quarter-analysts-forecast-memory-price-peak.htm"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2027-01-01/memory-stocks-q4/"
+   "url": "https://receiptswire.com/e/2027-01-02/starcloud-fcc/"
   },
   {
    "id": "agent-crypto-payments-q3",
@@ -847,113 +900,47 @@
      "url": "https://forbes.com/sites/murtuza-merchant/2026/12/29/ai-agents-made-68-million-crypto-payments-worth-pennies"
     }
    ],
-   "url": "https://receiptswire.com/e/2027-01-01/agent-crypto-payments-q3/"
-  },
-  {
-   "id": "crs-ai-labor",
-   "topic": "Jobs",
-   "date": "Dec 29",
-   "tier": "ok",
-   "evidence": "Congressional research",
-   "headline": "No sign of mass AI layoffs yet, but hiring has slowed in exposed jobs, Congress researchers say",
-   "dek": "The risk so far is fewer doors opening, not more people pushed out, and it falls hardest on young graduates.",
-   "facts": [
-    {
-     "stat": "0.9-1.2%",
-     "text": "is the range the US layoff and discharge rate has held in since early 2021, the Congressional Research Service says.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "-11%",
-     "text": "was the change in employment of workers aged 22 to 25 in jobs where AI tends to automate tasks, against about +10% in other jobs, in one study CRS cites.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "stat": "2025-26",
-     "text": "are the years hiring rates have generally matched or trailed separation rates, after running higher before 2025.",
-     "s": [
-      1
-     ]
-    }
-   ],
-   "open": {
-    "label": "Cause unclear",
-    "text": "CRS does not blame AI for the overall hiring slowdown. The links it cites come from outside studies of specific jobs and groups, such as junior software engineers.",
-    "s": [
-     1,
-     2
-    ]
-   },
-   "chart": {
-    "type": "hbars",
-    "title": "Employment change, workers aged 22-25, since Nov 2022",
-    "data": [
-     [
-      "Fell: jobs AI tends to automate",
-      11,
-      "-11%",
-      "main"
-     ],
-     [
-      "Rose: other jobs",
-      10,
-      "+10%",
-      "ctx"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "name": "Congressional Research Service",
-     "kind": "Data",
-     "desc": "Insight IN12772, Dec 29",
-     "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12772/IN12772.1.pdf"
-    },
-    {
-     "name": "Legis1",
-     "kind": "Press",
-     "desc": "Summary of the CRS report, Dec 30",
-     "url": "https://legis1.com/news/ai-layoffs-crs-no-widespread-but-some-sectors"
-    }
-   ],
-   "url": "https://receiptswire.com/e/2027-01-01/crs-ai-labor/"
+   "url": "https://receiptswire.com/e/2027-01-02/agent-crypto-payments-q3/"
   }
  ],
  "brief": [
   {
+   "id": "european-bank-outages",
+   "kick": "Models",
+   "big": "18+",
+   "line": "European banks that restricted online services as Italy reports a tenfold rise in cyberattacks."
+  },
+  {
    "id": "ai-crypto-p256",
    "kick": "Models",
    "big": "43%",
-   "line": "Share of new certificates using P-256, a curve US agencies now say AI lab findings put at risk."
+   "line": "Share of new certificates using P-256, a curve US agencies say AI lab findings put at risk."
   },
   {
-   "id": "state-cyber-emergencies",
+   "id": "claude-umber-finch",
    "kick": "Models",
-   "big": "25+",
-   "line": "States hit by December's cyberattacks; Wyoming is the fourth to declare an emergency."
+   "big": "~30 mo",
+   "line": "How long Claude apps sent chat titles to fraud vendor Sift, as Anthropic faces a class action."
   },
   {
    "id": "senate-chip-bills",
    "kick": "Chips",
    "big": "Jan 1",
-   "line": "The chip export bill becomes law today without Trump's signature, banning Blackwell sales to China."
+   "line": "The chip export bill was set to become law without Trump's signature, banning Blackwell sales to China."
   },
   {
-   "id": "openai-q4-burn",
+   "id": "us-vc-record-2026",
    "kick": "Money",
-   "big": "$13.5B",
-   "line": "Cash OpenAI burned last quarter while trailing its Q4 revenue targets, the FT reports."
-  },
-  {
-   "id": "grok-5-beta",
-   "kick": "Models",
-   "big": "$2",
-   "line": "Grok 5's list price per million input tokens, half off in a beta with only SpaceX's own benchmarks."
+   "big": "$618.5B",
+   "line": "Record US venture deal value in 2026, in PitchBook's first count."
   }
  ],
- "coming": []
+ "coming": [
+  [
+   "Mon",
+   "Jan 4",
+   "CSE plans to restore online banking for its Italian client banks at 7 a.m.",
+   "european-bank-outages"
+  ]
+ ]
 }
